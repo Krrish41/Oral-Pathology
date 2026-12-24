@@ -2,6 +2,14 @@
 
 *Comprehensive Clinical & Histopathological Study Guide for BDS (3rd Year) & Postgraduate Dental Examinations based on Shafer, Neville, Cawson, Regezi & OPN Lecture Blueprints*
 
+**[Star BDS Clinical Vault on GitHub](https://github.com/Krrish41/bds-vault)** if these notes help you.
+
+**Books behind these notes**
+
+- Shafer's Textbook of Oral Pathology
+- Neville, Oral and Maxillofacial Pathology
+- Cawson's Essentials of Oral Pathology and Oral Medicine
+
 ## Curriculum Table of Contents
 1. [Ameloblastoma & Histological Variants](#chap1_ameloblastoma) - *Odontogenic Tumors*
 2. [Benign Odontogenic Tumors: CEOT, AOT, Odontoma & Myxoma](#chap2_benign_odontogenic_tumors) - *Odontogenic Tumors*

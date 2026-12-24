@@ -11,8 +11,12 @@ Generates:
 import os
 import sys
 import json
-import subprocess
 import re
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "portal-core"))
+from portal_build import Portal, compile_pdf
+
+VAULT = Portal("pathology", os.path.dirname(os.path.abspath(__file__)))
 
 from content.odontogenic_cysts_and_tumors import CHAPTERS as c1
 from content.salivary_and_neoplasms import CHAPTERS as c2
@@ -20,7 +24,7 @@ from content.caries_and_developmental import CHAPTERS as c3
 from content.infections_blood_bone_forensic import CHAPTERS as c4
 from content.cheat_sheet import CHAPTERS as c5
 from content.formatter import ICONS, FAVICON_SVG, clean_latex, parse_markdown_to_html
-from content.interactive_data import COMPARISON_MATRICES, SPOTTER_CARDS, VIVA_QUIZ
+from content.interactive_data import COMPARISON_MATRICES, SPOTTER_CARDS, VIVA_QUIZ, EXAM_RUBRIC_CRITERIA
 from content.diagrams_data import generate_svg_schematic, LAYMAN_ANALOGIES, FLASHCARDS
 
 ALL_CHAPTERS = c1 + c2 + c3 + c4 + c5
@@ -29,6 +33,7 @@ def generate_markdown(chapters):
     md_lines = []
     md_lines.append("# Master Compendium of Oral Pathology & Microbiology: 15-Mark University Examination Monograph")
     md_lines.append("\n*Comprehensive Clinical & Histopathological Study Guide for BDS (3rd Year) & Postgraduate Dental Examinations based on Shafer, Neville, Cawson, Regezi & OPN Lecture Blueprints*\n")
+    md_lines.append(VAULT.markdown_header())
     md_lines.append("## Curriculum Table of Contents")
     for i, ch in enumerate(chapters, 1):
         md_lines.append(f"{i}. [{ch['title']}](#{ch['id']}) - *{ch['category']}*")
@@ -67,7 +72,7 @@ def generate_print_html(chapters):
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="icon" type="image/svg+xml" href="{FAVICON_SVG}">
+<link rel="icon" type="image/svg+xml" href="{VAULT.favicon_data_url()}">
 <title>Oral Pathology & Microbiology Master Compendium - 15-Mark University Examination Monograph</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap');
@@ -137,7 +142,7 @@ body {{
 
 .chapter-badge {{
     display: inline-block;
-    background: #fdf4ff;
+    background: #f6f2fa;
     color: #86198f;
     border: 1px solid #f0abfc;
     font-size: 7.5pt;
@@ -250,16 +255,7 @@ li {{
 </style>
 </head>
 <body>
-<div class="cover-page">
-    <div style="width: 50px; height: 50px; background: linear-gradient(135deg, #d946ef, #a21caf); border-radius: 12px; margin-bottom: 20px; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 24pt; font-weight: 800;">OP</div>
-    <div class="cover-title">Oral Pathology &amp; Microbiology</div>
-    <div class="cover-subtitle">15-Mark University Examination Master Monograph</div>
-    <div class="cover-meta">
-        <strong>Curriculum:</strong> BDS 3rd Year &amp; MDS Oral Pathology Standards<br>
-        <strong>Primary References:</strong> Shafer's Textbook of Oral Pathology, Neville Oral &amp; Maxillofacial Pathology, Cawson Essentials<br>
-        <strong>Core Inclusions:</strong> Vickers-Gorlin Criteria, Odontogenic Cysts &amp; Tumors, Salivary Gland Neoplasms, OPMD &amp; OSCC, Forensic Odontology
-    </div>
-</div>
+{VAULT.print_cover(len(chapters))}
 """)
 
     for ch in chapters:
@@ -275,7 +271,7 @@ li {{
         layman = LAYMAN_ANALOGIES.get(ch["id"])
         if layman:
             html_parts.append(f"""<div class="layman-box">
-                <strong style="color: #0369a1;">Layman's Intuition — {layman['title']}:</strong><br>
+                <strong style="color: #6b21a8;">Layman's Intuition — {layman['title']}:</strong><br>
                 {layman['analogy']}
             </div>""")
 
@@ -285,14 +281,14 @@ li {{
 
         html_parts.append("</div>")
 
-    html_parts.append("</body></html>")
+    html_parts.append(VAULT.print_closing() + "</body></html>")
     return "\n".join(html_parts)
 
 def generate_interactive_dashboard(chapters):
     enriched_chapters = []
     for ch in chapters:
         ch_id = ch["id"]
-        svg_diagram = generate_svg_schematic(ch_id, ch["title"])
+        svg_diagram = generate_svg_schematic(ch_id, ch["title"]) or VAULT.topic_map_svg(ch["title"], ch["key_points"])
         analogy = LAYMAN_ANALOGIES.get(ch_id, {
             "title": "Pathological Intuition",
             "analogy": ch["clinical_pearl"]
@@ -352,19 +348,20 @@ def generate_interactive_dashboard(chapters):
             "viva_questions": viva_list
         })
 
-    chapters_json = json.dumps(enriched_chapters)
+    chapters_json, topic_files_json = VAULT.split_chapters(enriched_chapters)
     matrices_json = json.dumps(COMPARISON_MATRICES)
     spotters_json = json.dumps(SPOTTER_CARDS)
+    rubric_json = json.dumps(EXAM_RUBRIC_CRITERIA)
 
     html = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2">
-    <link rel="alternate icon" href="favicon.ico?v=2">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
-    <link rel="manifest" href="manifest.json?v=2">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=4">
+    <link rel="alternate icon" href="favicon.ico?v=3">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png?v=4">
+    <link rel="manifest" href="manifest.json?v=4">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <meta name="apple-mobile-web-app-title" content="Pathology Pro">
@@ -392,8 +389,8 @@ def generate_interactive_dashboard(chapters):
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="portal-core/core-shell.css">
-    <script src="portal-core/core-engine.js"></script>
+    <link rel="stylesheet" href="portal-core/core-shell.css?v={VAULT.core_version()}">
+    <script src="portal-core/core-engine.js?v={VAULT.core_version()}"></script>
     <style>
         :root {{
             color-scheme: dark;
@@ -1781,7 +1778,7 @@ def generate_interactive_dashboard(chapters):
         }}
 
         .data-table tbody tr:nth-child(even) {{
-            background: rgba(99, 102, 241, 0.03);
+            background: rgba(192, 132, 252, 0.03);
         }}
 
         body.dark .data-table tbody tr:nth-child(even) {{
@@ -1789,13 +1786,13 @@ def generate_interactive_dashboard(chapters):
         }}
 
         .data-table tbody tr:hover {{
-            background: rgba(99, 102, 241, 0.08);
+            background: rgba(192, 132, 252, 0.08);
         }}
 
         /* Clinical Formula Callout Box */
         .formula-card {{
-            background: linear-gradient(135deg, rgba(99, 102, 241, 0.08) 0%, rgba(139, 92, 246, 0.04) 100%);
-            border: 1px solid rgba(99, 102, 241, 0.3);
+            background: linear-gradient(135deg, rgba(192, 132, 252, 0.08) 0%, rgba(192, 132, 252, 0.04) 100%);
+            border: 1px solid rgba(192, 132, 252, 0.3);
             border-left: 4px solid var(--accent-primary);
             border-radius: 10px;
             padding: 14px 18px;
@@ -1842,8 +1839,8 @@ def generate_interactive_dashboard(chapters):
         }}
 
         .callout-alert.alert-note {{
-            background: rgba(217, 70, 239, 0.08);
-            border: 1px solid rgba(217, 70, 239, 0.25);
+            background: rgba(192, 132, 252, 0.08);
+            border: 1px solid rgba(192, 132, 252, 0.25);
             border-left: 4px solid #d946ef;
             color: var(--text-primary);
         }}
@@ -1885,7 +1882,7 @@ def generate_interactive_dashboard(chapters):
         }}
 
         .inline-code {{
-            background: rgba(99, 102, 241, 0.1);
+            background: rgba(192, 132, 252, 0.1);
             color: var(--accent-primary);
             padding: 2px 6px;
             border-radius: 4px;
@@ -2175,6 +2172,7 @@ def generate_interactive_dashboard(chapters):
             padding: 0 6px;
         }}
     </style>
+    {VAULT.accent_style()}
 </head>
 <body class="dark is-dashboard">
     <!-- Docked Sidebar Render Target -->
@@ -2288,7 +2286,7 @@ def generate_interactive_dashboard(chapters):
                 </div>
             </div>
             <div class="modal-body" style="padding: 0;">
-                <iframe src="Oral_Pathology_Master_Notes.pdf" style="width: 100%; height: 100%; border: none;"></iframe>
+                <iframe data-src="Oral_Pathology_Master_Notes.pdf" title="Master PDF" style="width: 100%; height: 100%; border: none;"></iframe>
             </div>
         </div>
     </div>
@@ -2309,8 +2307,10 @@ def generate_interactive_dashboard(chapters):
     <!-- Application Script Bundle -->
     <script>
         const CHAPTERS = {chapters_json};
+        CoreEngine.setTopicStore(CHAPTERS, {topic_files_json});
         const MATRICES = {matrices_json};
         const SPOTTERS = {spotters_json};
+        const RUBRIC = {rubric_json};
 
         let currentChapterIdx = -1;
         let currentDashFilter = 'all';
@@ -2390,9 +2390,9 @@ def generate_interactive_dashboard(chapters):
         function cleanMedicalTextForSpeech(text) {{
             if (!text) return '';
             let s = text.replace(/<[^>]+>/g, ' ');
-            s = s.replace(/\|/g, ' ');
-            s = s.replace(/\*\*/g, '');
-            s = s.replace(/```[\s\S]*?```/g, ' ');
+            s = s.replace(/\\|/g, ' ');
+            s = s.replace(/\\*\\*/g, '');
+            s = s.replace(/```[\\s\\S]*?```/g, ' ');
             s = s.replace(/`([^`]+)`/g, '$1');
 
             const expansions = [
@@ -2500,6 +2500,10 @@ def generate_interactive_dashboard(chapters):
             if (currentChapterIdx < 0) selectChapter(0);
             const ch = CHAPTERS[currentChapterIdx];
             if (!ch) return;
+            if (!CoreEngine.isTopicReady(currentChapterIdx)) {{
+                CoreEngine.whenReady(currentChapterIdx, () => playAudioSection(sectionType));
+                return;
+            }}
 
             activeAudioSectionType = sectionType || activeAudioSectionType || 'master';
 
@@ -2739,7 +2743,7 @@ def generate_interactive_dashboard(chapters):
         function getSlugForChapter(idx) {{
             if (idx < 0 || idx >= CHAPTERS.length) return '';
             const ch = CHAPTERS[idx];
-            const cleanTitle = (ch.title || '').replace(/^(chapter\s*\d+[:.]*|\d+[\.:\s]+)/i, '').trim();
+            const cleanTitle = (ch.title || '').replace(/^(chapter\\s*\\d+[:.]*|\\d+[\\.:\\s]+)/i, '').trim();
             return cleanTitle.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
         }}
 
@@ -2767,6 +2771,12 @@ def generate_interactive_dashboard(chapters):
                 launchExamSimFromDashboard();
             }} else if (hash === '#/spotters') {{
                 openDiagramSpotterFromDashboard();
+            }} else if (hash === '#/flashcards') {{
+                openFlashcardsFromDashboard();
+            }} else if (hash === '#/audio') {{
+                openAudioSectionModal();
+            }} else if (hash === '#/notes') {{
+                openPdfModal();
             }}
         }}
 
@@ -2839,7 +2849,7 @@ def generate_interactive_dashboard(chapters):
             let html = `
                 <div class="dash-hero-card">
                     <div style="flex: 1;">
-                        <span class="dash-hero-badge">BDS 3RD YEAR &amp; MDS ORAL PATHOLOGY PORTAL</span>
+                        <span class="dash-hero-badge">YEAR III · PAPER III · PATHOLOGY</span>
                         <h1 class="dash-hero-title">Oral Pathology Master Exam Hub</h1>
                         <p class="dash-hero-sub">15-Mark University Essay Blueprints • Histopathological Criteria • Microscopic Spotter Flashcards</p>
                         <div class="dash-hero-meta">
@@ -2848,23 +2858,7 @@ def generate_interactive_dashboard(chapters):
                             <span class="dash-hero-stat"><strong style="color: var(--accent-primary);">${{pct}}%</strong> Syllabus Ready</span>
                         </div>
                     </div>
-                    <div class="dash-hero-image-box">
-                        <svg viewBox="0 0 260 140" width="260" height="140" xmlns="http://www.w3.org/2000/svg">
-                            <rect width="260" height="140" fill="#101322" rx="8"/>
-                            <path d="M70 115H190" stroke="#c084fc" stroke-width="2.5" stroke-linecap="round"/>
-                            <path d="M130 115V85" stroke="#c084fc" stroke-width="2.5"/>
-                            <path d="M130 85A30 30 0 0 0 160 55V35H140" stroke="#c084fc" stroke-width="2" fill="none" stroke-linecap="round"/>
-                            <rect x="135" y="25" width="22" height="14" rx="2" fill="#e9d5ff"/>
-                            <line x1="146" y1="39" x2="146" y2="60" stroke="#c084fc" stroke-width="2.5"/>
-                            <rect x="100" y="68" width="60" height="4" rx="1" fill="#38bdf8"/>
-                            <circle cx="146" cy="70" r="3" fill="#e9d5ff"/>
-                            <circle cx="210" cy="50" r="16" fill="rgba(192, 132, 252, 0.15)" stroke="#c084fc" stroke-width="1.5"/>
-                            <circle cx="210" cy="50" r="6" fill="#c084fc"/>
-                            <circle cx="225" cy="85" r="12" fill="rgba(56, 189, 248, 0.15)" stroke="#38bdf8" stroke-width="1.5"/>
-                            <circle cx="225" cy="85" r="4" fill="#38bdf8"/>
-                            <text x="130" y="130" fill="var(--text-secondary)" font-size="10" font-family="'Plus Jakarta Sans',sans-serif" font-weight="700" text-anchor="middle">HISTOPATHOLOGY &amp; SPOTTERS</text>
-                        </svg>
-                    </div>
+                    <div class="dash-hero-image-box">{VAULT.icon("heroIcon")}</div>
                 </div>
 
                 <div class="dash-cheat-sheet-card">
@@ -2894,11 +2888,11 @@ def generate_interactive_dashboard(chapters):
                     </div>
                     <div class="stat-card-box">
                         <div class="stat-card-label">Topics Completed</div>
-                        <div class="stat-card-val" style="color: #10b981;">${{completed}}</div>
+                        <div class="stat-card-val" style="color: var(--success-ink);">${{completed}}</div>
                     </div>
                     <div class="stat-card-box">
                         <div class="stat-card-label">Topics Remaining</div>
-                        <div class="stat-card-val" style="color: #f59e0b;">${{remaining}}</div>
+                        <div class="stat-card-val" style="color: var(--warning-ink);">${{remaining}}</div>
                     </div>
                     <div class="stat-card-box">
                         <div class="stat-card-label">Topics with Notes</div>
@@ -2915,6 +2909,8 @@ def generate_interactive_dashboard(chapters):
                         <div class="progress-bar-fill-dash" style="width: ${{pct}}%;"></div>
                     </div>
                 </div>
+
+                ${{CoreEngine.booksCardHtml()}}
 
                 <div style="margin-bottom: 14px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;">
                     <h2 style="font-size: 1.1rem; font-weight: 800; color: var(--text-primary);">Study Plan Topics</h2>
@@ -2952,7 +2948,7 @@ def generate_interactive_dashboard(chapters):
                         <div>
                             <div class="dash-card-header-row">
                                 <span class="dash-card-chapter-tag">Chapter ${{idx + 1}}</span>
-                                ${{hasNote ? '<span style="font-size: 0.72rem; background: rgba(192, 86, 211, 0.15); color: #f5d0fe; padding: 2px 7px; border-radius: 4px; font-weight: 600;">Note Saved</span>' : ''}}
+                                ${{hasNote ? '<span style="font-size: 0.72rem; background: var(--accent-light); color: var(--accent-primary); padding: 2px 7px; border-radius: 4px; font-weight: 600;">Note Saved</span>' : ''}}
                             </div>
                             <div class="dash-card-title-text">${{ch.title}}</div>
                             <div class="dash-card-source-text">${{ch.category}} • ${{ch.reading_time}}</div>
@@ -2983,6 +2979,12 @@ def generate_interactive_dashboard(chapters):
             const ch = CHAPTERS[currentChapterIdx];
             const main = document.getElementById('mainContent');
 
+            const topicIdx = currentChapterIdx;
+            if (!CoreEngine.isTopicReady(topicIdx)) {{
+                CoreEngine.openWhenReady(topicIdx, main, renderChapterView, () => currentChapterIdx === topicIdx);
+                return;
+            }}
+
             main.innerHTML = `
                 <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
                     <button class="nav-btn" onclick="showDashboard()">
@@ -2996,6 +2998,7 @@ def generate_interactive_dashboard(chapters):
                 <div class="chapter-header">
                     <span class="chapter-top-badge">${{ch.category}} • ${{ch.badge}}</span>
                     <h2 class="chapter-title-display">${{ch.title}}</h2>
+                    ${{CoreEngine.sourceLegendHtml(ch)}}
                 </div>
 
                 <div class="tab-bar-container">
@@ -3031,6 +3034,8 @@ def generate_interactive_dashboard(chapters):
                     ${{getTabHTML(ch, activeTab)}}
                 </div>
             `;
+            CoreEngine.centerActiveTab();
+            if (activeTab === 'exam' && window.BdsSimulator) window.BdsSimulator.renderHistoryList('pathology', ch.id);
         }}
 
         function switchTab(tab) {{
@@ -3110,10 +3115,7 @@ def generate_interactive_dashboard(chapters):
                         <div class="types-grid">
                             ${{cls.types.map((t, tIdx) => `
                                 <div class="type-card" id="typeCard_${{tIdx}}">
-                                    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
-                                        <span class="type-card-badge">${{t.badge || 'Histopathologic Criteria'}}</span>
-                                        ${{t.hemodynamics && t.hemodynamics !== 'Pathognomonic Microscopic Sign' ? `<span class="type-card-stat">${{t.hemodynamics}}</span>` : ''}}
-                                    </div>
+                                    <div class="type-card-labels">${{t.badge && t.badge !== 'Core Monograph Section' ? `<span class="type-card-badge">${{t.badge}}</span>` : ''}}${{t.hemodynamics && !['Pathognomonic Microscopic Sign', 'High-Yield Clinical Standard'].includes(t.hemodynamics) ? `<span class="type-card-stat">${{t.hemodynamics}}</span>` : ''}}</div>
                                     <div class="type-card-title">${{t.name}}</div>
                                     <div class="type-card-summary" id="typeSummary_${{tIdx}}">${{parseMarkdown(t.summary)}}</div>
                                     <button type="button" class="type-card-expand-btn" onclick="toggleTypeCardExpand(${{tIdx}})" aria-expanded="false" style="margin-top:8px; background:none; border:none; color:var(--accent-primary, #c084fc); font-size:0.75rem; font-weight:700; cursor:pointer; padding:0; display:inline-flex; align-items:center; gap:4px;">
@@ -3128,7 +3130,7 @@ def generate_interactive_dashboard(chapters):
                 return `
                     <div>
                         <div class="diagram-container">
-                            <div class="diagram-title">${{ch.title}}: Vector Microscopic Spotter &amp; Histology Schematic</div>
+                            <div class="diagram-title">${{ch.title}}</div>
                             <div class="diagram-viewer-box" onclick="openDiagramModal('${{ch.id}}')">
                                 ${{ch.schematic_svg}}
                             </div>
@@ -3180,47 +3182,23 @@ def generate_interactive_dashboard(chapters):
                             <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
                                 <div>
                                     <h3 style="font-size: 1.25rem; font-weight: 700; margin: 0 0 4px 0;">25-Minute Timed University Exam Simulator</h3>
-                                    <p style="font-size: 0.88rem; color: var(--text-muted); margin: 0;">Evaluate your structured 15-mark essay against the university examiner 10-point scoring matrix.</p>
+                                    <p style="font-size: 0.88rem; color: var(--text-muted); margin: 0;">Evaluate your structured 15-mark essay against the marking scheme below.</p>
                                 </div>
                                 <div id="simSaveStatus" style="font-size: 0.78rem; font-family: 'JetBrains Mono', monospace; color: var(--text-muted);"></div>
                             </div>
-                            <div class="rubric-row">
-                                <div class="rubric-info">
-                                    <h4>1. Definition, Origin &amp; WHO Classification (2 Marks)</h4>
-                                    <p>Exact cell of origin, embryonic tissue remnants, and standard WHO classification table.</p>
+                            ${{RUBRIC.map((r, i) => `
+                                <div class="rubric-row">
+                                    <div class="rubric-info">
+                                        <h4>${{r.section}} (${{r.weight}})</h4>
+                                        <p>${{r.criteria}}</p>
+                                    </div>
+                                    <div class="rubric-slider">
+                                        <input type="range" id="rubric_range_${{i + 1}}" min="0" max="10" value="8" aria-label="${{r.section}}" oninput="updateRubricScore()">
+                                    </div>
                                 </div>
-                                <div class="rubric-slider"><input type="range" id="rubric_range_1" min="0" max="10" value="8" oninput="updateRubricScore()"></div>
-                            </div>
-                            <div class="rubric-row">
-                                <div class="rubric-info">
-                                    <h4>2. Pathogenesis &amp; Molecular Genetics (3 Marks)</h4>
-                                    <p>Mutations (BRAF, PTCH1, GNAS, TP53), signaling pathways, and Layman's explanation.</p>
-                                </div>
-                                <div class="rubric-slider"><input type="range" id="rubric_range_2" min="0" max="10" value="8" oninput="updateRubricScore()"></div>
-                            </div>
-                            <div class="rubric-row">
-                                <div class="rubric-info">
-                                    <h4>3. Clinical &amp; Radiographic Hallmarks (3 Marks)</h4>
-                                    <p>Age, sex, site predilection, expansion pattern (BL vs AP), and radiographic multilocularity.</p>
-                                </div>
-                                <div class="rubric-slider"><input type="range" id="rubric_range_3" min="0" max="10" value="8" oninput="updateRubricScore()"></div>
-                            </div>
-                            <div class="rubric-row">
-                                <div class="rubric-info">
-                                    <h4>4. Pathognomonic Histopathology (4 Marks)</h4>
-                                    <p>Detailed architectural pattern, cell morphology, special stains, and DIF findings.</p>
-                                </div>
-                                <div class="rubric-slider"><input type="range" id="rubric_range_4" min="0" max="10" value="9" oninput="updateRubricScore()"></div>
-                            </div>
-                            <div class="rubric-row">
-                                <div class="rubric-info">
-                                    <h4>5. Management &amp; Recurrence Risk (3 Marks)</h4>
-                                    <p>Enucleation vs resection margins, Carnoy's solution, and long-term surveillance protocol.</p>
-                                </div>
-                                <div class="rubric-slider"><input type="range" id="rubric_range_5" min="0" max="10" value="8" oninput="updateRubricScore()"></div>
-                            </div>
+                            `).join('')}}
                             <div style="margin-top: 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; padding-top: 16px; border-top: 1px solid var(--border-color);">
-                                <div style="font-size: 1.1rem; font-weight: 700;">Simulated Exam Score: <span id="examScoreTotal" style="color: var(--accent-primary);">12.5 / 15 Marks (Honors)</span></div>
+                                <div style="font-size: 1.1rem; font-weight: 700;">Simulated Exam Score: <span id="examScoreTotal" style="color: var(--accent-primary);">12.0 / 15 Marks (Honors)</span></div>
                                 <button class="nav-btn nav-btn-primary btn-save-evaluation" id="btnSaveEvaluation" onclick="saveOralPathologyEvaluation('${{ch.id}}')" style="min-height: 44px; padding: 0 18px; font-weight: 700;">Save Evaluation</button>
                             </div>
                             <div class="sim-history-pane" style="margin-top: 20px; padding: 14px; background: rgba(0,0,0,0.18); border: 1px solid var(--border-color); border-radius: var(--radius-sm);">
@@ -3242,7 +3220,7 @@ def generate_interactive_dashboard(chapters):
                             <h3 style="font-size: 1.2rem; font-weight: 700;">My Pathology Notes</h3>
                             <span id="notesStatus" style="font-size: 0.78rem; color: var(--accent-primary);">Auto-saved locally</span>
                         </div>
-                        <textarea class="notes-textarea" id="notesTextarea" placeholder="Type chairside microscopic notes, mnemonics, or revision reminders for this lesion..." oninput="saveTopicNotes('${{ch.id}}', this.value)">${{savedNotes}}</textarea>
+                        <textarea class="notes-textarea" id="notesTextarea" placeholder="Type your own notes, mnemonics, or viva reminders for this topic. They are saved on this device." oninput="saveTopicNotes('${{ch.id}}', this.value)">${{savedNotes}}</textarea>
                     </div>
                 `;
             }}
@@ -3283,13 +3261,13 @@ def generate_interactive_dashboard(chapters):
                 .replace(/\\bCa\\^2\\+/g, 'Ca²⁺');
 
             // Format formula blocks ($$...$$)
-            text = text.replace(/\$\$([\s\S]*?)\$\$/g, (m, formula) => {{
+            text = text.replace(/\\$\\$([\\s\\S]*?)\\$\\$/g, (m, formula) => {{
                 return `<div class="formula-card"><div class="formula-header"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/></svg> CLINICAL FORMULA</div><div class="formula-equation">${{formula.trim()}}</div></div>`;
             }});
 
             // Preserve code blocks
             const codeBlocks = [];
-            text = text.replace(/```([\s\S]*?)```/g, (m, code) => {{
+            text = text.replace(/```([\\s\\S]*?)```/g, (m, code) => {{
                 const id = `__CODE_BLOCK_${{codeBlocks.length}}__`;
                 codeBlocks.push(`<pre class="algorithm-block"><code>${{code.trim()}}</code></pre>`);
                 return id;
@@ -3309,16 +3287,16 @@ def generate_interactive_dashboard(chapters):
 
             function formatInline(str) {{
                 let s = str;
-                const count = (s.match(/\*\*/g) || []).length;
+                const count = (s.match(/\\*\\*/g) || []).length;
                 if (count % 2 !== 0) {{
                     const lastIdx = s.lastIndexOf('**');
                     s = s.substring(0, lastIdx) + s.substring(lastIdx + 2);
                 }}
                 return s
-                    .replace(/\*\*(.*?)\*\*/g, '<strong style="color:var(--text-primary); font-weight:700;">$1</strong>')
-                    .replace(/(?<!\*)\*([^*]+?)\*(?!\*)/g, '<em>$1</em>')
+                    .replace(/\\*\\*(.*?)\\*\\*/g, '<strong style="color:var(--text-primary); font-weight:700;">$1</strong>')
+                    .replace(/(?<!\\*)\\*([^*]+?)\\*(?!\\*)/g, '<em>$1</em>')
                     .replace(/`([^`]+)`/g, '<code class="inline-code">$1</code>')
-                    .replace(/\$([^$]+)\$/g, '<span class="inline-math">$1</span>');
+                    .replace(/\\$([^$]+)\\$/g, '<span class="inline-math">$1</span>');
             }}
 
             function flushTable() {{
@@ -3562,8 +3540,9 @@ def generate_interactive_dashboard(chapters):
         function updateRubricScore() {{
             const sliders = document.querySelectorAll('.rubric-slider input');
             let total = 0;
-            sliders.forEach(s => total += parseInt(s.value));
-            const scaled = ((total / (sliders.length * 10)) * 15).toFixed(1);
+            let possible = 0;
+            sliders.forEach((s, i) => {{ const m = parseFloat((RUBRIC[i] || {{}}).weight) || 1; possible += m; total += m * (parseFloat(s.value) || 0) / 10; }});
+            const scaled = ((total / possible) * 15).toFixed(1);
             document.getElementById('examScoreTotal').innerText = `${{scaled}} / 15 Marks (${{scaled >= 11 ? 'Honors' : 'Pass'}})`;
         }}
 
@@ -3585,7 +3564,7 @@ def generate_interactive_dashboard(chapters):
         function saveOralPathologyEvaluation(topicId) {{
             const totalEl = document.getElementById('examScoreTotal');
             const totalText = totalEl ? totalEl.textContent : '12.5';
-            const match = totalText.match(/([0-9.]+)\s*\/\s*15/);
+            const match = totalText.match(/([0-9.]+)\\s*\\/\\s*15/);
             const scoreVal = match ? parseFloat(match[1]) : 12.5;
 
             let gradeLabel = 'Pass';
@@ -3594,7 +3573,7 @@ def generate_interactive_dashboard(chapters):
             else if (scoreVal < 7.5) gradeLabel = 'Needs Revision';
 
             const scores = {{}};
-            for (let i = 1; i <= 5; i++) {{
+            for (let i = 1; i <= RUBRIC.length; i++) {{
                 const slider = document.getElementById('rubric_range_' + i);
                 if (slider) scores['criteria_' + i] = parseFloat(slider.value) || 0;
             }}
@@ -3611,7 +3590,7 @@ def generate_interactive_dashboard(chapters):
 
         window.applyLoadedEvaluationScores = function(scores) {{
             if (!scores) return;
-            for (let i = 1; i <= 5; i++) {{
+            for (let i = 1; i <= RUBRIC.length; i++) {{
                 const slider = document.getElementById('rubric_range_' + i);
                 if (slider && scores['criteria_' + i] !== undefined) {{
                     slider.value = scores['criteria_' + i];
@@ -3621,6 +3600,8 @@ def generate_interactive_dashboard(chapters):
         }};
 
         function openPdfModal() {{
+            const frame = document.querySelector('#pdfModal iframe');
+            if (frame && !frame.src) frame.src = frame.dataset.src;
             document.getElementById('pdfModal').style.display = 'flex';
         }}
         function closePdfModal() {{
@@ -3691,7 +3672,7 @@ def generate_interactive_dashboard(chapters):
             if (btn) btn.innerHTML = isDark ? '{ICONS["sun"]}' : '{ICONS["moon"]}';
         }}
 
-        const PATHOLOGY_LOGO_SVG = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><defs><linearGradient id="pathBgCard" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#581c87"/><stop offset="100%" stop-color="#1e102d"/></linearGradient></defs><rect width="512" height="512" rx="112" fill="url(#pathBgCard)" stroke="rgba(255,255,255,0.20)" stroke-width="16"/><g fill="none" stroke="#f8fafc" stroke-linecap="round" stroke-linejoin="round" stroke-width="24"><path d="M140 420 H372" stroke-width="28"/><path d="M290 420 C290 340 370 330 370 230 C370 170 320 150 280 150"/><path d="M190 310 H310" stroke-width="26" stroke="#c084fc"/><rect x="236" y="322" width="28" height="24" rx="4" fill="#c084fc" fill-opacity="0.3" stroke="#ffffff" stroke-width="16"/><path d="M280 150 L200 230" stroke-width="32" stroke="#ffffff"/><path d="M296 134 L324 106" stroke-width="28"/><rect x="316" y="90" width="28" height="20" rx="4" transform="rotate(-45 330 100)" fill="#e9d5ff" stroke="none"/><circle cx="196" cy="234" r="16" fill="#c084fc" stroke="#ffffff" stroke-width="18"/><path d="M190 246 L180 276" stroke-width="22" stroke="#ffffff"/></g></svg>`;
+        const PATHOLOGY_LOGO_SVG = `{VAULT.icon("sideIcon")}`;
 
         // Keyboard Shortcuts (Esc to close modals)
         window.addEventListener('keydown', e => {{
@@ -3711,6 +3692,7 @@ def generate_interactive_dashboard(chapters):
                 logoSvg: PATHOLOGY_LOGO_SVG,
                 hubUrl: 'https://krrish41.github.io/bds-vault/#pathology',
                 pdfUrl: 'Oral_Pathology_Master_Notes.pdf',
+                sources: {VAULT.sources_json()},
                 searchPlaceholder: 'Search lesions, signs, stains...',
                 topics: CHAPTERS,
                 currentTopicIndex: currentChapterIdx,
@@ -3823,41 +3805,12 @@ def main():
         json.dump(topics_registry, f, indent=2)
     print(f"Emitted topics.json ({len(topics_registry)} topics).")
 
-    # 4. Compile PDF via Headless Edge
-    pdf_path = os.path.join(base_dir, "Oral_Pathology_Master_Notes.pdf")
-    print(f"Compiling typeset PDF to {pdf_path}...")
-    edge_paths = [
-        r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
-        r"C:\Program Files\Microsoft\Edge\Application\msedge.exe",
-        "msedge"
-    ]
-    edge_bin = None
-    for ep in edge_paths:
-        if os.path.exists(ep) or ep == "msedge":
-            edge_bin = ep
-            break
+    # 5. Master Notes PDF
+    compile_pdf(
+        os.path.join(base_dir, "Oral_Pathology_Master_Notes.html"),
+        os.path.join(base_dir, "Oral_Pathology_Master_Notes.pdf"),
+    )
 
-    if edge_bin:
-        cmd = [
-            edge_bin,
-            "--headless",
-            "--disable-gpu",
-            "--run-all-compositor-stages-before-draw",
-            "--no-pdf-header-footer",
-            f"--print-to-pdf={pdf_path}",
-            f"file:///{print_html_path.replace(os.sep, '/')}"
-        ]
-        try:
-            res = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=120)
-            if os.path.exists(pdf_path):
-                size_mb = os.path.getsize(pdf_path) / (1024 * 1024)
-                print(f"PDF successfully compiled: {size_mb:.2f} MB")
-            else:
-                print("PDF compilation completed without file output.")
-        except Exception as e:
-            print(f"Error compiling PDF: {e}")
-    else:
-        print("Microsoft Edge not found for headless PDF compilation.")
 
 if __name__ == "__main__":
     main()

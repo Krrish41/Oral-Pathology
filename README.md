@@ -1,44 +1,41 @@
-# Oral Pathology & Microbiology Master Study Suite & Monograph
-### Comprehensive 15-Mark University Examination Blueprints, Microscopic Spotter Laboratory & Interactive Study Portal for BDS (3rd Year) & MDS Oral Pathology
+<p align="center"><img src="favicon.svg" width="88" alt="Oral Pathology Pro icon"></p>
 
-[![GitHub Pages](https://img.shields.io/badge/Live%20Web%20App-GitHub%20Pages-c026d3?style=for-the-badge&logo=github)](https://krrish41.github.io/Oral-Pathology/)
-[![Exam Compendium PDF](https://img.shields.io/badge/Exam%20Compendium-Download%20PDF-dc2626?style=for-the-badge&logo=adobeacrobatreader)](https://krrish41.github.io/Oral-Pathology/Oral_Pathology_Master_Notes.pdf)
-[![Syllabus Chapters](https://img.shields.io/badge/University%20Chapters-21%20Complete-16a34a?style=for-the-badge)](Oral_Pathology_Master_Notes.md)
-[![Microscopic Spotters](https://img.shields.io/badge/Microscopic%20Spotters-40%20Cases-0284c7?style=for-the-badge)](index.html)
+# Oral Pathology Pro
 
----
+**Paper III · Pathology** in the [BDS Clinical Vault](https://krrish41.github.io/bds-vault/): Microscopic H&E criteria, Vickers-Gorlin sign, Broders grading for OSCC, odontogenic cysts (OKC/KCOT), ameloblastoma variants, and caries histopathology.
 
-## BDS Clinical Vault Multi-Portal Ecosystem
+**[Open the website](https://krrish41.github.io/Oral-Pathology/)** · **[Download the notes as a PDF](https://krrish41.github.io/Oral-Pathology/Oral_Pathology_Master_Notes.pdf)** · [Read them as Markdown](Oral_Pathology_Master_Notes.md)
 
-This repository is **Paper III** in the 4-part BDS Clinical Vault 3rd Year examination ecosystem:
+If these notes help you, please [star the BDS Clinical Vault repository](https://github.com/Krrish41/bds-vault). It helps other students find it.
 
-| Portal | Subject / Domain | Live Web Application | Master Monograph PDF | GitHub Repository |
-| :--- | :--- | :--- | :--- | :--- |
-| **Central Hub** | **BDS Clinical Vault** (Master Directory & Cockpit) | [Launch Hub](https://krrish41.github.io/bds-vault/) | — | [Krrish41/bds-vault](https://github.com/Krrish41/bds-vault) |
-| **Paper I** | **General Surgery Pro** (Surgical Principles & Trauma) | [Launch Portal](https://krrish41.github.io/general-surgery/) | [Download PDF](https://krrish41.github.io/general-surgery/General_Surgery_Master_Notes.pdf) | [Krrish41/general-surgery](https://github.com/Krrish41/general-surgery) |
-| **Paper II** | **General Medicine Pro** (Internal Medicine & Therapeutics) | [Launch Portal](https://krrish41.github.io/General-Medicine/) | [Download PDF](https://krrish41.github.io/General-Medicine/General_Medicine_Master_Notes.pdf) | [Krrish41/General-Medicine](https://github.com/Krrish41/General-Medicine) |
-| **Paper III** *(This)* | **Oral Pathology Pro** (Maxillofacial Pathology & Spotters) | [Launch Portal](https://krrish41.github.io/Oral-Pathology/) | [Download PDF](https://krrish41.github.io/Oral-Pathology/Oral_Pathology_Master_Notes.pdf) | [Krrish41/Oral-Pathology](https://github.com/Krrish41/Oral-Pathology) |
+## What is inside
 
----
+- **21 topics**, each written as a 15-mark university answer.
+- A plain-language explanation, classifications, a labelled diagram, viva questions and flashcards for each topic.
+- A rapid revision cheat sheet with the definitions, classifications and numbers that examiners ask for.
+- **Voice Walk** (reads the notes aloud), **Exam Simulator** (25 minutes, marked part by part), **Spotters** and a focus timer.
+- Your progress and your own notes are saved in your browser only. There is no account.
+- Works on a phone, tablet or laptop, in dark or light mode.
 
-## Live Interactive Portal & Deliverables
+## Topics by section
 
-- **Live Study Dashboard & Web App**: [https://krrish41.github.io/Oral-Pathology/](https://krrish41.github.io/Oral-Pathology/)
-  - Real-time syllabus completion tracker with persistent checkmarks (`localStorage`).
-  - Interactive **Audio Walkthrough Player** with speed controls (1x, 1.25x, 1.5x, 2x) and docked mobile bottom sheet.
-  - Built-in **Pomodoro Focus Timer** (25m / 50m presets with gentle audio chime).
-  - Instant **Command Palette (`Ctrl + K`)** for curriculum search with immediate keyboard access.
-  - Timed **University Exam Simulator** with clinical and histological exam scenarios.
-  - **Microscopic Spotter Laboratory**: 40 Interactive high-yield histological spotters covering pathognomonic criteria (Vickers-Gorlin sign, Liesegang rings, OKC corrugated parakeratin, Chondromyxoid stroma, Swiss-cheese cribriform pattern, Chinese letter bone, Mosaic bone pattern, Saw-tooth rete pegs, Suprabasal Tzanck cells, Sulfur granules).
-  - **Diagnostic Calculators**: Interactive Gustafson's Dental Age Estimation Calculator ($Age = 11.43 + 4.56X$) and Broders Histological & Depth of Invasion (DOI) Staging Tool.
-  - Active Recall viva voce quiz engine with immediate feedback and clinical pearls.
-  - Touch-optimized responsive mobile layout with Dark Obsidian default (`#090a12`) and Light mode toggle.
-- **Master Exam Monograph (Typeset PDF)**: [`Oral_Pathology_Master_Notes.pdf`](https://krrish41.github.io/Oral-Pathology/Oral_Pathology_Master_Notes.pdf)
-  - 94-page, print-ready, 100% copyable and searchable typeset PDF compendium with histological schematics intact.
-- **Master Markdown Notes**: [`Oral_Pathology_Master_Notes.md`](Oral_Pathology_Master_Notes.md)
+| Section | Topics |
+| :--- | ---: |
+| Odontogenic Tumors | 2 |
+| Odontogenic Cysts | 2 |
+| Oral Pathology | 1 |
+| Salivary Gland Pathology | 2 |
+| Oral Oncology & Epithelial Pathology | 2 |
+| Oral Mucosal & Connective Tissue Pathology | 2 |
+| Soft Tissue & Mesenchymal Pathology | 1 |
+| Dental Caries | 1 |
+| Developmental Anomalies | 3 |
+| Oral Microbiology & Infectious Diseases | 2 |
+| Bone Pathology & Skeletal Neoplasms | 1 |
+| Forensic Odontology & Legal Dentistry | 1 |
+| Rapid Revision & Cheat Sheet | 1 |
 
----
-
+<!-- keep -->
 ## 15-Mark University Examination Structure
 
 Every pathological condition in this monograph strictly adheres to the university 15-mark essay blueprint:
@@ -52,8 +49,6 @@ Every pathological condition in this monograph strictly adheres to the universit
 8. **Management & Surgical Considerations** (Enucleation, Curettage, Carnoy's solution, Resection & Recurrence rates)
 9. **Syndromic Associations** (Gorlin-Goltz, Gardner, McCune-Albright, Maffucci, Sturge-Weber)
 10. **Must-Draw Histological & Radiographic Schematics**
-
----
 
 ## Complete Syllabus Coverage (21 Chapters)
 
@@ -87,30 +82,60 @@ Every pathological condition in this monograph strictly adheres to the universit
 
 ### Part V: Rapid Revision
 - **Chapter 21**: Rapid Revision Master Cheat Sheet: Pathognomonic Histopathology Buzzwords, Cyst/Tumor Matrices & Syndromic Associations *(Pathognomonic buzzwords, differential diagnosis matrices, syndromic associations, and exam night pearls)*
+<!-- /keep -->
 
----
+## How a 15-mark answer is marked here
 
-## Repository Directory Structure
+| Part | Marks | What to write |
+| :--- | ---: | :--- |
+| Definition, Origin & WHO Classification | 2 | The definition, the cell or tissue of origin, and where the lesion sits in the WHO classification. |
+| Aetiology & Pathogenesis | 3 | Cause, risk factors and the sequence of changes, with the genes or organisms named where they are known. |
+| Clinical & Radiographic Features | 3 | Age, sex, site, signs and symptoms, then the radiographic appearance. |
+| Histopathology | 4 | Architecture, cells, the diagnostic microscopic signs by name, and special stains or immunofluorescence where used. |
+| Differential Diagnosis, Management & Prognosis | 3 | Closest look-alikes and how to separate them, treatment, recurrence and follow-up. |
+
+## Books behind the notes
+
+The code after a fact names the book and the page, so you can open it and check. Where two books differ, the notes give the answer to write first and still cite both.
+
+| Code | Book | Authors | Page numbers |
+| :--- | :--- | :--- | :--- |
+| `` | Shafer's Textbook of Oral Pathology |  |  |
+| `` | Neville, Oral and Maxillofacial Pathology |  |  |
+| `` | Cawson's Essentials of Oral Pathology and Oral Medicine |  |  |
+
+These are study notes, not clinical guidance. Check every drug dose in a current formulary before using it on a patient.
+
+## The whole vault
+
+| Year | Subject | Topics | Website | Notes (PDF) | Repository |
+| :--- | :--- | ---: | :--- | :--- | :--- |
+| III | **General Surgery Pro** | 24 | [Open](https://krrish41.github.io/general-surgery/) | [Download](https://krrish41.github.io/general-surgery/General_Surgery_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/general-surgery) |
+| III | **General Medicine Pro** | 21 | [Open](https://krrish41.github.io/General-Medicine/) | [Download](https://krrish41.github.io/General-Medicine/General_Medicine_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/General-Medicine) |
+| III | **Oral Pathology Pro (this one)** | 21 | [Open](https://krrish41.github.io/Oral-Pathology/) | [Download](https://krrish41.github.io/Oral-Pathology/Oral_Pathology_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/Oral-Pathology) |
+| IV | **Prosthodontics Pro** | 266 | [Open](https://krrish41.github.io/prosthodontics/) | [Download](https://krrish41.github.io/prosthodontics/Prosthodontics_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/prosthodontics) |
+| IV | **Oral and Maxillofacial Surgery Pro** | 480 | [Open](https://krrish41.github.io/oral-surgery/) | [Download](https://krrish41.github.io/oral-surgery/Oral_Surgery_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/oral-surgery) |
+| IV | **Periodontology Pro** | 308 | [Open](https://krrish41.github.io/periodontology/) | [Download](https://krrish41.github.io/periodontology/Periodontology_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/periodontology) |
+| IV | **Orthodontics Pro** | 115 | [Open](https://krrish41.github.io/orthodontics/) | [Download](https://krrish41.github.io/orthodontics/Orthodontics_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/orthodontics) |
+| IV | **Oral Medicine and Radiology Pro** | 971 | [Open](https://krrish41.github.io/oral-medicine-radiology/) | [Download](https://krrish41.github.io/oral-medicine-radiology/Oral_Medicine_and_Radiology_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/oral-medicine-radiology) |
+| IV | **Pedodontics Pro** | 450 | [Open](https://krrish41.github.io/pedodontics/) | [Download](https://krrish41.github.io/pedodontics/Pedodontics_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/pedodontics) |
+
+## For developers
+
+The site is one static page built by a Python script. Nothing in `index.html` is edited by hand.
 
 ```text
-├── assets/
-│   └── diagrams/             # High-resolution microscopic schematics and histopathology drawings
-├── content/
-│   ├── odontogenic_cysts_and_tumors.py # Chapters 1–5 (Ameloblastoma, CEOT, AOT, OKC, Cysts)
-│   ├── salivary_and_neoplasms.py # Chapters 6–11 (Salivary Neoplasms, OPMD, OSMF, Lichen Planus, OSCC)
-│   ├── caries_and_developmental.py # Chapters 12–15 (Dental Caries, Tooth Structure, Craniofacial)
-│   ├── infections_blood_bone_forensic.py # Chapters 16–20 (Infections, Vesiculobullous, Bone, Forensic)
-│   ├── cheat_sheet.py        # Chapter 21 (Rapid Revision Master Cheat Sheet)
-│   ├── interactive_data.py   # Gustafson age calculator & Broders/DOI staging presets
-│   ├── diagrams_data.py      # Microscopic spotter data & histopathology schematics
-│   └── formatter.py          # Document formatting, LaTeX cleanup & magenta icon library
-├── portal-core/              # Ecosystem design tokens, core-shell CSS, and engine JS mirror
-├── build_master_suite.py     # Unified compilation script (Markdown + HTML + PDF + Web App)
-├── index.html                # Interactive, mobile-responsive study dashboard (GitHub Pages)
-├── 404.html                  # Branded ecosystem routing & fallback page
-├── Oral_Pathology_Master_Notes.pdf # Typeset 15-mark university compendium PDF (68 pages)
-├── Oral_Pathology_Master_Notes.html# Styled print-ready template
-├── Oral_Pathology_Master_Notes.md  # Complete master markdown text
-├── favicon.svg               # Histological specimen cell SVG icon
-└── README.md                 # Repository documentation & ecosystem cross-links
+content/                 the notes, as Python modules (edit these)
+build_master_suite.py    builds the website, the Markdown and the PDF
+portal-core/             shared design and engine, copied from the bds-vault repository
+index.html, data/        the website; each topic loads when it is opened
+topics.json              the topic list, also used by the hub
 ```
+
+```bash
+python build_master_suite.py                     # website, Markdown and PDF (needs Chrome or Edge)
+VAULT_SKIP_PDF=1 python build_master_suite.py    # quick build without the PDF
+python -m http.server                            # then open http://localhost:8000
+```
+
+Every push to `main` publishes the site through GitHub Pages.
