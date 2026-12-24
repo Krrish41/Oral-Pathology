@@ -269,3 +269,31 @@ VIVA_QUIZ = [
         "explanation": "The critical pH for enamel dissolution is pH 5.5. In contrast, cementum and root dentin demineralize at a much less acidic pH of 6.2 to 6.7."
     }
 ]
+
+EXAM_RUBRIC_CRITERIA = [
+    {
+        "section": "1. Definition, Origin & WHO Classification",
+        "weight": "2 Marks",
+        "criteria": "The definition, the cell or tissue of origin, and where the lesion sits in the WHO classification."
+    },
+    {
+        "section": "2. Aetiology & Pathogenesis",
+        "weight": "3 Marks",
+        "criteria": "Cause, risk factors and the sequence of changes, with the genes or organisms named where they are known."
+    },
+    {
+        "section": "3. Clinical & Radiographic Features",
+        "weight": "3 Marks",
+        "criteria": "Age, sex, site, signs and symptoms, then the radiographic appearance."
+    },
+    {
+        "section": "4. Histopathology",
+        "weight": "4 Marks",
+        "criteria": "Architecture, cells, the diagnostic microscopic signs by name, and special stains or immunofluorescence where used."
+    },
+    {
+        "section": "5. Differential Diagnosis, Management & Prognosis",
+        "weight": "3 Marks",
+        "criteria": "Closest look-alikes and how to separate them, treatment, recurrence and follow-up."
+    }
+]

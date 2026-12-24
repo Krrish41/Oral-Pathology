@@ -72,7 +72,7 @@ def generate_svg_schematic(ch_id, title):
             <text x="535" y="374" fill="#ef4444" font-size="9.5" font-weight="700">• Curettage recurrence rate: 60–90%</text>
         </svg>'''
 
-    elif "cyst" in ch_id:
+    elif "keratocyst" in ch_id:
         return f'''<svg viewBox="0 0 800 390" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0f172a; border-radius:12px;">
             <rect width="800" height="390" fill="#0b1120" rx="12"/>
             <text x="400" y="34" fill="#38bdf8" font-size="16" font-weight="700" text-anchor="middle">ODONTOGENIC KERATOCYST (OKC): HISTOPATHOLOGICAL HALLMARKS</text>
@@ -307,53 +307,7 @@ def generate_svg_schematic(ch_id, title):
             <text x="400" y="357" fill="#38bdf8" font-size="11" font-weight="600" text-anchor="middle">Bedside Sign: Nikolsky's sign is strongly positive in Pemphigus Vulgaris (firm shearing force dislodges mucosa).</text>
         </svg>'''
 
-    else:
-        return f'''<svg viewBox="0 0 800 360" xmlns="http://www.w3.org/2000/svg" style="width:100%; height:auto; font-family:'Plus Jakarta Sans',sans-serif; background:#0f172a; border-radius:12px;">
-            <rect width="800" height="360" fill="#0b1120" rx="12"/>
-            <text x="400" y="36" fill="#f43f5e" font-size="15" font-weight="700" text-anchor="middle">{title.upper()}: CLINICAL &amp; HISTOPATHOLOGICAL WORKFLOW</text>
-            
-            <rect x="50" y="70" width="200" height="90" fill="#1e1b4b" stroke="#a855f7" rx="8"/>
-            <text x="150" y="95" fill="#c084fc" font-size="11" font-weight="700" text-anchor="middle">1. CLINICAL PRESENTATION</text>
-            <text x="150" y="118" fill="#cbd5e1" font-size="10" text-anchor="middle">Site, Age, Gender Predilection</text>
-            <text x="150" y="136" fill="#94a3b8" font-size="9.5" text-anchor="middle">Expansion Pattern (BL vs AP)</text>
-
-            <line x1="250" y1="115" x2="300" y2="115" stroke="#a855f7" stroke-width="2.5"/>
-
-            <rect x="300" y="70" width="200" height="90" fill="#1e1b4b" stroke="#f43f5e" rx="8"/>
-            <text x="400" y="95" fill="#f43f5e" font-size="11" font-weight="700" text-anchor="middle">2. RADIOGRAPHIC MATRIX</text>
-            <text x="400" y="118" fill="#cbd5e1" font-size="10" text-anchor="middle">Unilocular vs Multilocular</text>
-            <text x="400" y="136" fill="#94a3b8" font-size="9.5" text-anchor="middle">Root Resorption &amp; Margins</text>
-
-            <line x1="500" y1="115" x2="550" y2="115" stroke="#f43f5e" stroke-width="2.5"/>
-
-            <rect x="550" y="70" width="200" height="90" fill="#1e1b4b" stroke="#38bdf8" rx="8"/>
-            <text x="650" y="95" fill="#38bdf8" font-size="11" font-weight="700" text-anchor="middle">3. HISTOPATHOLOGY</text>
-            <text x="650" y="118" fill="#cbd5e1" font-size="10" text-anchor="middle">Pathognomonic Microscopic Signs</text>
-            <text x="650" y="136" fill="#94a3b8" font-size="9.5" text-anchor="middle">Special Stains &amp; Cytology</text>
-
-            <line x1="650" y1="160" x2="650" y2="210" stroke="#38bdf8" stroke-width="2.5"/>
-
-            <rect x="50" y="210" width="700" height="110" fill="#1e293b" stroke="#10b981" rx="8"/>
-            <text x="400" y="238" fill="#34d399" font-size="13" font-weight="700" text-anchor="middle">4. DEFINITIVE SURGICAL / MEDICAL THERAPEUTICS &amp; RECURRENCE RISK</text>
-            
-            <g transform="translate(70, 255)">
-                <rect x="0" y="0" width="200" height="48" fill="#0f172a" rx="6"/>
-                <text x="100" y="20" fill="#38bdf8" font-size="10.5" font-weight="700" text-anchor="middle">SURGICAL MARGIN</text>
-                <text x="100" y="38" fill="#94a3b8" font-size="9" text-anchor="middle">Enucleation vs Radical Resection</text>
-            </g>
-
-            <g transform="translate(300, 255)">
-                <rect x="0" y="0" width="200" height="48" fill="#0f172a" rx="6"/>
-                <text x="100" y="20" fill="#a7f3d0" font-size="10.5" font-weight="700" text-anchor="middle">ADJUVANT CAUTERY</text>
-                <text x="100" y="38" fill="#94a3b8" font-size="9" text-anchor="middle">Carnoy's solution / Cryotherapy</text>
-            </g>
-
-            <g transform="translate(530, 255)">
-                <rect x="0" y="0" width="200" height="48" fill="#0f172a" rx="6"/>
-                <text x="100" y="20" fill="#fde68a" font-size="10.5" font-weight="700" text-anchor="middle">LONG-TERM PROGNOSIS</text>
-                <text x="100" y="38" fill="#94a3b8" font-size="9" text-anchor="middle">Follow-up radiographic surveillance</text>
-            </g>
-        </svg>'''
+    return None  # no hand-drawn diagram: the build draws an answer map from the topic's key points
 
 
 LAYMAN_ANALOGIES = {
