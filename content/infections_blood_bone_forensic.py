@@ -40,10 +40,10 @@ CHAPTERS = [
    │    cheesy debris devoid of cellular architecture).                     │
    │ 2. Middle Zone: **Epithelioid Cells** (Transformed macrophages with    │
    │    slipper-shaped nuclei and abundant pink cytoplasm) intermingled     │
-   │    with **Langhans Multinucleated Giant Cells** (horseshoe-shaped       │
+   │    with **Langhans Multinucleated Giant Cells** (horseshoe-shaped      │
    │    arrangement of 15 to 30 nuclei at the cell periphery).              │
    │ 3. Outer Zone: Collar of mature **T-Lymphocytes** and fibroblasts.     │
-   │ 4. Special Stain: **Ziehl-Neelsen (ZN) stain** reveals bright red,      │
+   │ 4. Special Stain: **Ziehl-Neelsen (ZN) stain** reveals bright red,     │
    │    beaded acid-fast bacilli against a blue background.                 │
    └────────────────────────────────────────────────────────────────────────┘
 ```"""
@@ -190,7 +190,7 @@ CHAPTERS = [
 ### Clinical Characteristics
 * **Site**: Lateral borders of the tongue (almost always bilateral and symmetric).
 * **Appearance**: Well-demarcated, vertically corrugated, corrugated or 'hairy' white projections that cannot be wiped off. Asymptomatic.
-* **Prognostic Marker**: Highly sensitive marker of severe immunosuppression; in HIV patients, it indicates a **CD4 count < 200 cells/$\\mu$L** and heralds rapid progression to full-blown AIDS.
+* **Prognostic Marker**: Highly sensitive marker of severe immunosuppression; in HIV patients, it indicates a **CD4 count < 200 cells/µL** and heralds rapid progression to full-blown AIDS.
 
 ### Histopathology
 1. **Hyperparakeratosis**: Marked thickening of parakeratin layer forming hair-like surface projections.
@@ -276,7 +276,7 @@ CHAPTERS = [
 
 ### Classification Spectrum
 1. **Erythema Multiforme Minor**: Mucosal involvement absent or minimal; characteristic skin target lesions on extremities. Triggered by **Herpes Simplex Virus (HSV)** in >70% of cases.
-2. **Erythema Multiforme Major**: Severe mucosal involvement of $\\ge 2$ mucosal sites (oral cavity, ocular, genital) accompanied by typical skin target lesions.
+2. **Erythema Multiforme Major**: Severe mucosal involvement of ≥ 2 mucosal sites (oral cavity, ocular, genital) accompanied by typical skin target lesions.
 3. **Stevens-Johnson Syndrome (SJS)**: Severe, life-threatening drug reaction (sulfonamides, carbamazepine, allopurinol); extensive mucosal sloughing + widespread purpuric macules with **<10% body surface area (BSA) skin detachment**.
 4. **Toxic Epidermal Necrolysis (TEN / Lyell's Syndrome)**: Maximum dermatological emergency; full-thickness sheet-like epidermal necrosis with **>30% BSA detachment** resembling severe thermal burns.
 
@@ -298,7 +298,7 @@ CHAPTERS = [
         "reading_time": "20 min read",
         "key_points": [
             "Fibro-Osseous Lesions of the Jaws: A diverse group of conditions characterized by the replacement of normal host bone architecture by a cellular fibrous connective tissue stroma within which mineralized bone (woven/lamellar) or cementum-like material is deposited.",
-            "Fibrous Dysplasia (FD): Benign fibro-osseous lesion caused by postzygotic activating somatic mutations in the **GNAS gene** (chromosome 20q13, encoding the alpha-subunit of stimulatory G-protein, $G\alpha_s$), resulting in constitutive adenylate cyclase activation and osteoblast dysregulation. Types: 1. Monostotic (80-85%; single bone, maxilla > mandible), 2. Polyostotic (Jaffe-Lichtenstein: multiple bones + café-au-lait spots with irregular 'Coast of Maine' borders; McCune-Albright: polyostotic FD + café-au-lait spots + hyperfunctioning endocrinopathies, precocious puberty in young females).",
+            "Fibrous Dysplasia (FD): Benign fibro-osseous lesion caused by postzygotic activating somatic mutations in the **GNAS gene** (chromosome 20q13, encoding the alpha-subunit of stimulatory G-protein, Gαₛ), resulting in constitutive adenylate cyclase activation and osteoblast dysregulation. Types: 1. Monostotic (80-85%; single bone, maxilla > mandible), 2. Polyostotic (Jaffe-Lichtenstein: multiple bones + café-au-lait spots with irregular 'Coast of Maine' borders; McCune-Albright: polyostotic FD + café-au-lait spots + hyperfunctioning endocrinopathies, precocious puberty in young females).",
             "Histological Hallmark of Fibrous Dysplasia: Irregular, curvilinear, C-shaped or fishhook-shaped trabeculae of immature **Woven Bone** lacking osteoblastic rimming, scattered within a moderately cellular fibrous stroma, creating the classic **'Chinese Characters' or 'Chinese Letter' Pattern**. Radiograph: Classic **'Ground-Glass' or 'Orange-Peel' (Peau d'orange)** radiopacity blending imperceptibly into surrounding normal bone.",
             "Paget's Disease of Bone (Osteitis Deformans): Chronic metabolic skeletal disorder of elderly individuals (>60 years) characterized by unrestrained osteoclastic resorption followed by chaotic, disorganized osteoblastic bone deposition. Hallmark: Massive enlargement of the cranium and maxilla ('dentures become too tight; hat size increases'). Biochemically: **Markedly elevated Serum Alkaline Phosphatase (SAP)** with normal calcium and phosphate. Radiograph: **'Cotton-Wool' Appearance** and generalized hypercementosis. Histology: Pathognomonic **'Jigsaw Puzzle' or 'Mosaic' Pattern** of bone with irregular basophilic reversal lines. Malignant risk: 1% progress to **Osteosarcoma**.",
             "Central Giant Cell Granuloma (CGCG): Benign intraosseous destructive lesion occurring in young patients (<30y, F>M); 70% in anterior mandible crossing the midline. Histology: Proliferation of multinucleated osteoclast-like giant cells in a cellular spindle-cell stroma with hemorrhage, hemosiderin, and reactive bone formation. Must rule out **Hyperparathyroidism (Brown Tumor)** by measuring serum calcium, phosphate, and PTH!",
@@ -313,7 +313,7 @@ CHAPTERS = [
 
 ### Molecular Genetics: The GNAS Mutation
 * Arises from a postzygotic missense somatic mutation in the **GNAS1 gene** at chromosome **20q13.2–13.3**.
-* Encodes the $\alpha$-subunit of the stimulatory G-protein ($G\alpha_s$).
+* Encodes the α-subunit of the stimulatory G-protein (Gαₛ).
 * The mutation inhibits intrinsic GTPase activity, locking the adenylate cyclase pathway in a continuously active state, driving continuous intracellular cyclic AMP (cAMP) accumulation and unregulated osteoblastic proliferation.
 
 ### Clinical & Radiographic Hallmarks
@@ -328,7 +328,7 @@ CHAPTERS = [
    │   spindle-shaped fibroblasts arranged in whorls or bundles.            │
    │ • Trabeculae of immature **Woven Bone** shaped like curvilinear        │
    │   C-shapes, V-shapes, and fishhooks (**Chinese Character Pattern**).   │
-   │ • **ABSENCE OF OSTEOBLASTIC RIMMING**: The bony trabeculae arise      │
+   │ • **ABSENCE OF OSTEOBLASTIC RIMMING**: The bony trabeculae arise       │
    │   directly from the fibrous stroma via metaplasia, without a neat      │
    │   single-file border of osteoblasts along their margins.               │
    │ • Polarized light microscopy confirms the woven (non-lamellar)         │
@@ -415,9 +415,9 @@ CHAPTERS = [
         "key_points": [
             "Forensic Odontology (Forensic Dentistry): That branch of forensic medicine which in the interest of justice deals with the proper handling, examination, and presentation of dental evidence in civil and criminal proceedings.",
             "Dental Identification: Teeth and dental restorations are the most indestructible human biological tissues; they resist post-mortem decomposition, high thermal incinerations (>1000 deg C), and physical trauma. Comparison of Ante-Mortem (AM) and Post-Mortem (PM) dental records is the primary gold standard for Disaster Victim Identification (DVI).",
-            "Gustafson's Method of Age Estimation (1950): The global landmark histological technique for adult age estimation using 6 microscopic dental criteria: 1. Attrition ($A$), 2. Periodontitis ($P$), 3. Secondary Dentin Apposition ($S$), 4. Cementum Apposition ($C$), 5. Root Resorption ($R$), and 6. Root Dentin Transparency ($T$). Each scored 0, 1, 2, or 3. Total score ($X = A+P+S+C+R+T$) is plugged into Gustafson's formula: $Age = 11.43 + 4.56X$ (standard error $\\pm 3.6$ years). **Root Transparency ($T$)** has the highest individual correlation with chronological age!",
+            "Gustafson's Method of Age Estimation (1950): The global landmark histological technique for adult age estimation using 6 microscopic dental criteria: 1. Attrition (A), 2. Periodontitis (P), 3. Secondary Dentin Apposition (S), 4. Cementum Apposition (C), 5. Root Resorption (R), and 6. Root Dentin Transparency (T). Each scored 0, 1, 2, or 3. Total score (X = A+P+S+C+R+T) is plugged into Gustafson's formula: Age = 11.43 + 4.56X (standard error ± 3.6 years). **Root Transparency (T)** has the highest individual correlation with chronological age!",
             "Cheiloscopy (Lip Prints): Study of elevations and depressions forming the characteristic groove pattern on the human labial vermilion. Suzuki & Tsuchihashi Classification (1970): Type I (Clear vertical grooves), Type I' (Incomplete vertical), Type II (Branched / Forked), Type III (Intersected / Criss-cross), Type IV (Reticular / Net-like), Type V (Undetermined / Irregular).",
-            "Palatal Rugoscopy (Palatal Rugae): Study of the transverse mucosal ridges located on the anterior third of the hard palate. Rugae are protected by lips, cheeks, tongue, and buccal fat pad, remaining stable throughout life. Classifications: Lysell (Primary $>5$ mm, Secondary 3-5 mm, Fragmentary $<3$ mm) and Thomas & Kotze.",
+            "Palatal Rugoscopy (Palatal Rugae): Study of the transverse mucosal ridges located on the anterior third of the hard palate. Rugae are protected by lips, cheeks, tongue, and buccal fat pad, remaining stable throughout life. Classifications: Lysell (Primary >5 mm, Secondary 3-5 mm, Fragmentary <3 mm) and Thomas & Kotze.",
             "Bite Mark Analysis: Human bite marks present as oval, elliptical, or donut-shaped contusions, abrasions, or lacerations inflicted by upper and lower incisors and canines. American Board of Forensic Odontology (ABFO) guidelines dictate metric photography with the **ABFO No. 2 Scale**, DNA swabbing from the bite mark for amylase and salivary epithelial DNA, and dental stone cast overlays."
         ],
         "clinical_pearl": "Gustafson's Golden Parameter: If asked in viva which of the 6 dental parameters in Gustafson's method has the highest individual correlation with chronological age, the answer is ROOT DENTIN TRANSPARENCY (Sclerosis)! As an individual ages, hydroxyapatite crystals continuously precipitate within the peritubular and intratubular dentin of the root, matching the refractive index of dentin matrix and rendering the apical root dentin completely transparent under transmitted light. Unlike attrition or periodontitis, root transparency is virtually unaffected by diet, masticatory habits, or poor oral hygiene!",
@@ -494,9 +494,9 @@ CHAPTERS = [
 ```
 
 ### The Formula & Calculation
-$$\text{Total Score } (X) = A + P + S + C + R + T$$
-$$\\mathbf{\text{Estimated Age}} = 11.43 + (4.56 \times X)$$
-* Standard error of estimation: $\\pm 3.63\text{ years}$.
+$$Total Score (X) = A + P + S + C + R + T$$
+$$Estimated Age = 11.43 + (4.56 × X)$$
+* Standard error of estimation: ± 3.63 years.
 * Modified by **Johanson (1971)** using independent regression weights for each parameter to improve accuracy."""
             },
             {
@@ -534,9 +534,9 @@ $$\\mathbf{\text{Estimated Age}} = 11.43 + (4.56 \times X)$$
 * **Anatomy**: Palatal rugae (plicae palatinae transversae) are 3 to 7 asymmetric transverse mucosal ridges on the anterior hard palate radiating laterally from the incisive papilla.
 * **Forensic Value**: Rugae are remarkably shielded inside the oral cavity by the dental arches, tongue, and cheeks, surviving high heat, thermal burns, and severe decomposition when fingerprints and facial features are destroyed.
 * **Lysell Classification (1958)**:
-  * *Primary Rugae*: Length $> 5\text{ mm}$ (most forensically significant).
-  * *Secondary Rugae*: Length $3\text{ to }5\text{ mm}$.
-  * *Fragmentary Rugae*: Length $< 3\text{ mm}$.
+  * *Primary Rugae*: Length > 5 mm (most forensically significant).
+  * *Secondary Rugae*: Length 3 to 5 mm.
+  * *Fragmentary Rugae*: Length < 3 mm.
 
 ### Bite Mark Analysis Protocol (ABFO Guidelines)
 ```

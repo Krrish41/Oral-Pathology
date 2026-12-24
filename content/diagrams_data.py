@@ -195,7 +195,7 @@ def generate_svg_schematic(ch_id, title):
                 <text x="24" y="85" fill="#cbd5e1" font-size="10.5">Micrognathia -&gt; Glossoptosis -&gt; U-Cleft Palate -&gt; Asphyxia.</text>
 
                 <text x="16" y="115" fill="#e9d5ff" font-size="11" font-weight="700">• Cherubism (SH3BP2 4p16.3):</text>
-                <text x="24" y="135" fill="#cbd5e1" font-size="10.5">Bilateral rami multilocular radiolucency; **CONDYLES SPARED**.</text>
+                <text x="24" y="135" fill="#cbd5e1" font-size="10.5">Bilateral rami multilocular radiolucency; <tspan font-weight="700">condyles spared</tspan>.</text>
 
                 <text x="16" y="165" fill="#e9d5ff" font-size="11" font-weight="700">• 'Eyes Upturned to Heaven' Sign:</text>
                 <text x="24" y="185" fill="#cbd5e1" font-size="10.5">Orbital floor expansion exposes sclera beneath iris.</text>

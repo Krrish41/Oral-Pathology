@@ -91,7 +91,7 @@ CHAPTERS = [
 * Both genetic pathways result in constitutive activation of downstream IGF2 growth factor signaling and cellular proliferation.
 
 ### Clinical Presentation & Eponymous Signs
-* **Demographics**: 4th to 6th decade (peak 30-50 years); female preponderance (F:M ~ 2:1).
+* **Demographics**: 4th to 6th decade (peak 30-50 years); female preponderance (F:M ~2:1).
 * **Parotid Gland (85% of cases)**:
   * Location: Most commonly arises in the **superficial lobe** (90%) anterior or inferior to the earlobe.
   * Signs: Painless, slow-growing, firm, smooth or lobulated, non-tender, mobile mass.
@@ -151,7 +151,7 @@ CHAPTERS = [
 
 ### Historical Context & Unique Demographics
 * Originally described by Aldred Scott Warthin in 1929; also termed *Adenolymphoma* (misnomer, as it is strictly epithelial, not a lymphoma).
-* **Age & Gender**: Peak incidence in the 6th to 7th decades (50-70 years); pronounced male predilection (**M:F ~ 5:1**).
+* **Age & Gender**: Peak incidence in the 6th to 7th decades (50-70 years); pronounced male predilection (**M:F ~5:1**).
 * **The Smoking Association**: **Cigarette Smoking** is the single most powerful etiological risk factor (relative risk 8 to 10-fold higher in heavy smokers). Irritants from tobacco smoke enter retrograde through Stensen's duct, causing reactive hyperplasia and oncocytic metaplasia.
 * **Site Exclusivity**: Occurs **almost exclusively in the Parotid Gland** (especially the tail / inferior pole of the superficial lobe overlying the angle of the mandible). Intraoral minor gland Warthin's tumors are extraordinarily rare (<0.1%).
 * **Bilateral & Multifocal Occurrence**: 10-15% of cases occur bilaterally (synchronous or metachronous) or multicentrically within the same gland.
@@ -259,7 +259,7 @@ In MEC, tumor biological behavior, metastatic potential, and clinical survival c
 | **Cystic Component** | Less than 20% of tumor area | **+ 2 Points** |
 | **Perineural Invasion** | Present (tumor cuffing/invading nerves) | **+ 2 Points** |
 | **Necrosis** | Present (comedo or coagulative necrosis) | **+ 3 Points** |
-| **Mitotic Rate** | $\ge 4$ mitoses per 10 High Power Fields (HPF) | **+ 3 Points** |
+| **Mitotic Rate** | ≥ 4 mitoses per 10 High Power Fields (HPF) | **+ 3 Points** |
 | **Anaplasia / Pleomorphism** | Cellular & nuclear atypia, hyperchromatism | **+ 4 Points** |
 
 #### Grading Scores & Biological Outcomes
@@ -269,7 +269,7 @@ In MEC, tumor biological behavior, metastatic potential, and clinical survival c
 * **Intermediate-Grade MEC (Total Score: 5 to 6 Points)**:
   * Solid sheets of intermediate and epidermoid cells predominate over cystic spaces (cysts 20-40%); moderate cytological atypia; rare mitoses.
   * Lymph node metastasis: 15-20%. **5-Year Overall Survival: 70-85%**.
-* **High-Grade MEC (Total Score: $\ge 7$ Points)**:
+* **High-Grade MEC (Total Score: ≥ 7 Points)**:
   * Dominated by solid sheets and infiltrative cords of pleomorphic epidermoid and intermediate cells; cystic spaces and mucous cells are scarce (<10%) and difficult to find; frequent atypical mitoses, necrosis, perineural and vascular invasion.
   * Closely mimics poorly differentiated oral squamous cell carcinoma (must use mucicarmine to detect occult intracellular mucin droplets).
   * Lymph node metastasis: >50-60%. **5-Year Overall Survival: <35-45%**."""
@@ -280,7 +280,7 @@ In MEC, tumor biological behavior, metastatic potential, and clinical survival c
 
 ### Clinical Hallmarks & The "Indolent Deceiver"
 * **Sites**: Predilection for **Minor Salivary Glands of the Hard Palate** (50% of all AdCCs), followed by the **Submandibular Gland** (30%). Relatively rare in the parotid gland (10-15%).
-* **Demographics**: Peak incidence in the 5th to 7th decades; slight female predilection (F:M ~ 1.2:1).
+* **Demographics**: Peak incidence in the 5th to 7th decades; slight female predilection (F:M ~1.2:1).
 * **Clinical Paradox**: The primary lesion often appears as an innocent, slow-growing, smooth-surfaced, firm mass, deceiving clinicians into diagnosing a benign lesion. However, it is biological dynamite!
 * **Early Pain & Paresthesia (The Neurotropic Warning)**:
   * Up to **60-70% of patients present with localized pain, numbness, facial tingling, or cranial nerve palsy** (e.g., palatal anesthesia, hypesthesia of the lingual or inferior alveolar nerve, or facial nerve paresis) BEFORE a noticeable lump is seen.
@@ -364,9 +364,9 @@ Histopathology consists of two distinct cell populations: **inner ductal epithel
             {
                 "title": "7. Surgical Resection Guidelines, Facial Nerve Anatomy & Frey's Syndrome (Gustatory Sweating)",
                 "content": r"""### AJCC 8th Edition TNM Staging System for Major Salivary Glands
-* **T1**: Tumor $\le 2\text{ cm}$ in greatest dimension without extraparenchymal extension.
-* **T2**: Tumor $> 2\text{ cm}$ but $\le 4\text{ cm}$ in greatest dimension without extraparenchymal extension.
-* **T3**: Tumor $> 4\text{ cm}$ and/or tumor having microscopic extraparenchymal extension.
+* **T1**: Tumor ≤ 2 cm in greatest dimension without extraparenchymal extension.
+* **T2**: Tumor > 2 cm but ≤ 4 cm in greatest dimension without extraparenchymal extension.
+* **T3**: Tumor > 4 cm and/or tumor having microscopic extraparenchymal extension.
 * **T4a**: Moderately advanced disease; tumor invades skin, mandible, ear canal, and/or facial nerve.
 * **T4b**: Very advanced disease; tumor invades base of skull, pterygoid plates, and/or encases carotid artery.
 
@@ -510,7 +510,6 @@ Histopathology consists of two distinct cell populations: **inner ductal epithel
 6. **Non-Inflammatory Non-Neoplastic Parenchymal Disorders**:
    * **Sialadenosis (Sialosis)** (Metabolic/neurogenic bilateral painless parotid acinar hypertrophy).
 
----
 
 ### Mucus Extravasation Phenomenon vs. Mucus Retention Cyst
 ```
@@ -703,29 +702,28 @@ Histopathology consists of two distinct cell populations: **inner ductal epithel
 ```
 
 ### 2016 ACR / EULAR Consensus Classification Criteria
-Classification requires a total cumulative score of **$\ge 4$ points** across the following 5 objective parameters:
+Classification requires a total cumulative score of **≥ 4 points** across the following 5 objective parameters:
 
 | Objective Diagnostic Item | Diagnostic Threshold / Criteria | Weighted Point Score |
 | :--- | :--- | :--- |
-| **Labial Salivary Gland Biopsy** | **Focus Score $\ge 1$ focus per $4\text{ mm}^2$** of glandular tissue | **3 Points** |
+| **Labial Salivary Gland Biopsy** | **Focus Score ≥ 1 focus per 4 mm²** of glandular tissue | **3 Points** |
 | **Serum Autoantibodies** | **Anti-SSA / Ro Antibody Positive** | **3 Points** |
-| **Ocular Staining Score** | Score $\ge 5$ (or van Bijsterveld score $\ge 4$) in at least one eye | **1 Point** |
-| **Schirmer's I Test** | **$\le 5\text{ mm}$ in 5 minutes** in at least one eye (without anesthesia) | **1 Point** |
-| **Unstimulated Salivary Flow** | **$\le 0.1\text{ mL/min}$** of whole saliva collected over 15 minutes | **1 Point** |
+| **Ocular Staining Score** | Score ≥ 5 (or van Bijsterveld score ≥ 4) in at least one eye | **1 Point** |
+| **Schirmer's I Test** | **≤ 5 mm in 5 minutes** in at least one eye (without anesthesia) | **1 Point** |
+| **Unstimulated Salivary Flow** | **≤ 0.1 mL/min** of whole saliva collected over 15 minutes | **1 Point** |
 
----
 
 ### Labial Salivary Gland Biopsy & The Chisholm-Mason Focus Score
 * **Surgical Technique**: A 1.5 cm horizontal incision is made through clinically normal mucosa of the lower labial lip (halfway between midline and commissure), and **at least 4 to 6 separate minor salivary gland lobules** are harvested without damaging the branches of the mental nerve.
-* **Definition of a Focus**: An aggregate / cluster of **$\ge 50$ mononuclear inflammatory cells (predominantly CD4+ T lymphocytes and plasma cells)** immediately adjacent to or surrounding an intact, non-necrotic salivary acinus.
-* **The Focus Score**: Calculated as the number of lymphocytic foci per **$4\text{ mm}^2$ of glandular tissue area**. A Focus Score of $\ge 1$ is diagnostic of Sjogren's syndrome.
+* **Definition of a Focus**: An aggregate / cluster of **≥ 50 mononuclear inflammatory cells (predominantly CD4+ T lymphocytes and plasma cells)** immediately adjacent to or surrounding an intact, non-necrotic salivary acinus.
+* **The Focus Score**: Calculated as the number of lymphocytic foci per **4 mm² of glandular tissue area**. A Focus Score of ≥ 1 is diagnostic of Sjogren's syndrome.
 
 #### Chisholm-Mason Histological Grading
 * **Grade 0**: No inflammatory infiltrate.
 * **Grade 1**: Slight, diffuse infiltrate without focal clustering.
-* **Grade 2**: Moderate infiltrate; <1 focus per $4\text{ mm}^2$.
-* **Grade 3**: **One focus per $4\text{ mm}^2$** (Diagnostic).
-* **Grade 4**: **More than one focus per $4\text{ mm}^2$** (Severe diagnostic).
+* **Grade 2**: Moderate infiltrate; <1 focus per 4 mm².
+* **Grade 3**: **One focus per 4 mm²** (Diagnostic).
+* **Grade 4**: **More than one focus per 4 mm²** (Severe diagnostic).
 
 ### Intraoral Manifestations & Dental Complications
 1. **Severe Xerostomia**: Saliva is thick, ropy, or completely absent; tongue dorsum becomes red, dry, deeply fissured, and completely depapillated ('glazed cobblestone' appearance).
@@ -758,7 +756,7 @@ Classification requires a total cumulative score of **$\ge 4$ points** across th
   6. Direct trauma from hard food boluses.
 
 ### Clinical Progression: The "Falling Out of Palatal Flesh"
-* **Demographics**: Predominance in adult males (M:F ~ 2:1); average age 40 years.
+* **Demographics**: Predominance in adult males (M:F ~2:1); average age 40 years.
 * **Site**: **Hard Palate in >75-80% of cases** (typically at the posterolateral hard-soft palate junction); may be unilateral (70%) or bilateral/simultaneous (30%).
 * **Biphasic Clinical Course**:
   * *Early Phase (Days 1 to 7)*: Begins as a painful, erythematous, tender submucosal swelling with a sensation of fullness.
@@ -956,7 +954,7 @@ Classification requires a total cumulative score of **$\ge 4$ points** across th
 ```
 
 ### Proliferative Verrucous Leukoplakia (PVL)
-* Disproportionately affects elderly females (F:M ~ 4:1) with **NO history of tobacco or alcohol use**!
+* Disproportionately affects elderly females (F:M ~4:1) with **NO history of tobacco or alcohol use**!
 * Relentless clinical course: Starts as a benign, slow-growing hyperkeratosis, spreads across gingiva, alveolar ridges, and buccal mucosa, becomes exophytic/warty, and inexorably progresses to **Verrucous Carcinoma or invasive OSCC** in 70–80% of cases despite aggressive repeated excisions."""
             },
             {
@@ -1165,11 +1163,11 @@ HABIT CESSATION                 MEDICAL THERAPY                 SURGICAL / SURGE
             "Oral Squamous Cell Carcinoma (OSCC): Accounts for >90% of all oral malignancies. Arises from the stratified squamous epithelium lining the oral cavity. Most frequent sites: 1. Ventrolateral border of the tongue (most common in Western populations), 2. Gingivobuccal complex (most common in India and South Asia due to chewing gutkha/khaini/betel quid), 3. Floor of the mouth, 4. Lower lip (actinic cheilitis).",
             "Molecular Carcinogenesis: Inactivation of tumor suppressor genes **TP53 (chromosome 17p)**, **CDKN2A / p16 (chromosome 9p)**, overexpression of **Cyclin D1 (CCND1)**, and amplification of **EGFR**. HPV-associated OSCC (HPV-16/18) is driven by viral oncoproteins **E6** (degrades p53 via ubiquitin pathway) and **E7** (inactivates pRb, causing overexpression of p16).",
             "Broders Histological Grading System (1920): Based on the proportion of differentiated cells producing keratin versus undifferentiated pleomorphic cells: Grade 1 (Well-differentiated, 75-100% differentiated cells, abundant keratin pearls, intercellular bridges, low mitoses), Grade 2 (Moderately differentiated, 50-75% differentiated cells), Grade 3 (Poorly differentiated, 25-50% differentiated cells), Grade 4 (Anaplastic / Undifferentiated, 0-25% differentiated cells, bizarre multinucleated tumor cells, absent keratin).",
-            "Pattern of Invasion (POI) & Depth of Invasion (DOI): Depth of Invasion (AJCC 8th Edition) has replaced tumor thickness in T-staging (DOI measured from the level of the basal membrane of adjacent normal mucosa to the deepest point of invasion: T1 $\\le 5$ mm, T2 $>5$ to $10$ mm, T3 $>10$ mm).",
+            "Pattern of Invasion (POI) & Depth of Invasion (DOI): Depth of Invasion (AJCC 8th Edition) has replaced tumor thickness in T-staging (DOI measured from the level of the basal membrane of adjacent normal mucosa to the deepest point of invasion: T1 ≤ 5 mm, T2 >5 to 10 mm, T3 >10 mm).",
             "TNM Staging System (AJCC 8th Edition): Incorporates Depth of Invasion (DOI) and Extranodal Extension (ENE) in cervical lymph nodes.",
             "Cervical Lymph Node Drainage: Lip and anterior floor of mouth drain to Submental (Level IA) and Submandibular (Level IB); Tongue drains to Submandibular (Level IB) and Jugulodigastric (Level IIA) with potential bilateral or contralateral metastasis; Retromolar trigone drains to Levels II and III."
         ],
-        "clinical_pearl": "Remember Broders Grading vs. AJCC 8th Edition Staging: While Broders grading tells you how much the tumor cells look like normal keratinocytes (keratin pearls, intercellular bridges), it does NOT dictate surgical staging. The AJCC 8th Edition now incorporates DEPTH OF INVASION (DOI) directly into T-category! Every 5 mm of depth upstages the tumor: $\\le 5$ mm is T1, $5-10$ mm is T2, $>10$ mm is T3 (for a tumor $\\le 2$ cm). An elective neck dissection is strongly indicated for clinically N0 necks whenever the tumor has a DOI $>4$ mm because the occult cervical metastasis rate exceeds 20%!",
+        "clinical_pearl": "Remember Broders Grading vs. AJCC 8th Edition Staging: While Broders grading tells you how much the tumor cells look like normal keratinocytes (keratin pearls, intercellular bridges), it does NOT dictate surgical staging. The AJCC 8th Edition now incorporates DEPTH OF INVASION (DOI) directly into T-category! Every 5 mm of depth upstages the tumor: ≤ 5 mm is T1, 5-10 mm is T2, >10 mm is T3 (for a tumor ≤ 2 cm). An elective neck dissection is strongly indicated for clinically N0 necks whenever the tumor has a DOI >4 mm because the occult cervical metastasis rate exceeds 20%!",
         "sections": [
             {
                 "title": "1. Epidemiology, Risk Factors & Molecular Pathogenesis",
@@ -1223,20 +1221,20 @@ HABIT CESSATION                 MEDICAL THERAPY                 SURGICAL / SURGE
 ### Primary Tumor (T) Staging
 * **TX**: Primary tumor cannot be assessed.
 * **Tis**: Carcinoma in situ (no invasion through basement membrane).
-* **T1**: Tumor $\le 2\text{ cm}$ in greatest dimension AND **$\text{DOI} \le 5\text{ mm}$**.
-* **T2**: Tumor $\\le 2\\text{ cm}$ with **$\\text{DOI} > 5\\text{ mm}$ and $\\\le 10\\text{ mm}$**, OR tumor $> 2\\text{ cm}$ and $\\le 4\\text{ cm}$ with **$\\text{DOI} \\\le 10\\text{ mm}$**.
-* **T3**: Tumor $> 4\\text{ cm}$ OR any tumor with **$\\text{DOI} > 10\\text{ mm}$**.
+* **T1**: Tumor ≤ 2 cm in greatest dimension AND **DOI ≤ 5 mm**.
+* **T2**: Tumor ≤ 2 cm with **DOI > 5 mm and ≤ 10 mm**, OR tumor > 2 cm and ≤ 4 cm with **DOI ≤ 10 mm**.
+* **T3**: Tumor > 4 cm OR any tumor with **DOI > 10 mm**.
 * **T4a (Moderately Advanced)**: Tumor invades through cortical bone (mandible/maxilla), deep extrinsic tongue muscles (genioglossus, hyoglossus, palatoglossus, styloglossus), maxillary sinus, or facial skin.
 * **T4b (Very Advanced)**: Tumor invades masticator space, pterygoid plates, skull base, or encases the internal carotid artery.
 
 ### Regional Lymph Nodes (N) Staging (Clinical / Pathological)
 * **N0**: No regional lymph node metastasis.
-* **N1**: Single ipsilateral node $\\le 3\\text{ cm}$, without ENE.
-* **N2a**: Single ipsilateral node $> 3\\text{ cm}$ and $\\le 6\\text{ cm}$, without ENE.
-* **N2b**: Multiple ipsilateral nodes, none $> 6\\text{ cm}$, without ENE.
-* **N2c**: Bilateral or contralateral nodes, none $> 6\\text{ cm}$, without ENE.
-* **N3a**: Any lymph node $> 6\\text{ cm}$, without ENE.
-* **N3b**: Metastasis in any lymph node with **Extranodal Extension ($ENE^+$)**!"""
+* **N1**: Single ipsilateral node ≤ 3 cm, without ENE.
+* **N2a**: Single ipsilateral node > 3 cm and ≤ 6 cm, without ENE.
+* **N2b**: Multiple ipsilateral nodes, none > 6 cm, without ENE.
+* **N2c**: Bilateral or contralateral nodes, none > 6 cm, without ENE.
+* **N3a**: Any lymph node > 6 cm, without ENE.
+* **N3b**: Metastasis in any lymph node with **Extranodal Extension (ENE⁺)**!"""
             },
             {
                 "title": "5. Comprehensive Multidisciplinary Management",
@@ -1314,8 +1312,8 @@ HABIT CESSATION                 MEDICAL THERAPY                 SURGICAL / SURGE
                 "title": "3. Neurofibromatosis Type 1 (von Recklinghausen Disease)",
                 "content": """**Genetics**: Autosomal dominant inheritance with high penetrance; mutation in the **NF1 gene on chromosome 17q11.2**, encoding the neurofibromin protein (a tumor suppressor acting as a negative regulator of RAS proto-oncogene).
 
-### Diagnostic NIH Criteria (Must have $\\ge 2$ of the following 7 features)
-1. **Six or more Café-au-lait macules**: $>5\\text{ mm}$ in prepubertal individuals, or $>15\\text{ mm}$ in postpubertal individuals.
+### Diagnostic NIH Criteria (Must have ≥ 2 of the following 7 features)
+1. **Six or more Café-au-lait macules**: >5 mm in prepubertal individuals, or >15 mm in postpubertal individuals.
 2. **Two or more Neurofibromas** of any type, or **one Plexiform Neurofibroma** (pathognomonic 'bag-of-worms' feeling along major nerve trunks).
 3. **Freckling in the axillary or inguinal regions** (**Crowe's Sign**).
 4. **Optic Nerve Glioma**.

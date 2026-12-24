@@ -18,7 +18,7 @@ CHAPTERS = [
         "key_points": [
             "Dental caries is an infectious, transmissible microbiological disease of the calcified tissues of teeth, characterized by demineralization of the inorganic portion and destruction of the organic matrix of the tooth.",
             "Keyes & Jordan Triad (1969) / Newbrun's Tetrad: Etiology requires the simultaneous interplay of 4 primary factors: 1. Host (Susceptible tooth surface & saliva), 2. Microflora (Acidogenic plaque bacteria: Streptococcus mutans, Lactobacilli), 3. Substrate (Fermentable dietary carbohydrates, especially sucrose), and 4. Time.",
-            "Miller's Chemico-Parasitic Theory (1890): Oral bacteria ferment dietary carbohydrates into lactic acid, which dissolves the calcium hydroxyapatite crystals ($Ca_{10}(PO_4)_6(OH)_2$) of enamel at the critical pH (pH < 5.5).",
+            "Miller's Chemico-Parasitic Theory (1890): Oral bacteria ferment dietary carbohydrates into lactic acid, which dissolves the calcium hydroxyapatite crystals (Ca₁₀(PO₄)₆(OH)₂) of enamel at the critical pH (pH < 5.5).",
             "Four Microscopic Zones of Enamel Caries (from deepest advancing front to superficial surface): 1. Translucent Zone (1% pore volume, earliest front), 2. Dark Zone (2-4% pore volume, positive demineralization-remineralization zone), 3. Body of the Lesion (5-25% pore volume, greatest demineralization), and 4. Surface Zone (relatively intact aprismatic surface, <1% pore volume maintained by fluoride/salivary remineralization).",
             "Five Microscopic Zones of Dentinal Caries: 1. Zone of Normal Dentin, 2. Subtransparent / Sclerotic Dentin (tubular calcification), 3. Transparent Dentin (demineralization without bacteria), 4. Turbid / Infected Dentin (bacterial invasion into tubules), and 5. Zone of Destruction (liquefaction foci and clefts of Miller).",
             "Dead tracts: Empty dentinal tubules filled with air resulting from degeneration of odontoblastic processes following acute carious attack."
@@ -34,7 +34,7 @@ CHAPTERS = [
 * Following ingestion of fermentable sucrose, plaque bacteria rapidly metabolize sugar via glycolysis into **Lactic Acid**.
 * Plaque pH plummets rapidly within 3 to 5 minutes, dropping below the **Critical pH of Enamel (pH 5.5)**:
   * At pH < 5.5, the oral fluids become undersaturated with respect to calcium and phosphate, driving the **dissolution of calcium hydroxyapatite**:
-  $$\\text{Ca}_{10}(\\text{PO}_4)_6(\\text{OH})_2 + 8\\text{H}^+ \\rightleftharpoons 10\\text{Ca}^{2+} + 6\\text{HPO}_4^{2-} + 2\\text{H}_2\\text{O}$$
+  $$Ca₁₀(PO₄)₆(OH)₂ + 8H⁺ ⇌ 10Ca²⁺ + 6HPO₄²⁻ + 2H₂O$$
 * Salivary bicarbonate buffers gradually restore pH to baseline over 30 to 60 minutes (**The Stephan Curve**).
 * **Critical pH of Root Dentin / Cementum**: **pH 6.2 to 6.7** (root surfaces demineralize much more rapidly than enamel!)."""
             },
@@ -383,7 +383,6 @@ Development of teeth in excess of the normal dental formula, arising from hypera
   1. *Genetic Architecture*: Mutations and polymorphisms in **IRF6** (Interferon Regulatory Factor 6; Van der Woude syndrome), **MSX1**, **TGFB3**, **FGFR1**, **TBX22** (X-linked cleft palate with ankyloglossia), and chromosomal aneuploidies (Trisomy 13 / Patau syndrome, Trisomy 18 / Edwards syndrome).
   2. *Maternal Environmental Teratogens*: Maternal cigarette smoking (2-fold risk), alcohol abuse (fetal alcohol syndrome), maternal epilepsy medications (**Phenytoin, Carbamazepine, Valproic Acid**), systemic retinoic acid (isotretinoin), and maternal **Folic Acid Deficiency**.
 
----
 
 ### Embryological Mechanisms of Failure
 ```
@@ -404,7 +403,6 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
 * **Cleft Lip Mechanism (Week 6)**: The medial nasal processes merge to form the philtrum and primary palate. The bilateral maxillary processes grow forward to fuse with the globular process of the medial nasal process. A deficiency or failure of mesodermal migration and proliferation results in breakdown of the epithelial seam, leaving a cleft of the upper lip and primary alveolus.
 * **Cleft Palate Mechanism (Weeks 8-10)**: Early in development, the secondary palatal shelves hang vertically on either side of the large, developing tongue. During week 8, the fetal head extends, the mandible grows forward, and the tongue descends into the floor of the mouth. This permits the palatal shelves to **elevate horizontally**, approximate in the midline, and fuse with each other and the descending nasal septum. Failure of tongue descent, micrognathia, defective shelf elevation, or persistence of the medial epithelial seam produces an open cleft palate.
 
----
 
 ### Clinical Classifications of Clefts
 1. **The Veau Classification (1931)**:
@@ -414,7 +412,6 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
    * **Veau Class IV**: Complete **Bilateral Cleft** involving the palate, alveolus, and lip bilaterally, completely isolating the premaxillary segment (*prolabium*) from the lateral maxillary segments.
 2. **Kernahan's Striped "Y" Classification**: A symbolic diagrammatic system where the stem of the 'Y' represents the secondary palate (divided into soft palate, hard palate), and the two arms represent the primary palate (alveolus, lip, floor of nose). Numbers 1 to 9 designate specific anatomical subunits.
 
----
 
 ### Multidisciplinary Management Timeline
 ```
@@ -445,10 +442,10 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
    * Employs acrylic plates and nasal stents to gently guide the projecting premaxilla backward and re-approximate the cleft lip gap from 15 mm down to <3 mm before surgery, significantly improving aesthetic nasal symmetry.
 2. **Cheiloplasty (Lip Repair) - The "Rule of 10s" (Wilhelmmesen & Musgrave)**:
    * Surgery is safely undertaken only when the infant satisfies 4 criteria:
-     1. **Age $\ge 10$ Weeks**
-     2. **Body Weight $\ge 10$ Pounds (~4.5 kg)**
-     3. **Hemoglobin $\ge 10\text{ g/dL}$**
-     4. **White Blood Cell Count $< 10,000/\mu\text{L}$**
+     1. **Age ≥ 10 Weeks**
+     2. **Body Weight ≥ 10 Pounds (~4.5 kg)**
+     3. **Hemoglobin ≥ 10 g/dL**
+     4. **White Blood Cell Count < 10,000/µL**
    * *Techniques*: **Millard's Rotation-Advancement Flap** (advances lateral flap into upper lip while rotating medial philtral element downward) or **Tennison-Randall Triangular Flap**.
 3. **Palatoplasty (Palate Repair)**:
    * Timed between 9 and 18 months of age: early enough to allow normal velopharyngeal sphincter closure and speech development, yet late enough to avoid severe iatrogenic scarring that restricts midfacial maxillary growth.
@@ -472,7 +469,6 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
   * Results from postnatal injury, birth trauma (forceps delivery), neonatal septic arthritis, or mastoiditis causing destruction or infection of the **Condylar Growth Center of the Mandible**.
   * Leads to **Temporomandibular Joint (TMJ) Ankylosis** during childhood. Because the condyle is the primary growth center driving downward and forward mandibular expansion, unilateral ankylosis produces severe facial asymmetry with chin deviation to the affected side, while bilateral ankylosis produces the classic **'Bird-Face' (Vogelgesicht) Deformity** with extreme mandibular retrusion and class II malocclusion.
 
----
 
 ### B. Pierre Robin Sequence (The Life-Threatening Airway Cascade)
 * **Nomenclature**: Designated as a *Sequence* rather than a *Syndrome* because an initial primary physical developmental malformation triggers an inescapable domino-effect chain of secondary and tertiary structural defects!
@@ -509,7 +505,6 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
   * *Nasopharyngeal Airway Tube*: Bridging the base of tongue.
   * *Surgical Interventions*: **Tongue-Lip Adhesion (Glossopexy)** (anchoring the tongue to the lower lip to keep the airway patent) or modern **Mandibular Distraction Osteogenesis (MDO)** (bilateral mandibular osteotomies with distraction devices that lengthen the mandible by 1 mm/day, pulling the tongue base forward permanently and avoiding tracheostomy).
 
----
 
 ### C. Macrognathia
 * **Definition**: An abnormally large, overdeveloped jaw (most commonly the mandible: Mandibular Prognathism).
@@ -518,7 +513,6 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
   2. *Acromegaly*: Growth hormone hypersecretion in adulthood (pituitary acidophil adenoma); stimulates secondary chondrogenesis in the mandibular condylar cartilage, causing progressive anterior mandibular growth, Class III malocclusion, teeth spacing (diastema), and macroglossia.
   3. *Paget's Disease of Bone (Osteitis Deformans)*: Massive expansile remodeling of the maxilla ('lion-like face' / leontiasis ossea).
 
----
 
 ### D. Hemifacial Microsomia (Goldenhar Syndrome / OAV Spectrum)
 * **Definition**: A complex congenital syndrome characterized by asymmetric hypoplasia of structures derived from the **First and Second Branchial (Pharyngeal) Arches**.
@@ -550,7 +544,7 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
    │ 1. CLINICAL: Bilateral, symmetrical, painless jaw expansion in child   │
    │    aged 2-5 years; 'eyes upturned to heaven'; rim of sclera exposed.   │
    │                                                                        │
-   │ 2. RADIOGRAPHIC: Expansile, bilateral, multilocular 'soap-bubble'     │
+   │ 2. RADIOGRAPHIC: Expansile, bilateral, multilocular 'soap-bubble'      │
    │    radiolucencies in mandibular angles/rami; **CONDYLES ARE SPARED**!  │
    │    Teeth appear to 'float in air'; severe displacement & resorption.   │
    │                                                                        │
@@ -558,7 +552,7 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
    │    aggregates of multinucleated osteoclast-like giant cells with       │
    │    pathognomonic **PERIVASCULAR EOSINOPHILIC COLLAGEN CUFFING**!       │
    │                                                                        │
-   │ 4. NATURAL HISTORY: Spontaneous arrest and stabilization at puberty,    │
+   │ 4. NATURAL HISTORY: Spontaneous arrest and stabilization at puberty,   │
    │    followed by remineralization and self-regression into adulthood!    │
    └────────────────────────────────────────────────────────────────────────┘
 ```
@@ -573,7 +567,6 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
 * **The Post-Pubertal Miracle**: Following puberty (around age 14 to 18 years), bone remodeling halts spontaneously. Osteoclastic activity ceases, giant cells disappear, and the radiolucent fibrous lesions undergo **progressive remineralization and bone sclerosis**, restoring facial symmetry by the 3rd to 4th decade.
 * *Surgical Rule*: **Aggressive surgery during childhood is contraindicated** (curettage triggers rapid, aggressive rebound exacerbations). Management is strictly conservative observation; cosmetic re-contouring / ostectomy is deferred until adulthood after lesion stabilization.
 
----
 
 ### B. Cleidocranial Dysplasia (Cleidocranial Dysostosis)
 * **Definition**: A generalized autosomal dominant skeletal dysplasia characterized by defective intramembranous and endochondral ossification, predominantly affecting the clavicles, skull, and dentition.
@@ -636,7 +629,6 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
                 "title": '5. Developmental Anomalies of the Tongue: Ankyloglossia, Geographic Tongue, Lingual Thyroid, Macroglossia & Fissured Tongue',
                 "content": r"""The tongue develops during the 4th to 8th weeks from five embryological swellings: the **Tuberculum Impar** and two **Lateral Lingual Swellings** (from the first branchial arch, forming the anterior 2/3), the **Copula of His** (second arch), and the **Hypopharyngeal Eminence** (third and fourth arches, forming the posterior 1/3).
 
----
 
 ### A. Ankyloglossia ("Tongue-Tie")
 * **Pathogenesis**: An abnormally short, thick, fibrous, or anteriorly attached **Lingual Frenum** that fuses the ventral tip of the tongue to the lingual alveolar mucosa or floor of the mouth.
@@ -648,16 +640,15 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
   * Pediatric/Adult Consequences: Speech articulation difficulties with lingual phonemes (sounds ***d, t, th, s, z, r, l***), local gingival stripping/recession on lingual aspects of mandibular central incisors, and inability to clean food debris from buccal vestibules.
 * **Kotlow's Clinical Classification (Free Tongue Length)**:
   * Measured from the insertion of the lingual frenum at the tongue tip to the ventral insertion:
-    * *Normal*: $> 16\text{ mm}$ of free tongue.
+    * *Normal*: > 16 mm of free tongue.
     * *Class I (Mild)*: 12 to 16 mm.
     * *Class II (Moderate)*: 8 to 11 mm.
     * *Class III (Severe)*: 3 to 7 mm.
-    * *Class IV (Complete Ankyloglossia)*: $< 3\text{ mm}$ (tongue tethered to floor of mouth).
+    * *Class IV (Complete Ankyloglossia)*: < 3 mm (tongue tethered to floor of mouth).
 * **Treatment**:
   * **Frenotomy (Clipping)**: Simple scissor division of the frenum in neonates without suturing.
   * **Frenuloplasty**: Complete transverse incision through the fibrous band followed by longitudinal diamond closure or **Z-plasty** under local anesthesia in older children.
 
----
 
 ### B. Geographic Tongue (Erythema Migrans / Benign Migratory Glossitis)
 * **Definition**: A benign, chronic inflammatory disorder of the tongue of unknown etiology characterized by dynamic, migrating areas of filiform papillae desquamation.
@@ -674,7 +665,6 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
   * **Pathognomonic Microscopic Sign**: Superficial intraepithelial collections of neutrophils forming **Munro Microabscesses (Spongiform Pustules of Kogoj)** within the parakeratin layer.
 * **Management**: Reassurance; topical corticosteroids (Triamcinolone acetonide 0.1% or Clobetasol paste) and zinc supplements if symptomatic.
 
----
 
 ### C. Lingual Thyroid (Choristoma of the Tongue)
 * **Embryology & Pathogenesis**:
@@ -694,7 +684,6 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
   * Mildly symptomatic: **Suppressive Exogenous Levothyroxine Therapy** (elevated TSH drives mass hypertrophy; exogenous T4 suppresses TSH, causing mass shrinkage).
   * Severely obstructive: Surgical excision with **autotransplantation** of diced thyroid fragments into the rectus abdominis muscle, or radioiodine (I-131) ablation.
 
----
 
 ### D. Other Important Tongue Anomalies
 1. **Macroglossia**:
@@ -730,7 +719,6 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
     3. **Non-Toxic Thyroid Enlargement (Goiter)** (Present in ~10-50% of cases).
 * **Treatment**: Simple conservative surgical excision of the redundant submucosal mucosal fold and underlying hyperplastic minor salivary glands (W-plasty or elliptical excision).
 
----
 
 ### B. Congenital Lip Pits & The Van der Woude Syndrome
 * **Classification**:
@@ -749,7 +737,6 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
          2. **Cleft Lip and/or Cleft Palate** (75%)
          3. **Hypodontia** (Congenitally missing second premolars or incisors).
 
----
 
 ### C. Fordyce Granules (Ectopic Sebaceous Glands)
 * **Definition**: A developmental choristoma representing heterotopic collections of mature **sebaceous glands in the oral mucosa** (which is normally completely devoid of pilosebaceous units).
@@ -762,7 +749,6 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
   * **Absence of Hair Follicles**: Distinct from cutaneous sebaceous units, Fordyce granules are completely free of hair shafts or pilar structures.
 * **Management**: Considered a normal anatomical variant rather than a disease; requires patient reassurance only. Biopsy is performed only if misdiagnosed as candidiasis, condyloma, or leukoplakia.
 
----
 
 ### D. Hereditary Gingival Fibromatosis (HGF)
 * **Definition**: A rare, benign, non-hemorrhagic, non-inflammatory, progressive fibrous overgrowth of the attached gingiva.

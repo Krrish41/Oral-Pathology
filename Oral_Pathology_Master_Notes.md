@@ -658,7 +658,7 @@ Salivary neoplasms arise from the secretory acini, intercalated ducts, striated 
 * Both genetic pathways result in constitutive activation of downstream IGF2 growth factor signaling and cellular proliferation.
 
 ### Clinical Presentation & Eponymous Signs
-* **Demographics**: 4th to 6th decade (peak 30-50 years); female preponderance (F:M ~ 2:1).
+* **Demographics**: 4th to 6th decade (peak 30-50 years); female preponderance (F:M ~2:1).
 * **Parotid Gland (85% of cases)**:
  * Location: Most commonly arises in the **superficial lobe** (90%) anterior or inferior to the earlobe.
  * Signs: Painless, slow-growing, firm, smooth or lobulated, non-tender, mobile mass.
@@ -719,7 +719,7 @@ Salivary neoplasms arise from the secretory acini, intercalated ducts, striated 
 
 ### Historical Context & Unique Demographics
 * Originally described by Aldred Scott Warthin in 1929; also termed *Adenolymphoma* (misnomer, as it is strictly epithelial, not a lymphoma).
-* **Age & Gender**: Peak incidence in the 6th to 7th decades (50-70 years); pronounced male predilection (**M:F ~ 5:1**).
+* **Age & Gender**: Peak incidence in the 6th to 7th decades (50-70 years); pronounced male predilection (**M:F ~5:1**).
 * **The Smoking Association**: **Cigarette Smoking** is the single most powerful etiological risk factor (relative risk 8 to 10-fold higher in heavy smokers). Irritants from tobacco smoke enter retrograde through Stensen's duct, causing reactive hyperplasia and oncocytic metaplasia.
 * **Site Exclusivity**: Occurs **almost exclusively in the Parotid Gland** (especially the tail / inferior pole of the superficial lobe overlying the angle of the mandible). Intraoral minor gland Warthin's tumors are extraordinarily rare (< 0.1%).
 * **Bilateral & Multifocal Occurrence**: 10-15% of cases occur bilaterally (synchronous or metachronous) or multicentrically within the same gland.
@@ -850,7 +850,7 @@ In MEC, tumor biological behavior, metastatic potential, and clinical survival c
 
 ### Clinical Hallmarks & The "Indolent Deceiver"
 * **Sites**: Predilection for **Minor Salivary Glands of the Hard Palate** (50% of all AdCCs), followed by the **Submandibular Gland** (30%). Relatively rare in the parotid gland (10-15%).
-* **Demographics**: Peak incidence in the 5th to 7th decades; slight female predilection (F:M ~ 1.2:1).
+* **Demographics**: Peak incidence in the 5th to 7th decades; slight female predilection (F:M ~1.2:1).
 * **Clinical Paradox**: The primary lesion often appears as an innocent, slow-growing, smooth-surfaced, firm mass, deceiving clinicians into diagnosing a benign lesion. However, it is biological dynamite!
 * **Early Pain & Paresthesia (The Neurotropic Warning)**:
  * Up to **60-70% of patients present with localized pain, numbness, facial tingling, or cranial nerve palsy** (e.g., palatal anesthesia, hypesthesia of the lingual or inferior alveolar nerve, or facial nerve paresis) BEFORE a noticeable lump is seen.
@@ -1045,7 +1045,6 @@ Non-neoplastic salivary gland diseases encompass reactive, obstructive, autoimmu
 6. **Non-Inflammatory Non-Neoplastic Parenchymal Disorders**:
  * **Sialadenosis (Sialosis)** (Metabolic/neurogenic bilateral painless parotid acinar hypertrophy).
 
----
 
 ### Mucus Extravasation Phenomenon vs. Mucus Retention Cyst
 ```
@@ -1245,25 +1244,24 @@ Classification requires a total cumulative score of **≥ 4 points** across the 
 
 | Objective Diagnostic Item | Diagnostic Threshold / Criteria | Weighted Point Score |
 | :--- | :--- | :--- |
-| **Labial Salivary Gland Biopsy** | **Focus Score ≥ 1 focus per 4 mm^2** of glandular tissue | **3 Points** |
+| **Labial Salivary Gland Biopsy** | **Focus Score ≥ 1 focus per 4 mm²** of glandular tissue | **3 Points** |
 | **Serum Autoantibodies** | **Anti-SSA / Ro Antibody Positive** | **3 Points** |
 | **Ocular Staining Score** | Score ≥ 5 (or van Bijsterveld score ≥ 4) in at least one eye | **1 Point** |
 | **Schirmer's I Test** | **≤ 5 mm in 5 minutes** in at least one eye (without anesthesia) | **1 Point** |
 | **Unstimulated Salivary Flow** | **≤ 0.1 mL/min** of whole saliva collected over 15 minutes | **1 Point** |
 
----
 
 ### Labial Salivary Gland Biopsy & The Chisholm-Mason Focus Score
 * **Surgical Technique**: A 1.5 cm horizontal incision is made through clinically normal mucosa of the lower labial lip (halfway between midline and commissure), and **at least 4 to 6 separate minor salivary gland lobules** are harvested without damaging the branches of the mental nerve.
 * **Definition of a Focus**: An aggregate / cluster of **≥ 50 mononuclear inflammatory cells (predominantly CD4+ T lymphocytes and plasma cells)** immediately adjacent to or surrounding an intact, non-necrotic salivary acinus.
-* **The Focus Score**: Calculated as the number of lymphocytic foci per **4 mm^2 of glandular tissue area**. A Focus Score of ≥ 1 is diagnostic of Sjogren's syndrome.
+* **The Focus Score**: Calculated as the number of lymphocytic foci per **4 mm² of glandular tissue area**. A Focus Score of ≥ 1 is diagnostic of Sjogren's syndrome.
 
 #### Chisholm-Mason Histological Grading
 * **Grade 0**: No inflammatory infiltrate.
 * **Grade 1**: Slight, diffuse infiltrate without focal clustering.
-* **Grade 2**: Moderate infiltrate; < 1 focus per 4 mm^2.
-* **Grade 3**: **One focus per 4 mm^2** (Diagnostic).
-* **Grade 4**: **More than one focus per 4 mm^2** (Severe diagnostic).
+* **Grade 2**: Moderate infiltrate; < 1 focus per 4 mm².
+* **Grade 3**: **One focus per 4 mm²** (Diagnostic).
+* **Grade 4**: **More than one focus per 4 mm²** (Severe diagnostic).
 
 ### Intraoral Manifestations & Dental Complications
 1. **Severe Xerostomia**: Saliva is thick, ropy, or completely absent; tongue dorsum becomes red, dry, deeply fissured, and completely depapillated ('glazed cobblestone' appearance).
@@ -1297,7 +1295,7 @@ Classification requires a total cumulative score of **≥ 4 points** across the 
  6. Direct trauma from hard food boluses.
 
 ### Clinical Progression: The "Falling Out of Palatal Flesh"
-* **Demographics**: Predominance in adult males (M:F ~ 2:1); average age 40 years.
+* **Demographics**: Predominance in adult males (M:F ~2:1); average age 40 years.
 * **Site**: **Hard Palate in > 75-80% of cases** (typically at the posterolateral hard-soft palate junction); may be unilateral (70%) or bilateral/simultaneous (30%).
 * **Biphasic Clinical Course**:
  * *Early Phase (Days 1 to 7)*: Begins as a painful, erythematous, tender submucosal swelling with a sensation of fullness.
@@ -1463,7 +1461,7 @@ The World Health Organization (WHO Collaborating Centre for Oral Cancer) categor
 ```
 
 ### Proliferative Verrucous Leukoplakia (PVL)
-* Disproportionately affects elderly females (F:M ~ 4:1) with **NO history of tobacco or alcohol use**!
+* Disproportionately affects elderly females (F:M ~4:1) with **NO history of tobacco or alcohol use**!
 * Relentless clinical course: Starts as a benign, slow-growing hyperkeratosis, spreads across gingiva, alveolar ridges, and buccal mucosa, becomes exophytic/warty, and inexorably progresses to **Verrucous Carcinoma or invasive OSCC** in 70–80% of cases despite aggressive repeated excisions.
 
 
@@ -1752,9 +1750,9 @@ The 8th Edition of the AJCC Cancer Staging Manual revolutionized head and neck c
 ### Primary Tumor (T) Staging
 * **TX**: Primary tumor cannot be assessed.
 * **Tis**: Carcinoma in situ (no invasion through basement membrane).
-* **T1**: Tumor ≤ 2	ext{ cm} in greatest dimension AND **	ext{DOI} ≤ 5	ext{ mm}**.
-* **T2**: Tumor ≤ 2 cm with ** DOI > 5 mm and \≤ 10 mm**, OR tumor > 2 cm and ≤ 4 cm with ** DOI \≤ 10 mm**.
-* **T3**: Tumor > 4 cm OR any tumor with ** DOI > 10 mm**.
+* **T1**: Tumor ≤ 2 cm in greatest dimension AND **DOI ≤ 5 mm**.
+* **T2**: Tumor ≤ 2 cm with **DOI > 5 mm and ≤ 10 mm**, OR tumor > 2 cm and ≤ 4 cm with **DOI ≤ 10 mm**.
+* **T3**: Tumor > 4 cm OR any tumor with **DOI > 10 mm**.
 * **T4a (Moderately Advanced)**: Tumor invades through cortical bone (mandible/maxilla), deep extrinsic tongue muscles (genioglossus, hyoglossus, palatoglossus, styloglossus), maxillary sinus, or facial skin.
 * **T4b (Very Advanced)**: Tumor invades masticator space, pterygoid plates, skull base, or encases the internal carotid artery.
 
@@ -1765,7 +1763,7 @@ The 8th Edition of the AJCC Cancer Staging Manual revolutionized head and neck c
 * **N2b**: Multiple ipsilateral nodes, none > 6 cm, without ENE.
 * **N2c**: Bilateral or contralateral nodes, none > 6 cm, without ENE.
 * **N3a**: Any lymph node > 6 cm, without ENE.
-* **N3b**: Metastasis in any lymph node with **Extranodal Extension (ENE^+)**!
+* **N3b**: Metastasis in any lymph node with **Extranodal Extension (ENE⁺)**!
 
 
 #### 5. Comprehensive Multidisciplinary Management
@@ -1875,7 +1873,7 @@ The term 'Epulis' is a non-specific clinical designation for any localized growt
 ### High-Yield Key Points
 - Dental caries is an infectious, transmissible microbiological disease of the calcified tissues of teeth, characterized by demineralization of the inorganic portion and destruction of the organic matrix of the tooth.
 - Keyes & Jordan Triad (1969) / Newbrun's Tetrad: Etiology requires the simultaneous interplay of 4 primary factors: 1. Host (Susceptible tooth surface & saliva), 2. Microflora (Acidogenic plaque bacteria: Streptococcus mutans, Lactobacilli), 3. Substrate (Fermentable dietary carbohydrates, especially sucrose), and 4. Time.
-- Miller's Chemico-Parasitic Theory (1890): Oral bacteria ferment dietary carbohydrates into lactic acid, which dissolves the calcium hydroxyapatite crystals (Ca_{10}(PO_4)_6(OH)_2) of enamel at the critical pH (pH < 5.5).
+- Miller's Chemico-Parasitic Theory (1890): Oral bacteria ferment dietary carbohydrates into lactic acid, which dissolves the calcium hydroxyapatite crystals (Ca₁₀(PO₄)₆(OH)₂) of enamel at the critical pH (pH < 5.5).
 - Four Microscopic Zones of Enamel Caries (from deepest advancing front to superficial surface): 1. Translucent Zone (1% pore volume, earliest front), 2. Dark Zone (2-4% pore volume, positive demineralization-remineralization zone), 3. Body of the Lesion (5-25% pore volume, greatest demineralization), and 4. Surface Zone (relatively intact aprismatic surface, < 1% pore volume maintained by fluoride/salivary remineralization).
 - Five Microscopic Zones of Dentinal Caries: 1. Zone of Normal Dentin, 2. Subtransparent / Sclerotic Dentin (tubular calcification), 3. Transparent Dentin (demineralization without bacteria), 4. Turbid / Infected Dentin (bacterial invasion into tubules), and 5. Zone of Destruction (liquefaction foci and clefts of Miller).
 - Dead tracts: Empty dentinal tubules filled with air resulting from degeneration of odontoblastic processes following acute carious attack.
@@ -1898,7 +1896,7 @@ The term 'Epulis' is a non-specific clinical designation for any localized growt
 * Following ingestion of fermentable sucrose, plaque bacteria rapidly metabolize sugar via glycolysis into **Lactic Acid**.
 * Plaque pH plummets rapidly within 3 to 5 minutes, dropping below the **Critical pH of Enamel (pH 5.5)**:
  * At pH < 5.5, the oral fluids become undersaturated with respect to calcium and phosphate, driving the **dissolution of calcium hydroxyapatite**:
- Ca_{10}( PO_4)_6( OH)_2 + 8 H^+ \rightleftharpoons 10 Ca^{2+} + 6 HPO_4^{2-} + 2 H_2 O
+ Ca₁₀(PO₄)₆(OH)₂ + 8H⁺ ⇌ 10Ca²⁺ + 6HPO₄²⁻ + 2H₂O
 * Salivary bicarbonate buffers gradually restore pH to baseline over 30 to 60 minutes (**The Stephan Curve**).
 * **Critical pH of Root Dentin / Cementum**: **pH 6.2 to 6.7** (root surfaces demineralize much more rapidly than enamel!).
 
@@ -2206,7 +2204,6 @@ Development of teeth in excess of the normal dental formula, arising from hypera
  1. *Genetic Architecture*: Mutations and polymorphisms in **IRF6** (Interferon Regulatory Factor 6; Van der Woude syndrome), **MSX1**, **TGFB3**, **FGFR1**, **TBX22** (X-linked cleft palate with ankyloglossia), and chromosomal aneuploidies (Trisomy 13 / Patau syndrome, Trisomy 18 / Edwards syndrome).
  2. *Maternal Environmental Teratogens*: Maternal cigarette smoking (2-fold risk), alcohol abuse (fetal alcohol syndrome), maternal epilepsy medications (**Phenytoin, Carbamazepine, Valproic Acid**), systemic retinoic acid (isotretinoin), and maternal **Folic Acid Deficiency**.
 
----
 
 ### Embryological Mechanisms of Failure
 ```
@@ -2227,7 +2224,6 @@ CLEFT LIP & ALVEOLAR CLEFT ▼
 * **Cleft Lip Mechanism (Week 6)**: The medial nasal processes merge to form the philtrum and primary palate. The bilateral maxillary processes grow forward to fuse with the globular process of the medial nasal process. A deficiency or failure of mesodermal migration and proliferation results in breakdown of the epithelial seam, leaving a cleft of the upper lip and primary alveolus.
 * **Cleft Palate Mechanism (Weeks 8-10)**: Early in development, the secondary palatal shelves hang vertically on either side of the large, developing tongue. During week 8, the fetal head extends, the mandible grows forward, and the tongue descends into the floor of the mouth. This permits the palatal shelves to **elevate horizontally**, approximate in the midline, and fuse with each other and the descending nasal septum. Failure of tongue descent, micrognathia, defective shelf elevation, or persistence of the medial epithelial seam produces an open cleft palate.
 
----
 
 ### Clinical Classifications of Clefts
 1. **The Veau Classification (1931)**:
@@ -2237,7 +2233,6 @@ CLEFT LIP & ALVEOLAR CLEFT ▼
  * **Veau Class IV**: Complete **Bilateral Cleft** involving the palate, alveolus, and lip bilaterally, completely isolating the premaxillary segment (*prolabium*) from the lateral maxillary segments.
 2. **Kernahan's Striped "Y" Classification**: A symbolic diagrammatic system where the stem of the 'Y' represents the secondary palate (divided into soft palate, hard palate), and the two arms represent the primary palate (alveolus, lip, floor of nose). Numbers 1 to 9 designate specific anatomical subunits.
 
----
 
 ### Multidisciplinary Management Timeline
 ```
@@ -2271,7 +2266,7 @@ CLEFT LIP & ALVEOLAR CLEFT ▼
  1. **Age ≥ 10 Weeks**
  2. **Body Weight ≥ 10 Pounds (~4.5 kg)**
  3. **Hemoglobin ≥ 10 g/dL**
- 4. **White Blood Cell Count < 10,000/µ L**
+ 4. **White Blood Cell Count < 10,000/µL**
  * *Techniques*: **Millard's Rotation-Advancement Flap** (advances lateral flap into upper lip while rotating medial philtral element downward) or **Tennison-Randall Triangular Flap**.
 3. **Palatoplasty (Palate Repair)**:
  * Timed between 9 and 18 months of age: early enough to allow normal velopharyngeal sphincter closure and speech development, yet late enough to avoid severe iatrogenic scarring that restricts midfacial maxillary growth.
@@ -2296,7 +2291,6 @@ Developmental jaw deformities involve anomalies in size, shape, position, or sym
  * Results from postnatal injury, birth trauma (forceps delivery), neonatal septic arthritis, or mastoiditis causing destruction or infection of the **Condylar Growth Center of the Mandible**.
  * Leads to **Temporomandibular Joint (TMJ) Ankylosis** during childhood. Because the condyle is the primary growth center driving downward and forward mandibular expansion, unilateral ankylosis produces severe facial asymmetry with chin deviation to the affected side, while bilateral ankylosis produces the classic **'Bird-Face' (Vogelgesicht) Deformity** with extreme mandibular retrusion and class II malocclusion.
 
----
 
 ### B. Pierre Robin Sequence (The Life-Threatening Airway Cascade)
 * **Nomenclature**: Designated as a *Sequence* rather than a *Syndrome* because an initial primary physical developmental malformation triggers an inescapable domino-effect chain of secondary and tertiary structural defects!
@@ -2333,7 +2327,6 @@ Developmental jaw deformities involve anomalies in size, shape, position, or sym
  * *Nasopharyngeal Airway Tube*: Bridging the base of tongue.
  * *Surgical Interventions*: **Tongue-Lip Adhesion (Glossopexy)** (anchoring the tongue to the lower lip to keep the airway patent) or modern **Mandibular Distraction Osteogenesis (MDO)** (bilateral mandibular osteotomies with distraction devices that lengthen the mandible by 1 mm/day, pulling the tongue base forward permanently and avoiding tracheostomy).
 
----
 
 ### C. Macrognathia
 * **Definition**: An abnormally large, overdeveloped jaw (most commonly the mandible: Mandibular Prognathism).
@@ -2342,7 +2335,6 @@ Developmental jaw deformities involve anomalies in size, shape, position, or sym
  2. *Acromegaly*: Growth hormone hypersecretion in adulthood (pituitary acidophil adenoma); stimulates secondary chondrogenesis in the mandibular condylar cartilage, causing progressive anterior mandibular growth, Class III malocclusion, teeth spacing (diastema), and macroglossia.
  3. *Paget's Disease of Bone (Osteitis Deformans)*: Massive expansile remodeling of the maxilla ('lion-like face' / leontiasis ossea).
 
----
 
 ### D. Hemifacial Microsomia (Goldenhar Syndrome / OAV Spectrum)
 * **Definition**: A complex congenital syndrome characterized by asymmetric hypoplasia of structures derived from the **First and Second Branchial (Pharyngeal) Arches**.
@@ -2398,7 +2390,6 @@ Developmental jaw deformities involve anomalies in size, shape, position, or sym
 * **The Post-Pubertal Miracle**: Following puberty (around age 14 to 18 years), bone remodeling halts spontaneously. Osteoclastic activity ceases, giant cells disappear, and the radiolucent fibrous lesions undergo **progressive remineralization and bone sclerosis**, restoring facial symmetry by the 3rd to 4th decade.
 * *Surgical Rule*: **Aggressive surgery during childhood is contraindicated** (curettage triggers rapid, aggressive rebound exacerbations). Management is strictly conservative observation; cosmetic re-contouring / ostectomy is deferred until adulthood after lesion stabilization.
 
----
 
 ### B. Cleidocranial Dysplasia (Cleidocranial Dysostosis)
 * **Definition**: A generalized autosomal dominant skeletal dysplasia characterized by defective intramembranous and endochondral ossification, predominantly affecting the clavicles, skull, and dentition.
@@ -2463,7 +2454,6 @@ Developmental jaw deformities involve anomalies in size, shape, position, or sym
 
 The tongue develops during the 4th to 8th weeks from five embryological swellings: the **Tuberculum Impar** and two **Lateral Lingual Swellings** (from the first branchial arch, forming the anterior 2/3), the **Copula of His** (second arch), and the **Hypopharyngeal Eminence** (third and fourth arches, forming the posterior 1/3).
 
----
 
 ### A. Ankyloglossia ("Tongue-Tie")
 * **Pathogenesis**: An abnormally short, thick, fibrous, or anteriorly attached **Lingual Frenum** that fuses the ventral tip of the tongue to the lingual alveolar mucosa or floor of the mouth.
@@ -2484,7 +2474,6 @@ The tongue develops during the 4th to 8th weeks from five embryological swelling
  * **Frenotomy (Clipping)**: Simple scissor division of the frenum in neonates without suturing.
  * **Frenuloplasty**: Complete transverse incision through the fibrous band followed by longitudinal diamond closure or **Z-plasty** under local anesthesia in older children.
 
----
 
 ### B. Geographic Tongue (Erythema Migrans / Benign Migratory Glossitis)
 * **Definition**: A benign, chronic inflammatory disorder of the tongue of unknown etiology characterized by dynamic, migrating areas of filiform papillae desquamation.
@@ -2501,7 +2490,6 @@ The tongue develops during the 4th to 8th weeks from five embryological swelling
  * **Pathognomonic Microscopic Sign**: Superficial intraepithelial collections of neutrophils forming **Munro Microabscesses (Spongiform Pustules of Kogoj)** within the parakeratin layer.
 * **Management**: Reassurance; topical corticosteroids (Triamcinolone acetonide 0.1% or Clobetasol paste) and zinc supplements if symptomatic.
 
----
 
 ### C. Lingual Thyroid (Choristoma of the Tongue)
 * **Embryology & Pathogenesis**:
@@ -2521,7 +2509,6 @@ The tongue develops during the 4th to 8th weeks from five embryological swelling
  * Mildly symptomatic: **Suppressive Exogenous Levothyroxine Therapy** (elevated TSH drives mass hypertrophy; exogenous T4 suppresses TSH, causing mass shrinkage).
  * Severely obstructive: Surgical excision with **autotransplantation** of diced thyroid fragments into the rectus abdominis muscle, or radioiodine (I-131) ablation.
 
----
 
 ### D. Other Important Tongue Anomalies
 1. **Macroglossia**:
@@ -2558,7 +2545,6 @@ The tongue develops during the 4th to 8th weeks from five embryological swelling
  3. **Non-Toxic Thyroid Enlargement (Goiter)** (Present in ~10-50% of cases).
 * **Treatment**: Simple conservative surgical excision of the redundant submucosal mucosal fold and underlying hyperplastic minor salivary glands (W-plasty or elliptical excision).
 
----
 
 ### B. Congenital Lip Pits & The Van der Woude Syndrome
 * **Classification**:
@@ -2577,7 +2563,6 @@ The tongue develops during the 4th to 8th weeks from five embryological swelling
  2. **Cleft Lip and/or Cleft Palate** (75%)
  3. **Hypodontia** (Congenitally missing second premolars or incisors).
 
----
 
 ### C. Fordyce Granules (Ectopic Sebaceous Glands)
 * **Definition**: A developmental choristoma representing heterotopic collections of mature **sebaceous glands in the oral mucosa** (which is normally completely devoid of pilosebaceous units).
@@ -2590,7 +2575,6 @@ The tongue develops during the 4th to 8th weeks from five embryological swelling
  * **Absence of Hair Follicles**: Distinct from cutaneous sebaceous units, Fordyce granules are completely free of hair shafts or pilar structures.
 * **Management**: Considered a normal anatomical variant rather than a disease; requires patient reassurance only. Biopsy is performed only if misdiagnosed as candidiasis, condyloma, or leukoplakia.
 
----
 
 ### D. Hereditary Gingival Fibromatosis (HGF)
 * **Definition**: A rare, benign, non-hemorrhagic, non-inflammatory, progressive fibrous overgrowth of the attached gingiva.
@@ -2924,7 +2908,7 @@ The tongue develops during the 4th to 8th weeks from five embryological swelling
 
 ### High-Yield Key Points
 - Fibro-Osseous Lesions of the Jaws: A diverse group of conditions characterized by the replacement of normal host bone architecture by a cellular fibrous connective tissue stroma within which mineralized bone (woven/lamellar) or cementum-like material is deposited.
-- Fibrous Dysplasia (FD): Benign fibro-osseous lesion caused by postzygotic activating somatic mutations in the **GNAS gene** (chromosome 20q13, encoding the alpha-subunit of stimulatory G-protein, Glpha_s), resulting in constitutive adenylate cyclase activation and osteoblast dysregulation. Types: 1. Monostotic (80-85%; single bone, maxilla > mandible), 2. Polyostotic (Jaffe-Lichtenstein: multiple bones + café-au-lait spots with irregular 'Coast of Maine' borders; McCune-Albright: polyostotic FD + café-au-lait spots + hyperfunctioning endocrinopathies, precocious puberty in young females).
+- Fibrous Dysplasia (FD): Benign fibro-osseous lesion caused by postzygotic activating somatic mutations in the **GNAS gene** (chromosome 20q13, encoding the alpha-subunit of stimulatory G-protein, Gαₛ), resulting in constitutive adenylate cyclase activation and osteoblast dysregulation. Types: 1. Monostotic (80-85%; single bone, maxilla > mandible), 2. Polyostotic (Jaffe-Lichtenstein: multiple bones + café-au-lait spots with irregular 'Coast of Maine' borders; McCune-Albright: polyostotic FD + café-au-lait spots + hyperfunctioning endocrinopathies, precocious puberty in young females).
 - Histological Hallmark of Fibrous Dysplasia: Irregular, curvilinear, C-shaped or fishhook-shaped trabeculae of immature **Woven Bone** lacking osteoblastic rimming, scattered within a moderately cellular fibrous stroma, creating the classic **'Chinese Characters' or 'Chinese Letter' Pattern**. Radiograph: Classic **'Ground-Glass' or 'Orange-Peel' (Peau d'orange)** radiopacity blending imperceptibly into surrounding normal bone.
 - Paget's Disease of Bone (Osteitis Deformans): Chronic metabolic skeletal disorder of elderly individuals (> 60 years) characterized by unrestrained osteoclastic resorption followed by chaotic, disorganized osteoblastic bone deposition. Hallmark: Massive enlargement of the cranium and maxilla ('dentures become too tight; hat size increases'). Biochemically: **Markedly elevated Serum Alkaline Phosphatase (SAP)** with normal calcium and phosphate. Radiograph: **'Cotton-Wool' Appearance** and generalized hypercementosis. Histology: Pathognomonic **'Jigsaw Puzzle' or 'Mosaic' Pattern** of bone with irregular basophilic reversal lines. Malignant risk: 1% progress to **Osteosarcoma**.
 - Central Giant Cell Granuloma (CGCG): Benign intraosseous destructive lesion occurring in young patients (< 30y, F>M); 70% in anterior mandible crossing the midline. Histology: Proliferation of multinucleated osteoclast-like giant cells in a cellular spindle-cell stroma with hemorrhage, hemosiderin, and reactive bone formation. Must rule out **Hyperparathyroidism (Brown Tumor)** by measuring serum calcium, phosphate, and PTH!
@@ -2946,7 +2930,7 @@ The tongue develops during the 4th to 8th weeks from five embryological swelling
 
 ### Molecular Genetics: The GNAS Mutation
 * Arises from a postzygotic missense somatic mutation in the **GNAS1 gene** at chromosome **20q13.2–13.3**.
-* Encodes the lpha-subunit of the stimulatory G-protein (Glpha_s).
+* Encodes the α-subunit of the stimulatory G-protein (Gαₛ).
 * The mutation inhibits intrinsic GTPase activity, locking the adenylate cyclase pathway in a continuously active state, driving continuous intracellular cyclic AMP (cAMP) accumulation and unregulated osteoblastic proliferation.
 
 ### Clinical & Radiographic Hallmarks
@@ -3137,9 +3121,9 @@ Introduced by Gösta Gustafson in 1950; utilizes longitudinal ground sections (~
 ```
 
 ### The Formula & Calculation
-	ext{Total Score } (X) = A + P + S + C + R + T
-\mathbf{	ext{Estimated Age}} = 11.43 + (4.56 imes X)
-* Standard error of estimation: ± 3.63	ext{ years}.
+Total Score (X) = A + P + S + C + R + T
+Estimated Age = 11.43 + (4.56 × X)
+* Standard error of estimation: ± 3.63 years.
 * Modified by **Johanson (1971)** using independent regression weights for each parameter to improve accuracy.
 
 
@@ -3179,9 +3163,9 @@ Introduced by Gösta Gustafson in 1950; utilizes longitudinal ground sections (~
 * **Anatomy**: Palatal rugae (plicae palatinae transversae) are 3 to 7 asymmetric transverse mucosal ridges on the anterior hard palate radiating laterally from the incisive papilla.
 * **Forensic Value**: Rugae are remarkably shielded inside the oral cavity by the dental arches, tongue, and cheeks, surviving high heat, thermal burns, and severe decomposition when fingerprints and facial features are destroyed.
 * **Lysell Classification (1958)**:
- * *Primary Rugae*: Length > 5	ext{ mm} (most forensically significant).
- * *Secondary Rugae*: Length 3	ext{ to }5	ext{ mm}.
- * *Fragmentary Rugae*: Length < 3	ext{ mm}.
+ * *Primary Rugae*: Length > 5 mm (most forensically significant).
+ * *Secondary Rugae*: Length 3 to 5 mm.
+ * *Fragmentary Rugae*: Length < 3 mm.
 
 ### Bite Mark Analysis Protocol (ABFO Guidelines)
 ```
@@ -3262,7 +3246,7 @@ SALIVARY DNA SWABBING METRIC PHOTOGRAPHY DENTAL CAST COMPARISON
 ### Comprehensive WHO Odontogenic Tumor Matrix
 | Neoplasm | Origin & Genetics | Histological Subtypes & Hallmark Pattern | Calcifications & Stroma | Behavior & Recommended Margins |
 | :--- | :--- | :--- | :--- | :--- |
-| **Conventional Solid Ameloblastoma** | Odontogenic epithelium; **BRAF V600E** (mandible, \sim 80%), **SMO** (maxilla) | **Follicular** (islands with central stellate reticulum & peripheral palisaded columnar cells), **Plexiform** (anastomosing cords), **Acanthomatous** (squamous metaplasia) | None (purely epithelial); fibrous connective tissue stroma | **Locally aggressive, infiltrative** into cancellous bone beyond radiographic margin; requires **Segmental resection with 1.0-1.5 cm safe bone margins** |
+| **Conventional Solid Ameloblastoma** | Odontogenic epithelium; **BRAF V600E** (mandible, ~80%), **SMO** (maxilla) | **Follicular** (islands with central stellate reticulum & peripheral palisaded columnar cells), **Plexiform** (anastomosing cords), **Acanthomatous** (squamous metaplasia) | None (purely epithelial); fibrous connective tissue stroma | **Locally aggressive, infiltrative** into cancellous bone beyond radiographic margin; requires **Segmental resection with 1.0-1.5 cm safe bone margins** |
 | **Unicystic Ameloblastoma** | Cystic transformation of odontogenic epithelium | **Luminal** (confined to lining), **Intraluminal** (polypoid mass into lumen), **Mural** (infiltrates into fibrous capsule wall) | None | Mural subtype behaves like solid ameloblastoma; Luminal/Intraluminal managed by enucleation + Carnoy's solution |
 | **Calcifying Epithelial Odontogenic Tumor (CEOT / Pindborg)** | Dental lamina / Stratum intermedium | Sheets of polyhedral epithelial cells with distinct borders, prominent intercellular bridges, and marked nuclear pleomorphism (without mitosis) | **Congo red (+) amyloid** with apple-green birefringence; concentric **Liesegang calcifications** | Locally invasive; Conservative resection / hemimandibulectomy (1 cm clear margins; 15% recurrence) |
 | **Adenomatoid Odontogenic Tumor (AOT)** | Dental lamina complex; **"Two-Thirds Tumor"** | Well-demarcated thick fibrous capsule enclosing whorled rosette-like masses and **duct-like tubular spaces** lined by columnar cells | Scanty eosinophilic dentinoid / calcospherites | **Completely benign, encapsulated**; enucleation with simple curettage; recurrence is virtually zero |
@@ -3279,7 +3263,7 @@ SALIVARY DNA SWABBING METRIC PHOTOGRAPHY DENTAL CAST COMPARISON
 | **Warthin Tumor (Papillary Cystadenoma Lymphomatosum)** | Second most common benign tumor; **Parotid gland exclusively**; bilateral (10%) | Cystic spaces with papillary projections lined by a **bilayered oncocytic epithelium** (tall columnar luminal cells with dark nuclei) over a dense lymphoid stroma with germinal centers | Strongly linked to **Cigarette smoking** (8-fold risk); mtDNA deletions | Benign, soft, fluctuant; superficial parotidectomy; recurrence < 2% |
 | **Mucoepidermoid Carcinoma (MEC)** | **Most common malignant salivary tumor in children and adults**; Parotid (50%), Palate (30%) | Triad of cells: **Mucous-secreting goblet cells** (mucin-filled), **Epidermoid/Squamous cells**, and **Intermediate/Basaloid progenitor cells** | **t(11;19)(q21;p13) translocation creating CRTC1-MAML2 fusion** | Graded as Low, Intermediate, High; Low-grade: Wide local excision (95% survival); High-grade: Radical resection + neck dissection |
 | **Adenoid Cystic Carcinoma (ACC)** | Most common malignancy of **minor salivary glands (Palate)**; Submandibular gland | **Cribriform ("Swiss-cheese")**, Tubular, and Solid patterns; small basaloid cells surrounding pseudolumens with hyaline cylinders | **t(6;9)(q22-23;p23-24) creating MYB-NFIB fusion** | **Marked neurotropism (perineural invasion)** causing early pain; relentless late distant lung/bone metastasis; requires radical resection + postoperative radiation |
-| **Acinic Cell Carcinoma** | Almost exclusively in **Parotid gland (> 85%)**; Serous acinar differentiation | Solid sheets, microcystic, or follicular patterns composed of **serous acinar cells packed with zymogen secretory granules** | PAS-positive, **Diastase-resistant** cytoplasmic zymogen granules | Low-grade malignant potential; superficial/total parotidectomy; 10-year survival \approx 85-90% |
+| **Acinic Cell Carcinoma** | Almost exclusively in **Parotid gland (> 85%)**; Serous acinar differentiation | Solid sheets, microcystic, or follicular patterns composed of **serous acinar cells packed with zymogen secretory granules** | PAS-positive, **Diastase-resistant** cytoplasmic zymogen granules | Low-grade malignant potential; superficial/total parotidectomy; 10-year survival ≈ 85-90% |
 
 
 #### 5. Syndromic Associations in Oral & Maxillofacial Pathology

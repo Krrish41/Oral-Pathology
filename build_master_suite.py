@@ -264,7 +264,7 @@ li {{
         <h1 class="chapter-title">{ch['title']}</h1>
         
         <div class="pearl-box">
-            <strong>Clinical &amp; Histopathological Pearl:</strong> {clean_latex(ch['clinical_pearl'])}
+            <strong>Clinical &amp; Histopathological Pearl:</strong> {VAULT.inline(clean_latex(ch['clinical_pearl']))}
         </div>
         """)
 
@@ -277,7 +277,7 @@ li {{
 
         for sec in ch["sections"]:
             html_parts.append(f"""<h3 class="section-title">{sec['title']}</h3>""")
-            html_parts.append(parse_markdown_to_html(sec["content"]))
+            html_parts.append(VAULT.print_section(sec["content"], parse_markdown_to_html, clean_latex))
 
         html_parts.append("</div>")
 
@@ -304,7 +304,7 @@ def generate_interactive_dashboard(chapters):
                 "name": sec["title"],
                 "badge": "Histopathologic Criterion",
                 "hemodynamics": "Pathognomonic Microscopic Sign",
-                "summary": clean_latex(sec["content"][:220].strip()) + "..."
+                "summary": VAULT.summary(clean_latex(sec["content"]))
             })
         custom_types = {
             "title": f"Histopathological Classifications: {ch['title']}",
@@ -2007,29 +2007,17 @@ def generate_interactive_dashboard(chapters):
 
                 const curated = [
                     {{ key: 'auto', label: 'Auto', voice: null }},
-                    {{ key: 'us', label: 'American', voice: pickVoice('en-US') }},
-                    {{ key: 'gb', label: 'British', voice: pickVoice('en-GB') }},
-                    {{ key: 'in', label: 'Indian', voice: pickVoice('en-IN') }},
-                    {{ key: 'au', label: 'Australian', voice: pickVoice('en-AU') }}
+                    {{ key: 'us', label: 'US', voice: pickVoice('en-US') }},
+                    {{ key: 'gb', label: 'UK', voice: pickVoice('en-GB') }},
+                    {{ key: 'in', label: 'India', voice: pickVoice('en-IN') }},
+                    {{ key: 'au', label: 'Australia', voice: pickVoice('en-AU') }}
                 ].filter(item => item.key === 'auto' || item.voice !== null);
 
                 availableVoices = curated;
-                const select = document.getElementById('audioVoiceSelect');
-                if (!select) return;
-
                 const savedKey = localStorage.getItem('bds_curated_voice_key') || 'auto';
-                select.innerHTML = '';
-
-                curated.forEach(item => {{
-                    const opt = document.createElement('option');
-                    opt.value = item.key;
-                    opt.textContent = item.label;
-                    if (item.key === savedKey) {{
-                        opt.selected = true;
-                        selectedVoice = item.voice;
-                    }}
-                    select.appendChild(opt);
-                }});
+                const chosen = curated.find(item => item.key === savedKey) || curated[0];
+                selectedVoice = chosen.voice;
+                CoreEngine.playerChoices('voice', curated.map(item => [item.key, item.label]), chosen.key);
             }};
 
             updateVoices();
@@ -2277,8 +2265,7 @@ def generate_interactive_dashboard(chapters):
             const nowEl = document.getElementById('audioCurrentTime'), durEl = document.getElementById('audioDuration');
             if (nowEl) nowEl.innerText = formatTime(audioElapsedSec);
             if (durEl) durEl.innerText = formatTime(estTotalDurationSec);
-            const speedEl = document.getElementById('playerSpeed');
-            if (speedEl) speedEl.value = String(rate);
+            CoreEngine.playerChoose('speed', String(rate));
             if (isAudioPlaying) {{
                 window.speechSynthesis.cancel();
                 speakCurrentSentence();
@@ -2639,10 +2626,8 @@ def generate_interactive_dashboard(chapters):
                 btn.classList.toggle('active', isMatch);
                 btn.setAttribute('aria-selected', isMatch ? 'true' : 'false');
                 btn.setAttribute('tabindex', isMatch ? '0' : '-1');
-                if (isMatch) {{
-                    btn.scrollIntoView({{ behavior: 'smooth', block: 'nearest', inline: 'center' }});
-                }}
             }});
+            CoreEngine.centerActiveTab();
 
             // Sync URL query (?tab=...)
             try {{
@@ -2675,7 +2660,7 @@ def generate_interactive_dashboard(chapters):
                 return `
                     <div class="master-essay-content">
                         <div class="pearl-card">
-                            <strong style="color: var(--accent-primary);">Histopathological Pearl:</strong> ${{ch.clinical_pearl}}
+                            <strong style="color: var(--accent-primary);">Histopathological Pearl:</strong> ${{CoreEngine.inline(ch.clinical_pearl)}}
                         </div>
                         ${{ch.sections.map(sec => `
                             <div class="essay-section-card">
@@ -2696,7 +2681,7 @@ def generate_interactive_dashboard(chapters):
                                 <span class="layman-badge">Intuitive pathology analogy</span>
                                 <h3 class="layman-title">${{layman.title}}</h3>
                             </div>
-                            <div class="layman-body">${{layman.analogy}}</div>
+                            <div class="layman-body">${{CoreEngine.inline(layman.analogy)}}</div>
                         </div>
                     </div>
                 `;
@@ -2745,7 +2730,7 @@ def generate_interactive_dashboard(chapters):
                                 </div>
                                 <button class="viva-reveal-btn" onclick="toggleVivaAnswer(this)">Tap to Reveal Answer</button>
                                 <div class="viva-ans">
-                                    <strong>Pathognomonic Answer:</strong> ${{ch.flashcards[idx] ? ch.flashcards[idx].a : ch.clinical_pearl}}
+                                    <strong>Pathognomonic Answer:</strong> ${{CoreEngine.inline(ch.flashcards[idx] ? ch.flashcards[idx].a : ch.clinical_pearl)}}
                                 </div>
                             </div>
                         `).join('')}}
@@ -2862,7 +2847,7 @@ def generate_interactive_dashboard(chapters):
             const codeBlocks = [];
             text = text.replace(/```([\\s\\S]*?)```/g, (m, code) => {{
                 const id = `__CODE_BLOCK_${{codeBlocks.length}}__`;
-                codeBlocks.push(`<pre class="algorithm-block"><code>${{code.trim()}}</code></pre>`);
+                codeBlocks.push(`<pre class="algorithm-block"><code>${{CoreEngine.boxText(code.trim())}}</code></pre>`);
                 return id;
             }});
 
@@ -3090,11 +3075,11 @@ def generate_interactive_dashboard(chapters):
             const textEl = document.getElementById('flashcardText');
             const tagEl = document.getElementById('flashcardTag');
             if (isFlashcardFlipped) {{
-                textEl.innerText = card.a;
+                textEl.innerHTML = CoreEngine.inline(card.a.replace(/&/g, '&amp;').replace(/</g, '&lt;'));
                 tagEl.innerText = `ANSWER (CARD ${{currentFlashcardIdx + 1}} OF ${{ch.flashcards.length}})`;
                 tagEl.style.color = '#c084fc';
             }} else {{
-                textEl.innerText = card.q;
+                textEl.innerHTML = CoreEngine.inline(card.q.replace(/&/g, '&amp;').replace(/</g, '&lt;'));
                 tagEl.innerText = `QUESTION (CARD ${{currentFlashcardIdx + 1}} OF ${{ch.flashcards.length}})`;
                 tagEl.style.color = '';
             }}
