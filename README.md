@@ -1,6 +1,6 @@
-<p align="center"><img src="favicon.svg" width="88" alt="Oral Pathology Pro icon"></p>
+<p align="center"><img src="favicon.svg" width="88" alt="Oral Pathology icon"></p>
 
-# Oral Pathology Pro
+# Oral Pathology
 
 **Year III** in the [BDS Clinical Vault](https://krrish41.github.io/bds-vault/): Odontogenic tumours and cysts, salivary gland disease, potentially malignant disorders and cancer, caries, infections, bone disease and forensic odontology.
 
@@ -97,13 +97,13 @@ Every pathological condition in this monograph strictly adheres to the universit
 
 ## Books behind the notes
 
-The code after a fact names the book and the page, so you can open it and check. Where two books differ, the notes give the answer to write first and still cite both.
+The standard textbooks and notes for this paper.
 
-| Code | Book | Authors | Page numbers |
-| :--- | :--- | :--- | :--- |
-| `` | Shafer's Textbook of Oral Pathology |  |  |
-| `` | Neville, Oral and Maxillofacial Pathology |  |  |
-| `` | Cawson's Essentials of Oral Pathology and Oral Medicine |  |  |
+| Book |
+| :--- |
+| Shafer's Textbook of Oral Pathology |
+| Neville, Oral and Maxillofacial Pathology |
+| Cawson's Essentials of Oral Pathology and Oral Medicine |
 
 These are study notes, not clinical guidance. Check every drug dose in a current formulary before using it on a patient.
 
@@ -111,15 +111,15 @@ These are study notes, not clinical guidance. Check every drug dose in a current
 
 | Year | Subject | Topics | Website | Notes (PDF) | Repository |
 | :--- | :--- | ---: | :--- | :--- | :--- |
-| III | **General Surgery Pro** | 24 | [Open](https://krrish41.github.io/general-surgery/) | [Download](https://krrish41.github.io/general-surgery/General_Surgery_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/general-surgery) |
-| III | **General Medicine Pro** | 21 | [Open](https://krrish41.github.io/General-Medicine/) | [Download](https://krrish41.github.io/General-Medicine/General_Medicine_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/General-Medicine) |
-| III | **Oral Pathology Pro (this one)** | 21 | [Open](https://krrish41.github.io/Oral-Pathology/) | [Download](https://krrish41.github.io/Oral-Pathology/Oral_Pathology_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/Oral-Pathology) |
-| IV | **Prosthodontics Pro** | 266 | [Open](https://krrish41.github.io/prosthodontics/) | [Download](https://krrish41.github.io/prosthodontics/Prosthodontics_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/prosthodontics) |
-| IV | **Oral and Maxillofacial Surgery Pro** | 480 | [Open](https://krrish41.github.io/oral-surgery/) | [Download](https://krrish41.github.io/oral-surgery/Oral_Surgery_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/oral-surgery) |
-| IV | **Periodontology Pro** | 308 | [Open](https://krrish41.github.io/periodontology/) | [Download](https://krrish41.github.io/periodontology/Periodontology_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/periodontology) |
-| IV | **Orthodontics Pro** | 115 | [Open](https://krrish41.github.io/orthodontics/) | [Download](https://krrish41.github.io/orthodontics/Orthodontics_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/orthodontics) |
-| IV | **Oral Medicine and Radiology Pro** | 971 | [Open](https://krrish41.github.io/oral-medicine-radiology/) | [Download](https://krrish41.github.io/oral-medicine-radiology/Oral_Medicine_and_Radiology_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/oral-medicine-radiology) |
-| IV | **Pedodontics Pro** | 450 | [Open](https://krrish41.github.io/pedodontics/) | [Download](https://krrish41.github.io/pedodontics/Pedodontics_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/pedodontics) |
+| III | **General Surgery** | 24 | [Open](https://krrish41.github.io/general-surgery/) | [Download](https://krrish41.github.io/general-surgery/General_Surgery_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/general-surgery) |
+| III | **General Medicine** | 21 | [Open](https://krrish41.github.io/General-Medicine/) | [Download](https://krrish41.github.io/General-Medicine/General_Medicine_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/General-Medicine) |
+| III | **Oral Pathology (this one)** | 21 | [Open](https://krrish41.github.io/Oral-Pathology/) | [Download](https://krrish41.github.io/Oral-Pathology/Oral_Pathology_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/Oral-Pathology) |
+| IV | **Prosthodontics** | 266 | [Open](https://krrish41.github.io/prosthodontics/) | [Download](https://krrish41.github.io/prosthodontics/Prosthodontics_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/prosthodontics) |
+| IV | **Oral and Maxillofacial Surgery** | 480 | [Open](https://krrish41.github.io/oral-surgery/) | [Download](https://krrish41.github.io/oral-surgery/Oral_Surgery_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/oral-surgery) |
+| IV | **Periodontology** | 308 | [Open](https://krrish41.github.io/periodontology/) | [Download](https://krrish41.github.io/periodontology/Periodontology_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/periodontology) |
+| IV | **Orthodontics** | 115 | [Open](https://krrish41.github.io/orthodontics/) | [Download](https://krrish41.github.io/orthodontics/Orthodontics_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/orthodontics) |
+| IV | **Oral Medicine and Radiology** | 971 | [Open](https://krrish41.github.io/oral-medicine-radiology/) | [Download](https://krrish41.github.io/oral-medicine-radiology/Oral_Medicine_and_Radiology_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/oral-medicine-radiology) |
+| IV | **Pedodontics** | 450 | [Open](https://krrish41.github.io/pedodontics/) | [Download](https://krrish41.github.io/pedodontics/Pedodontics_Master_Notes.pdf) | [GitHub](https://github.com/Krrish41/pedodontics) |
 
 ## For developers
 

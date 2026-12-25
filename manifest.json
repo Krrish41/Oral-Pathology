@@ -1,6 +1,6 @@
 {
-  "name": "Oral Pathology Pro | BDS Clinical Vault",
-  "short_name": "Pathology Pro",
+  "name": "Oral Pathology | BDS Clinical Vault",
+  "short_name": "Oral Pathology",
   "description": "Odontogenic tumours and cysts, salivary gland disease, potentially malignant disorders and cancer, caries, infections, bone disease and forensic odontology.",
   "start_url": "./index.html",
   "scope": "./",

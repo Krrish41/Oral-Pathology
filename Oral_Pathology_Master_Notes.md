@@ -1,4 +1,4 @@
-# Oral Pathology Pro: Master Notes
+# Oral Pathology: Master Notes
 
 All subjects and their PDFs: [BDS Clinical Vault](https://krrish41.github.io/bds-vault/)
 
@@ -6,9 +6,9 @@ All subjects and their PDFs: [BDS Clinical Vault](https://krrish41.github.io/bds
 
 **Books behind these notes**
 
-- Shafer's Textbook of Oral Pathology
-- Neville, Oral and Maxillofacial Pathology
-- Cawson's Essentials of Oral Pathology and Oral Medicine
+- **Shafer's Textbook of Oral Pathology**
+- **Neville, Oral and Maxillofacial Pathology**
+- **Cawson's Essentials of Oral Pathology and Oral Medicine**
 
 ## Contents
 
@@ -2046,7 +2046,12 @@ Nerve fibers are coated with insulating Schwann cells. In a Schwannoma (Neurilem
                         
                                  [ HOST ]
                              (Tooth & Saliva)
-                                  /                                 /                                  /                                   / CARIES                              /________                    [ MICROFLORA ]    [ SUBSTRATE ]
+                                  /\
+                                 /  \
+                                /    \
+                               / CARIES\
+                              /________\
+                    [ MICROFLORA ]    [ SUBSTRATE ]
                   (S. mutans Biofilm) (Dietary Sucrose)
                   
                            + [ TIME FACTOR ]

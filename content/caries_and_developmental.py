@@ -45,11 +45,11 @@ CHAPTERS = [
                         
                                  [ HOST ]
                              (Tooth & Saliva)
-                                  /\
-                                 /  \
-                                /    \
-                               / CARIES\
-                              /________\
+                                  /\\
+                                 /  \\
+                                /    \\
+                               / CARIES\\
+                              /________\\
                     [ MICROFLORA ]    [ SUBSTRATE ]
                   (S. mutans Biofilm) (Dietary Sucrose)
                   
