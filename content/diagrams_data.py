@@ -54,12 +54,12 @@ def generate_svg_schematic(ch_id, title):
 
             <!-- Vickers-Gorlin 2: Reversed Polarity -->
             <line x1="148" y1="200" x2="80" y2="240" stroke="#f43f5e" stroke-width="2"/>
-            <rect x="20" y="240" width="180" height="42" fill="#881337" rx="6"/>
-            <text x="110" y="258" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">2. REVERSED POLARITY</text>
-            <text x="110" y="274" fill="#fca5a5" font-size="9" text-anchor="middle">Nuclei oriented away from BM</text>
+            <rect x="20" y="240" width="150" height="42" fill="#881337" rx="6"/>
+            <text x="95" y="258" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">2. REVERSED POLARITY</text>
+            <text x="95" y="274" fill="#fca5a5" font-size="9" text-anchor="middle">Nuclei oriented away from BM</text>
 
             <!-- Vickers-Gorlin 3: Subnuclear Vacuolization -->
-            <line x1="170" y1="180" x2="110" y2="330" stroke="#f43f5e" stroke-width="2"/>
+            <line x1="170" y1="180" x2="200" y2="330" stroke="#f43f5e" stroke-width="2"/>
             <rect x="20" y="330" width="190" height="42" fill="#881337" rx="6"/>
             <text x="115" y="348" fill="#fff" font-size="10" font-weight="700" text-anchor="middle">3. SUBNUCLEAR VACUOLES</text>
             <text x="115" y="364" fill="#fca5a5" font-size="9" text-anchor="middle">Clear spaces beneath nuclei</text>
@@ -100,7 +100,7 @@ def generate_svg_schematic(ch_id, title):
                 <!-- Satellite / Daughter Cyst -->
                 <circle cx="200" cy="235" r="22" fill="#312e81" stroke="#f43f5e" stroke-width="2"/>
                 <circle cx="200" cy="235" r="12" fill="#4338ca"/>
-                <text x="235" y="240" fill="#fca5a5" font-size="10.5" font-weight="700">Daughter / Satellite Cyst in Capsule (High Recurrence!)</text>
+                <text x="235" y="232" fill="#fca5a5" font-size="10.5" font-weight="700">Daughter / Satellite Cyst in Capsule</text><text x="235" y="247" fill="#fca5a5" font-size="10.5" font-weight="700">(High Recurrence!)</text>
 
                 <circle cx="500" cy="235" r="18" fill="#312e81" stroke="#a855f7" stroke-width="1.5"/>
                 <text x="530" y="240" fill="#c084fc" font-size="10.5">Odontogenic Rests of Serres</text>
@@ -130,9 +130,9 @@ def generate_svg_schematic(ch_id, title):
                 <text x="16" y="165" fill="#7dd3fc" font-size="11" font-weight="700">• Plunging Cervical Ranula:</text>
                 <text x="24" y="185" fill="#cbd5e1" font-size="10.5">Herniates through Mylohyoid Bouton into submandibular space.</text>
 
-                <rect x="16" y="205" width="313" height="38" fill="#0c4a6e" rx="6"/>
-                <text x="172" y="222" fill="#fde047" font-size="10" font-weight="700" text-anchor="middle">Curative Surgical Rule:</text>
-                <text x="172" y="236" fill="#bae6fd" font-size="9" text-anchor="middle">Transoral sublingual gland excision (&gt;95% cure vs 80% marsupialization failure).</text>
+                <rect x="16" y="196" width="313" height="50" fill="#0c4a6e" rx="6"/>
+                <text x="172" y="211" fill="#fde047" font-size="10" font-weight="700" text-anchor="middle">Curative Surgical Rule:</text>
+                <text x="172" y="225" fill="#bae6fd" font-size="9.5" text-anchor="middle">Transoral sublingual gland excision</text><text x="172" y="238" fill="#bae6fd" font-size="9.5" text-anchor="middle">(&gt;95% cure vs 80% marsupialization failure).</text>
             </g>
 
             <!-- Right: Sialolithiasis of Wharton's Duct -->
