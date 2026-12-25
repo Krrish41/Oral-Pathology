@@ -25,7 +25,7 @@ COMPARISON_MATRICES = [
     },
     {
         "id": "matrix_pemphigus_pemphigoid",
-        "title": "Vesiculobullous Master Matrix: Pemphigus Vulgaris vs. Mucous Membrane Pemphigoid",
+        "title": "Vesiculobullous Pemphigus Vulgaris vs. Mucous Membrane Pemphigoid",
         "headers": ["Clinical / Pathological Marker", "Pemphigus Vulgaris", "Mucous Membrane Pemphigoid (Cicatricial)"],
         "rows": [
             ["Target Autoantigen", "Desmoglein 3 (oral) & Desmoglein 1 (skin)", "BP180 (Type XVII Collagen), BP230, Laminin 332 (Laminin 5)"],
@@ -43,7 +43,7 @@ COMPARISON_MATRICES = [
     },
     {
         "id": "matrix_fibrous_paget",
-        "title": "Fibro-Osseous & Metabolic Matrix: Fibrous Dysplasia vs. Paget's Disease of Bone",
+        "title": "Fibrous Dysplasia vs. Paget's Disease of Bone",
         "headers": ["Parameter", "Fibrous Dysplasia (Monostotic/Polyostotic)", "Paget's Disease of Bone (Osteitis Deformans)"],
         "rows": [
             ["Etiology & Genetics", "Postzygotic activating somatic mutation in GNAS gene (chromosome 20q13)", "Genetic (SQSTM1 mutation) + Slow viral infection (Paramyxovirus/Measles)"],

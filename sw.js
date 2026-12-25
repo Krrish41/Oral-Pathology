@@ -1,56 +1,28 @@
-// Pathology Pro - Service Worker for 100% Offline Ward Operation
-const CACHE_NAME = 'pathology-pro-v2';
-const PRECACHE_ASSETS = [
-  './',
-  './index.html',
-  './manifest.json',
-  './favicon.svg',
-  './Oral_Pathology_Master_Notes.html'
-];
+// Written by portal-core/portal_build.py. Do not edit here.
+const KEEP = 'bds.pathology';
+const OLD = /^(?:surgery|medicine-pro|pathology-pro|omr_pro|omfs_pro|ortho_pro|pedo_pro|perio_pro|prosthodontics_pro)/;
 
-self.addEventListener('install', (event) => {
-  event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => {
-      return cache.addAll(PRECACHE_ASSETS);
-    }).then(() => self.skipWaiting())
-  );
-});
+self.addEventListener('install', () => self.skipWaiting());
+self.addEventListener('activate', e => e.waitUntil(
+  caches.keys().then(names => Promise.all(names.filter(n => OLD.test(n)).map(n => caches.delete(n)))).then(() => self.clients.claim())
+));
 
-self.addEventListener('activate', (event) => {
-  event.waitUntil(
-    caches.keys().then((keys) => {
-      return Promise.all(
-        keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key))
-      );
-    }).then(() => self.clients.claim())
-  );
-});
+const save = (request, answer) => {
+  if (answer && answer.ok) { const copy = answer.clone(); caches.open(KEEP).then(c => c.put(request, copy)).catch(() => {}); }
+  return answer;
+};
 
-self.addEventListener('fetch', (event) => {
-  if (event.request.method !== 'GET') return;
-
-  event.respondWith(
-    caches.match(event.request).then((cachedResponse) => {
-      if (cachedResponse) {
-        return cachedResponse;
-      }
-      return fetch(event.request).then((networkResponse) => {
-        if (
-          networkResponse &&
-          networkResponse.status === 200 &&
-          (networkResponse.type === 'basic' || networkResponse.type === 'cors')
-        ) {
-          const responseToCache = networkResponse.clone();
-          caches.open(CACHE_NAME).then((cache) => {
-            cache.put(event.request, responseToCache);
-          });
-        }
-        return networkResponse;
-      }).catch(() => {
-        if (event.request.mode === 'navigate') {
-          return caches.match('./index.html');
-        }
-      });
-    })
-  );
+self.addEventListener('fetch', e => {
+  const url = new URL(e.request.url), home = new URL(self.registration.scope);
+  if (e.request.method !== 'GET' || !url.href.startsWith(home.href) || /\.(pdf|md)$/.test(url.pathname)) return;
+  if (e.request.mode === 'navigate') {
+    const page = new Request(home.href);
+    const fresh = fetch(e.request).then(a => save(page, a));
+    const late = new Promise((_, no) => setTimeout(no, 5000));
+    e.respondWith(Promise.race([fresh, late]).catch(() => caches.match(page).then(kept => kept || fresh)));
+    return;
+  }
+  if (url.search.startsWith('?v=') || /\.(woff2|png|jpe?g|webp|svg)$/.test(url.pathname)) {
+    e.respondWith(caches.match(e.request).then(kept => kept || fetch(e.request).then(a => save(e.request, a))));
+  }
 });

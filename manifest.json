@@ -1,7 +1,7 @@
 {
   "name": "Oral Pathology Pro | BDS Clinical Vault",
   "short_name": "Pathology Pro",
-  "description": "Microscopic H&E criteria, Vickers-Gorlin sign, Broders grading for OSCC, odontogenic cysts (OKC/KCOT), ameloblastoma variants, and caries histopathology.",
+  "description": "Odontogenic tumours and cysts, salivary gland disease, potentially malignant disorders and cancer, caries, infections, bone disease and forensic odontology.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

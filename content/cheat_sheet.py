@@ -8,9 +8,10 @@ Consolidated Oral Pathology Exam Compendium (Chapters 1-20)
 CHAPTERS = [
     {
         "id": "chap21_rapid_revision_cheat_sheet",
-        "title": "Rapid Revision Master Cheat Sheet: Pathognomonic Histopathology Buzzwords, Cyst/Tumor Matrices & Syndromic Associations",
-        "badge": "Rapid Revision Master Cheat Sheet",
-        "category": "Rapid Revision & Cheat Sheet",
+        "title": "Cheat sheet: Microscopic Signs, Cysts, Tumors & Syndromes",
+        "address": "rapid-revision-master-cheat-sheet-pathognomonic-histopathology-buzzwords-cyst-tumor-matrices-syndromic-associations",
+        "badge": "Cheat sheet",
+        "category": "Cheat sheet",
         "reading_time": "20 min read",
         "key_points": [
             "Pathognomonic CEOT/Pindborg sign: Polyhedral epithelial cells with intercellular bridges, Congo red (+) amyloid with apple-green birefringence, and concentric calcified Liesegang rings.",
@@ -20,7 +21,7 @@ CHAPTERS = [
             "Enucleation is strictly contraindicated for Pleomorphic Adenoma due to microscopic capsular pseudopodia (superficial parotidectomy with facial nerve preservation mandatory).",
             "Gardner syndrome triad: Multiple osteomas of jaws, multiple impacted/supernumerary teeth, and FAP with 100% colorectal adenocarcinoma risk by age 40."
         ],
-        "clinical_pearl": "For ameloblastoma, never perform enucleation alone—safe bone margins of 1.0-1.5 cm via segmental or marginal resection are mandatory to avoid the 50-80% recurrence rate from marrow space infiltration. In pleomorphic adenoma, superficial parotidectomy is required because simple enucleation ruptures the pseudopodia through the thin pseudocapsule.",
+        "clinical_pearl": "For ameloblastoma, never perform enucleation alone; safe bone margins of 1.0-1.5 cm via segmental or marginal resection are mandatory to avoid the 50-80% recurrence rate from marrow space infiltration. In pleomorphic adenoma, superficial parotidectomy is required because simple enucleation ruptures the pseudopodia through the thin pseudocapsule.",
         "viva_questions": [
             "What is the pathognomonic microscopic sign of Calcifying Epithelial Odontogenic Tumor (CEOT / Pindborg Tumor)? Polyhedral epithelial cells with prominent intercellular bridges, homogeneous eosinophilic amyloid-like substance (staining positive with Congo red and showing apple-green birefringence under polarized light), and concentric calcified Liesegang rings.",
             "What are the Vickers-Gorlin criteria for Ameloblastoma? 1) Palisading of columnar basal cells with hyperchromatic nuclei, 2) Reverse polarity of basal cell nuclei (nuclei oriented away from basement membrane), 3) Subnuclear vacuolation of cytoplasm, and 4) Central stellate reticulum-like loosely arranged spindle/stellate cells.",
@@ -35,7 +36,7 @@ CHAPTERS = [
         ],
         "sections": [
             {
-                "title": "1. Pathognomonic Microscopic Buzzwords & Spotter Clues",
+                "title": "1. Microscopic Signs & Spotter Clues",
                 "content": """### The University Spotter & Viva Diagnostic Dictionary
 | Microscopic Buzzword / Entity | Classic Histopathological Description | Definitive Diagnosis |
 | :--- | :--- | :--- |
@@ -58,8 +59,8 @@ CHAPTERS = [
 | **Michaelis-Gutmann Bodies** | Targetoid, basophilic, concentric laminated calcospherites within giant von Hansemann histiocytes | **Malakoplakia** |"""
             },
             {
-                "title": "2. Odontogenic Cysts Comparative Diagnostic Matrix",
-                "content": """### Comprehensive Diagnostic & Histopathological Symmetrical Table
+                "title": "2. Odontogenic Cysts Compared",
+                "content": """### Diagnosis and Histopathology Compared
 | Feature | Radicular Cyst (Periapical) | Dentigerous Cyst (Follicular) | Odontogenic Keratocyst (OKC) | Glandular Odontogenic Cyst | Lateral Periodontal Cyst | Calcifying Odontogenic Cyst |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Etiology / Epithelial Origin** | Cell rests of Malassez in PDL stimulated by pulpal necrosis | Reduced enamel epithelium attached to CEJ | Dental lamina rests of Serres (mutated PTCH1) | Dental lamina remnants with glandular pluripotency | Rest of dental lamina in interradicular bone | Dental lamina remnants with ameloblast-like cells |
@@ -72,8 +73,8 @@ CHAPTERS = [
 | **Definitive Treatment** | Endodontic therapy + surgical enucleation | Surgical enucleation with removal of impacted tooth | **Enucleation with chemical cauterization (Carnoy's solution) or peripheral ostectomy** | Aggressive enucleation with peripheral ostectomy / marginal resection | Conservative enucleation | Enucleation with curettage |"""
             },
             {
-                "title": "3. Odontogenic Neoplasms Differential Matrix",
-                "content": """### Comprehensive WHO Odontogenic Tumor Matrix
+                "title": "3. Odontogenic Neoplasms Compared",
+                "content": """### WHO Odontogenic Tumors Compared
 | Neoplasm | Origin & Genetics | Histological Subtypes & Hallmark Pattern | Calcifications & Stroma | Behavior & Recommended Margins |
 | :--- | :--- | :--- | :--- | :--- |
 | **Conventional Solid Ameloblastoma** | Odontogenic epithelium; **BRAF V600E** (mandible, ~80%), **SMO** (maxilla) | **Follicular** (islands with central stellate reticulum & peripheral palisaded columnar cells), **Plexiform** (anastomosing cords), **Acanthomatous** (squamous metaplasia) | None (purely epithelial); fibrous connective tissue stroma | **Locally aggressive, infiltrative** into cancellous bone beyond radiographic margin; requires **Segmental resection with 1.0-1.5 cm safe bone margins** |
@@ -84,7 +85,7 @@ CHAPTERS = [
 | **Cementoblastoma (True Cementoma)** | Ectomesenchyme (cementoblasts) | Sheets of active plump cementoblasts rimming radiating trabeculae of mineralized cementoid tissue with prominent reversal lines | Heavy cementum-like calcification **directly fused to the tooth root apex** | Benign, expansile; extraction of involved tooth with complete surgical enucleation of attached tumor |"""
             },
             {
-                "title": "4. Salivary Gland Neoplasms Diagnostic Matrix",
+                "title": "4. Salivary Gland Neoplasms Compared",
                 "content": """### Comparative Pathology: Benign vs. Malignant Salivary Tumors
 | Tumor Entity | Frequency & Site Predilection | Microscopic Architecture & Cell Types | Molecular / Genetic Driver | Clinical Behavior & Surgical Approach |
 | :--- | :--- | :--- | :--- | :--- |

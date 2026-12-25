@@ -313,61 +313,61 @@ def generate_svg_schematic(ch_id, title):
 LAYMAN_ANALOGIES = {
     "chap1_ameloblastoma": {
         "title": "The Root-Munching Ivy and the Inverted Pre-Ameloblasts",
-        "analogy": "Imagine an aggressive English ivy creeping through the porous mortar of a brick house. In conventional ameloblastoma, the tumor nests resemble tiny islands of embryonic enamel-forming organs. However, the outer picket-fence cells are biologically 'confused' — their cell nuclei, which usually face the basement membrane, flip around backwards (reversed nuclear polarity). Because this ivy infiltrates through the sponge-like bone marrow spaces far beyond what X-rays reveal, merely scraping it out (curettage) leaves behind living roots that grow back in 90% of patients, requiring radical bone resection."
+        "analogy": "Imagine an aggressive English ivy creeping through the porous mortar of a brick house. In conventional ameloblastoma, the tumor nests resemble tiny islands of embryonic enamel-forming organs. However, the outer picket-fence cells are biologically 'confused': their cell nuclei, which usually face the basement membrane, flip around backwards (reversed nuclear polarity). Because this ivy infiltrates through the sponge-like bone marrow spaces far beyond what X-rays reveal, merely scraping it out (curettage) leaves behind living roots that grow back in 90% of patients, requiring radical bone resection."
     },
     "chap2_benign_odontogenic_tumors": {
         "title": "The Apple-Green Crystal Cave and the Tooth Bag",
-        "analogy": "In Pindborg tumor (CEOT), the cells produce a bizarre proteinaceous sludge that hardens into concentric mineralized rings (Liesegang rings), like stalactites in a cave. Under polarized light, Congo red stain makes these amyloid pools glow with an eerie, radiant apple-green luminescence. Odontomas, conversely, are like a confused dental factory running without a blueprint — producing either a neat bag of twenty miniature doll-teeth (Compound) or a chaotic lump of scrambled enamel and dentin (Complex)."
+        "analogy": "In Pindborg tumor (CEOT), the cells produce a bizarre proteinaceous sludge that hardens into concentric mineralized rings (Liesegang rings), like stalactites in a cave. Under polarized light, Congo red stain makes these amyloid pools glow with an eerie, radiant apple-green luminescence. Odontomas, conversely, are like a confused dental factory running without a blueprint, producing either a neat bag of twenty miniature doll-teeth (Compound) or a chaotic lump of scrambled enamel and dentin (Complex)."
     },
-    "chap3_okc_gorlin": {
+    "chap3_odontogenic_keratocyst": {
         "title": "The Secret Anteroposterior Tunnel and the Escaped Seeds",
         "analogy": "Unlike most cysts that swell outwards like round balloons, an OKC burrows silently length-wise down the marrow of the jaw like a high-speed underground subway tunnel, rarely expanding the outer bone until it is massive. Its thin lining is corrugated like an accordion and constantly sheds cheesy keratin flakes. Deep within the cyst's outer capsule hide microscopic 'seeds' (satellite daughter cysts). If the surgeon doesn't chemically wash the bone pocket with Carnoy's solution to dissolve these hidden seeds, they sprout into new cysts years later."
     },
-    "chap4_dentigerous_inflammatory_cysts": {
+    "chap4_dentigerous_and_jaw_cysts": {
         "title": "The Water Balloon Clamped Around the Crown's Neck",
         "analogy": "When a tooth fails to erupt (often a lower wisdom tooth), the protective sac that once formed its enamel (reduced enamel epithelium) gets flooded with tissue fluid. The balloon swells up, firmly attached right at the tooth's neck (cementoenamel junction). It looks like a crown floating inside a clear balloon on an X-ray. Radical surgery is unnecessary; removing the impacted tooth along with the balloon cures the condition completely."
     },
     "chap5_non_odontogenic_cysts": {
         "title": "The Trapped Tear Drops in Ancient Fusion Seams",
-        "analogy": "During facial development in the womb, various facial shelves meet and fuse together like welded metal plates. Non-odontogenic cysts form when microscopic epithelial remnants get trapped inside these embryonic fusion lines — such as the nasopalatine duct or the incisive canal behind the upper front teeth, creating a heart-shaped or pear-shaped radiolucency."
+        "analogy": "During facial development in the womb, various facial shelves meet and fuse together like welded metal plates. Non-odontogenic cysts form when microscopic epithelial remnants get trapped inside these embryonic fusion lines, such as the nasopalatine duct or the incisive canal behind the upper front teeth, creating a heart-shaped or pear-shaped radiolucency."
     },
-    "chap6_salivary_neoplasms": {
+    "chap10_salivary_tumors": {
         "title": "The Chameleon Matrix and the Swiss Cheese Nerve-Hunter",
         "analogy": "Pleomorphic adenoma is called 'mixed' because its versatile myoepithelial cells act like shapeshifters, laying down ductile tubes, cartilage-like cushions, and jelly-like mucus all inside the same lump. In contrast, Adenoid Cystic Carcinoma is a stealthy predator: under the microscope, it forms countless punched-out cylindrical holes like Swiss cheese, and it has an affinity for wrapping around nerve fibers, causing facial numbness long before a visible lump appears."
     },
-    "chap7_non_neoplastic_salivary": {
+    "chap11_non_neoplastic_salivary": {
         "title": "The Severed Garden Hose and the Clogged Pipe",
-        "analogy": "When you accidentally bite your lower lip, you sever a tiny microscopic salivary duct. Saliva continues pumping out but has nowhere to go, forming an inflaming pool in the connective tissue like a pierced garden hose leaking under the lawn — this is a Mucocele. In Sialolithiasis, a calcium stone wedges in Wharton's duct, causing the submandibular gland to balloon painfully like an obstructed pipe whenever the patient smells sour lemon or food."
+        "analogy": "When you accidentally bite your lower lip, you sever a tiny microscopic salivary duct. Saliva continues pumping out but has nowhere to go, forming an inflaming pool in the connective tissue like a pierced garden hose leaking under the lawn; this is a Mucocele. In Sialolithiasis, a calcium stone wedges in Wharton's duct, causing the submandibular gland to balloon painfully like an obstructed pipe whenever the patient smells sour lemon or food."
     },
-    "chap8_opmd_leukoplakia": {
+    "chap12_opmd_leukoplakia_erythroplakia": {
         "title": "The Weathered Paint and the Mutinous Keratinocytes",
-        "analogy": "Leukoplakia is like hardened, chalky-white marine paint on a ship deck that cannot be scraped off. Under chronic tobacco or areca nut irritation, the surface epithelium manufactures a thick armor of keratin. When individual cells start showing cellular anarchy (disorientation, enlarged dark nuclei, abnormal cell division), it enters dysplasia — a flashing yellow caution signal that invasive cancer is on the horizon."
+        "analogy": "Leukoplakia is like hardened, chalky-white marine paint on a ship deck that cannot be scraped off. Under chronic tobacco or areca nut irritation, the surface epithelium manufactures a thick armor of keratin. When individual cells start showing cellular anarchy (disorientation, enlarged dark nuclei, abnormal cell division), it enters dysplasia, a flashing yellow caution signal that invasive cancer is on the horizon."
     },
-    "chap9_osmf_lichen_planus": {
+    "chap13_osmf_lichen_planus": {
         "title": "The Leather-Bound Birdcage and the Friendly Fire Army",
         "analogy": "In Oral Submucous Fibrosis (OSMF), arecoline from betel nut supercharges collagen-making fibroblasts while inhibiting collagen-dissolving enzymes. The cheek lining gradually turns into rigid, leathery raw hide, trapping the mouth like a birdcage until the patient can barely insert one finger. In Lichen Planus, a disciplined army of T-lymphocytes lines up in a dense horizontal wall along the basement membrane, attacking the skin's basal cells in an autoimmune friendly fire that leaves delicate white lace-like patterns (Wickham's striae)."
     },
-    "chap10_oscc": {
+    "chap14_oral_squamous_cell_carcinoma": {
         "title": "The Breached Fortress Gate and the Trapped Keratin Swirls",
         "analogy": "The oral mucosa's basement membrane is the fortress wall separating the outside world from deep muscle and blood vessels. In invasive Oral Cancer (OSCC), malignant epithelial cells break through the basement membrane and burrow deep into bone and tongue muscle. In well-differentiated cancers, these malignant cells still try to make enamel-like keratin, but because they are buried deep underground, the keratin gets trapped in concentric circular swirls called 'keratin pearls'."
     },
-    "chap11_mesenchymal_soft_tissue": {
+    "chap15_mesenchymal_tumors": {
         "title": "The Insulating Wrapper and the Disorganized Cable",
         "analogy": "Nerve fibers are coated with insulating Schwann cells. In a Schwannoma (Neurilemoma), these cells multiply into a benign lump that features dense, highly orderly picket lines (Antoni A with Verocay bodies) alternating with loose watery mesh (Antoni B). Because it wears an intact fibrous capsule, a surgeon can shell it out neatly without damaging the nerve itself."
     },
-    "chap12_dental_caries": {
+    "chap6_dental_caries": {
         "title": "The Acid-Brewing Bacterial City and the Critical Demineralization Point",
         "analogy": "Dental caries is not a single infection; it is a bio-chemical war. Streptococcus mutans forms a sticky fortress (plaque) and ferments dietary sugars into lactic acid. Whenever the local pH drops below the critical threshold of 5.5, calcium hydroxyapatite crystals in the enamel dissolve into saliva. If saliva's natural mineral wash cannot neutralize the acid in time, the subsurface enamel collapses into a physical cavity."
     },
-    "chap13_developmental_tooth_structure": {
+    "chap7_developmental_tooth_structure": {
         "title": "The Defective Enamel Blueprint and the Thistle-Tube Pulps",
         "analogy": "Enamel formation is like baking porcelain: you first lay down a soft organic protein scaffold, then fill it with minerals, and finally harden it. In Amelogenesis Imperfecta, genetic errors produce either paper-thin enamel (Hypoplastic), soft cheesy enamel (Hypocalcified), or dull chipped enamel (Hypomaturation). In Dentinogenesis Imperfecta, the dentin is so translucent and amber that teeth look opalescent blue-brown, with obliterated pulp chambers."
     },
-    "chap14_developmental_number_size": {
+    "chap8_disturbances_number_size_shape": {
         "title": "The Siamese Twins and the Tooth Within a Tooth",
         "analogy": "During tooth budding, strange developmental quirks occur. In Gemination, a single tooth germ tries to divide into two ('twinning'), resulting in a gigantic tooth with one shared root canal. In Fusion, two separate tooth germs melt together, resulting in one missing tooth from the total dental arch count. In Dens Evaginatus or Invaginatus, an outer enamel pocket invaginates deep into the pulp like a pocket turned inside out."
     },
-    "chap15_developmental_jaws_soft_tissues": {
+    "chap9_craniofacial_and_soft_tissue_anomalies": {
         "title": "The Unclosed Curtains and the Bird-Like Profile",
         "analogy": "During fetal development, the palate and lip close like curtains drawn from both sides towards the center. When curtains fail to meet, cleft lip and palate occur. In Pierre Robin Sequence, an underdeveloped lower jaw (micrognathia) forces the tongue upwards and backwards, blocking the roof of the mouth from closing and creating life-threatening neonatal airway obstruction."
     },
@@ -379,17 +379,17 @@ LAYMAN_ANALOGIES = {
         "title": "The Dormant Ganglion Spy and the Corrugated Tongue Hair",
         "analogy": "Herpes Simplex Virus infects the mouth once, then retreats up the sensory nerve into the trigeminal ganglion where it sleeps undisturbed for decades. Under stress or sunburn, it wakes up and travels back down the nerve to create fever blisters. In Oral Hairy Leukoplakia, Epstein-Barr virus infects the lateral border of the tongue in immunocompromised patients, causing hyperkeratotic epithelial vertical ridges that look like white corrugated hair."
     },
-    "chap18_vesiculobullous_diseases": {
+    "chap18_vesiculobullous_immunological": {
         "title": "The Unzipped Velcro and the Ripped Carpet",
         "analogy": "Epithelial cells stay stuck together through tiny molecular snaps called desmosomes (like microscopic Velcro). In Pemphigus Vulgaris, autoantibodies rip apart the Velcro snaps, so the top layers of cells float away (acantholysis), leaving fragile blisters that pop at the touch of a cracker. In Pemphigoid, the autoantibodies target the hemidesmosome anchors attaching the entire carpet to the concrete floor, creating deep, tense blisters that leave scarring."
     },
-    "chap19_bone_diseases": {
+    "chap19_bone_pathology_fibrous_paget": {
         "title": "The Calligraphy Script and the Chaotic Jigsaw Puzzle",
         "analogy": "Bone is living architectural scaffolding. In Fibrous Dysplasia, a genetic switch produces irregular, hook-like C-shaped bone trabeculae that resemble Chinese alphabet calligraphy floating in spindle cell soup, completely devoid of osteoblastic rimming. In Paget's Disease, bone-eating and bone-making cells run wild simultaneously, producing thick chaotic bone plates patched together by scalloped blue reversal lines that fit together like a scrambled jigsaw puzzle."
     },
     "chap20_forensic_odontology": {
         "title": "The Indestructible Black Box and the Transparent Root Barometer",
-        "analogy": "Teeth are the human body's indestructible flight black box — they survive fire, plane crashes, and centuries underground. In Gustafson's method of forensic age estimation, examining a ground section of a single tooth under a microscope reveals six predictable aging signs. The most reliable barometer is Root Dentin Transparency: as decades pass, peritubular dentin slowly mineralizes and fills the tubules, turning the root apex glass-clear like fiber optics."
+        "analogy": "Teeth are the human body's indestructible flight black box; they survive fire, plane crashes, and centuries underground. In Gustafson's method of forensic age estimation, examining a ground section of a single tooth under a microscope reveals six predictable aging signs. The most reliable barometer is Root Dentin Transparency: as decades pass, peritubular dentin slowly mineralizes and fills the tubules, turning the root apex glass-clear like fiber optics."
     }
 }
 
@@ -404,67 +404,67 @@ FLASHCARDS = {
         {"q": "What are Liesegang rings in CEOT?", "a": "Concentric, calcified calcospherites formed by mineralization within the amyloid-like tumor matrix."},
         {"q": "What is the key histological difference between Compound and Complex Odontoma?", "a": "Compound Odontoma contains miniature, anatomically recognizable tooth-like structures (denticles); Complex Odontoma is a chaotic conglomerate mass of enamel, dentin, and cementum without dental architecture."}
     ],
-    "chap3_okc_gorlin": [
+    "chap3_odontogenic_keratocyst": [
         {"q": "What are the 3 classic histological hallmarks of Odontogenic Keratocyst (OKC)?", "a": "1. Corrugated, wavy parakeratinized luminal surface, 2. Uniform 6-8 cell layers thickness with flat interface, 3. Palisaded basal layer with hyperchromatic 'picket-fence' or 'tombstone' nuclei."},
         {"q": "Why does OKC possess a high recurrence rate (30-60%) after simple enucleation?", "a": "Due to a thin friable epithelial lining, budding from basal layer, and retention of satellite daughter microcysts within the fibrous capsule."},
         {"q": "What genetic mutation and clinical tetrad characterize Gorlin-Goltz Syndrome?", "a": "PTCH1 gene mutation on chromosome 9q. Tetrad: Multiple OKCs, Multiple Nevoid Basal Cell Carcinomas, Bifid ribs, and Calcified falx cerebri."}
     ],
-    "chap4_dentigerous_inflammatory_cysts": [
+    "chap4_dentigerous_and_jaw_cysts": [
         {"q": "Where does the lining of a Dentigerous Cyst attach to the involved tooth?", "a": "Exclusively at the Cementoenamel Junction (CEJ) around the anatomical neck of an unerupted or impacted tooth."},
         {"q": "What is the tissue of origin of a Dentigerous Cyst?", "a": "Reduced Enamel Epithelium (REE) following completion of crown formation."},
         {"q": "What are Rushton bodies in inflammatory odontogenic cysts?", "a": "Curvilinear, linear, or hairpin-shaped eosinophilic hyaline structures found within the hyperplastic epithelial lining."}
     ],
     "chap5_non_odontogenic_cysts": [
-        {"q": "What is the most common non-odontogenic developmental cyst of the oral cavity?", "a": "Nasopalatine Duct Cyst (Incisive Canal Cyst) — presenting as a well-circumscribed heart-shaped radiolucency between maxillary central incisors."},
+        {"q": "What is the most common non-odontogenic developmental cyst of the oral cavity?", "a": "Nasopalatine Duct Cyst (Incisive Canal Cyst), presenting as a well-circumscribed heart-shaped radiolucency between maxillary central incisors."},
         {"q": "What is a 'Globulomaxillary Cyst' currently recognized as in modern oral pathology?", "a": "An anatomical radiolucency (inverted pear-shaped between maxillary lateral incisor and canine), usually representing a Radicular Cyst, OKC, or AOT rather than a distinct fissural entity."},
         {"q": "What cyst arises from remnants of the thyroglossal tract and moves upwards on swallowing?", "a": "Thyroglossal Duct Cyst (treated via the Sistrunk surgical procedure)."}
     ],
-    "chap6_salivary_neoplasms": [
+    "chap10_salivary_tumors": [
         {"q": "What is the most common benign salivary gland neoplasm and its most frequent location?", "a": "Pleomorphic Adenoma (85% located in the superficial lobe of the Parotid gland)."},
         {"q": "Why is enucleation strictly contraindicated in Pleomorphic Adenoma?", "a": "Because microscopic tumor pseudopods penetrate the thin, incomplete fibrous pseudocapsule; simple enucleation leaves pseudopods behind, leading to high recurrence."},
         {"q": "What is the pathognomonic histological pattern and clinical behavior of Adenoid Cystic Carcinoma (AdCC)?", "a": "Cribriform 'Swiss-cheese' pattern of basaloid cells with cylindrical pseudocysts; marked neurotropism (perineural invasion) and late pulmonary cannonball metastases."}
     ],
-    "chap7_non_neoplastic_salivary": [
+    "chap11_non_neoplastic_salivary": [
         {"q": "What is the histological difference between a Mucus Extravasation Phenomenon and a Mucus Retention Cyst?", "a": "Extravasation phenomenon has NO epithelial lining (lined only by granulation tissue and foamy histiocytes); Retention cyst has a true ductal epithelial lining."},
         {"q": "What is a Ranula?", "a": "A large, bluish, translucent mucus extravasation pseudocyst arising from the sublingual salivary gland on the floor of the mouth."},
-        {"q": "Which salivary duct is most prone to sialolithiasis and why?", "a": "Wharton's duct (Submandibular gland) — due to long tortuous upward course, thick viscous mucinous secretion, and high calcium/phosphate content."}
+        {"q": "Which salivary duct is most prone to sialolithiasis and why?", "a": "Wharton's duct (Submandibular gland), due to long tortuous upward course, thick viscous mucinous secretion, and high calcium/phosphate content."}
     ],
-    "chap8_opmd_leukoplakia": [
+    "chap12_opmd_leukoplakia_erythroplakia": [
         {"q": "What is the WHO definition of Oral Leukoplakia?", "a": "A white plaque of questionable risk having excluded other known diseases or disorders that carry no increased risk for cancer."},
         {"q": "What are 5 microscopic architectural features of Oral Epithelial Dysplasia?", "a": "1. Loss of basal polarity, 2. Drop-shaped rete pegs, 3. Irregular epithelial stratification, 4. Premature dyskeratosis / keratin pearls, 5. Increased and abnormal mitotic figures."},
         {"q": "Which clinical variety of Leukoplakia carries the highest malignant transformation rate?", "a": "Proliferative Verrucous Leukoplakia (PVL) and Non-homogeneous / Speckled Leukoplakia (Erythroleukoplakia, >20-40% risk)."}
     ],
-    "chap9_osmf_lichen_planus": [
+    "chap13_osmf_lichen_planus": [
         {"q": "What is the primary etiological agent in Oral Submucous Fibrosis (OSMF)?", "a": "Areca nut (betel nut) chewing. Arecoline stimulates collagen synthesis, and flavonoids inhibit collagenase."},
         {"q": "What histological triad characterizes Oral Lichen Planus (OLP)?", "a": "1. Hyperparakeratosis with Saw-Tooth rete pegs, 2. Liquefaction degeneration of the basal cell layer with Civatte bodies, 3. Dense, band-like horizontal T-lymphocytic infiltrate at the BMZ."},
         {"q": "What is the pathognomonic Direct Immunofluorescence (DIF) finding in Oral Lichen Planus?", "a": "Shaggy, fibrillar deposition of Fibrinogen in a continuous band along the basement membrane zone."}
     ],
-    "chap10_oscc": [
+    "chap14_oral_squamous_cell_carcinoma": [
         {"q": "What is the hallmark histological feature of Well-Differentiated Oral Squamous Cell Carcinoma (OSCC)?", "a": "Keratin pearl formation (concentric laminated swirls of keratinized squamous cells) and prominent intercellular bridges."},
         {"q": "What are Broders' four histological grading tiers for OSCC?", "a": "Grade 1 (Well): >75% differentiated cells; Grade 2 (Moderately): 50-75%; Grade 3 (Poorly): 25-50%; Grade 4 (Anaplastic): <25% differentiated cells."},
         {"q": "What is the TNM staging cutoff for a T1 vs T2 oral cavity tumor?", "a": "T1 is tumor ≤ 2 cm in greatest dimension and depth of invasion (DOI) ≤ 5 mm; T2 is tumor > 2 cm and ≤ 4 cm, or DOI > 5 mm and ≤ 10 mm."}
     ],
-    "chap11_mesenchymal_soft_tissue": [
+    "chap15_mesenchymal_tumors": [
         {"q": "What are Verocay bodies and in which tumor are they pathognomonic?", "a": "Eosinophilic, acellular zones consisting of cytoplasmic processes bordered by parallel palisading spindle nuclei; pathognomonic of Schwannoma (Neurilemoma, Antoni A areas)."},
         {"q": "What is Congenital Epulis of the Newborn (Granular Cell Tumor)?", "a": "A benign mucosal mass on the maxillary alveolar ridge of newborn females composed of large polygonal cells with eosinophilic granular cytoplasm; negative for S-100."},
-        {"q": "What is the most common benign soft tissue tumor of the oral cavity?", "a": "Irritation Fibroma (focal fibrous hyperplasia) — a reactive inflammatory hyperplasia caused by chronic irritation."}
+        {"q": "What is the most common benign soft tissue tumor of the oral cavity?", "a": "Irritation Fibroma (focal fibrous hyperplasia), a reactive inflammatory hyperplasia caused by chronic irritation."}
     ],
-    "chap12_dental_caries": [
+    "chap6_dental_caries": [
         {"q": "What is the critical pH threshold for enamel demineralization?", "a": "pH 5.5. Below this level, saliva is undersaturated with calcium and phosphate, driving hydroxyapatite crystal dissolution."},
         {"q": "Name the 4 histological zones of an early enamel carious lesion from deep to superficial.", "a": "1. Translucent zone (advancing front, 1% pore volume), 2. Dark zone (positive zone, 2-4%), 3. Body of the lesion (bulk, 5-25%), 4. Intact surface zone (<5%)."},
         {"q": "What is the primary microbial initiator and progression organism in Dental Caries?", "a": "Initiator: Streptococcus mutans (adherence via glucans and high acidogenicity); Progression: Lactobacillus species (aciduric propagation)."}
     ],
-    "chap13_developmental_tooth_structure": [
+    "chap7_developmental_tooth_structure": [
         {"q": "What are the 3 major phenotypes of Amelogenesis Imperfecta (Witkop classification)?", "a": "1. Type I: Hypoplastic (quantitative enamel defect), 2. Type II: Hypocalcified (defective calcification, cheesy soft enamel), 3. Type III: Hypomaturation (defective crystal maturation, dull/mottled)."},
         {"q": "What clinical and radiographic triad characterizes Dentinogenesis Imperfecta (DI Type II)?", "a": "1. Opalescent amber/blue-brown translucent teeth, 2. Severe enamel shearing due to abnormal DEJ, 3. Radiographic bulbous crowns with cervical constriction and rapid obliteration of pulp chambers."},
-        {"q": "What is 'Ghost Teeth'?", "a": "Regional Odontodysplasia — a localized non-hereditary disturbance affecting enamel, dentin, and pulp in one quadrant, producing marked radiolucency with thin fuzzy tooth shells."}
+        {"q": "What is 'Ghost Teeth'?", "a": "Regional Odontodysplasia, a localized non-hereditary disturbance affecting enamel, dentin, and pulp in one quadrant, producing marked radiolucency with thin fuzzy tooth shells."}
     ],
-    "chap14_developmental_number_size": [
+    "chap8_disturbances_number_size_shape": [
         {"q": "How do you clinically distinguish Gemination from Fusion?", "a": "Count the teeth: If the oversized tooth is counted as one and the total tooth count is NORMAL, it is Gemination (twinning). If total tooth count is REDUCED by one, it is Fusion."},
         {"q": "What is Dens Invaginatus (Dens in Dente) and its common site?", "a": "Invagination of the enamel organ into the dental papilla before calcification; most common in Maxillary Lateral Incisors (creates high risk of pulpal necrosis without caries)."},
         {"q": "What is Taurodontism and with which genetic conditions is it associated?", "a": "Bull-like teeth with enlarged pulp chambers, apical displacement of the pulpal floor, and lack of cervical constriction; associated with Klinefelter syndrome (XXY) and Down syndrome."}
     ],
-    "chap15_developmental_jaws_soft_tissues": [
+    "chap9_craniofacial_and_soft_tissue_anomalies": [
         {"q": "What triad constitutes the Pierre Robin Sequence?", "a": "1. Micrognathia (mandibular hypoplasia), 2. Glossoptosis (posteriorly displaced tongue), 3. U-shaped Cleft Palate with severe neonatal respiratory distress."},
         {"q": "What is Treacher Collins Syndrome (Mandibulofacial Dysostosis)?", "a": "Autosomal dominant disorder of 1st and 2nd branchial arches: Malar hypoplasia, downward slanting palpebral fissures, lower eyelid coloboma, microtia, and conductive deafness."},
         {"q": "What are Fordyce granules?", "a": "Ectopic, sebaceous glands appearing as asymptomatic yellowish-white papules on the buccal mucosa and vermilion border of the lips."}
@@ -479,12 +479,12 @@ FLASHCARDS = {
         {"q": "What is Oral Hairy Leukoplakia (OHL) and its causative agent?", "a": "A non-wipeable, white, vertically corrugated hyperkeratotic plaque on the lateral borders of the tongue caused by Epstein-Barr Virus (EBV) in immunocompromised patients."},
         {"q": "Which Human Papillomavirus (HPV) genotypes are high-risk for Oropharyngeal Squamous Cell Carcinoma?", "a": "HPV-16 (accounting for >85% of HPV+ tonsillar and base-of-tongue cancers) and HPV-18."}
     ],
-    "chap18_vesiculobullous_diseases": [
+    "chap18_vesiculobullous_immunological": [
         {"q": "What is the diagnostic sign of Tzanck cells in Pemphigus Vulgaris?", "a": "Rounded, detached acantholytic keratinocytes with hyperchromatic nuclei and perinuclear halos floating in blister fluid due to loss of intercellular desmosomes."},
         {"q": "What is the classic histological finding in Erythema Multiforme?", "a": "Subepithelial/intraepithelial split with extensive apoptotic basal keratinocytes, subepidermal edema, and targetoid perivascular lymphocytic infiltrate."},
         {"q": "What is Desquamative Gingivitis and name its 3 most common causes?", "a": "A clinical presentation of erythematous, raw, desquamating attached gingiva. Causes: 1. Cicatricial Pemphigoid, 2. Oral Lichen Planus (erosive), 3. Pemphigus Vulgaris."}
     ],
-    "chap19_bone_diseases": [
+    "chap19_bone_pathology_fibrous_paget": [
         {"q": "What is the characteristic histological description of woven bone in Fibrous Dysplasia?", "a": "'Chinese characters' or C-shaped curvilinear trabeculae of immature woven bone without osteoblastic rimming, set in a cellular fibrous stroma."},
         {"q": "What is the hallmark histopathological feature of Paget's Disease of Bone?", "a": "A 'Mosaic' or 'Jigsaw puzzle' pattern of lamellar bone demarcated by prominent, deeply basophilic Reversal Lines produced by waves of osteoclastic resorption and osteoblastic repair."},
         {"q": "What clinical triad defines McCune-Albright Syndrome?", "a": "1. Polyostotic Fibrous Dysplasia, 2. Café-au-lait skin pigmentation with irregular 'Coast of Maine' borders, 3. Autonomous endocrine hyperfunction (Precocious puberty)."}
@@ -495,27 +495,3 @@ FLASHCARDS = {
         {"q": "Why are teeth the single most reliable anatomical structure for post-mortem disaster victim identification (DVI)?", "a": "Enamel is the hardest tissue in the human body (96% mineralized), highly resistant to thermal destruction (up to 1,100°C), physical decomposition, and protects pulpal DNA."}
     ]
 }
-
-# Alias chapter IDs to match content module definitions
-_ID_ALIASES = {
-    "chap3_odontogenic_keratocyst": "chap3_okc_gorlin",
-    "chap4_dentigerous_and_jaw_cysts": "chap4_dentigerous_inflammatory_cysts",
-    "chap10_salivary_tumors": "chap6_salivary_neoplasms",
-    "chap11_non_neoplastic_salivary": "chap7_non_neoplastic_salivary",
-    "chap12_opmd_leukoplakia_erythroplakia": "chap8_opmd_leukoplakia",
-    "chap13_osmf_lichen_planus": "chap9_osmf_lichen_planus",
-    "chap14_oral_squamous_cell_carcinoma": "chap10_oscc",
-    "chap15_mesenchymal_tumors": "chap11_mesenchymal_soft_tissue",
-    "chap6_dental_caries": "chap12_dental_caries",
-    "chap7_developmental_tooth_structure": "chap13_developmental_tooth_structure",
-    "chap8_disturbances_number_size_shape": "chap14_developmental_number_size",
-    "chap9_craniofacial_and_soft_tissue_anomalies": "chap15_developmental_jaws_soft_tissues",
-    "chap18_vesiculobullous_immunological": "chap18_vesiculobullous_diseases",
-    "chap19_bone_pathology_fibrous_paget": "chap19_bone_diseases",
-}
-
-for _cid, _alias in _ID_ALIASES.items():
-    if _alias in LAYMAN_ANALOGIES and _cid not in LAYMAN_ANALOGIES:
-        LAYMAN_ANALOGIES[_cid] = LAYMAN_ANALOGIES[_alias]
-    if _alias in FLASHCARDS and _cid not in FLASHCARDS:
-        FLASHCARDS[_cid] = FLASHCARDS[_alias]

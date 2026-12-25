@@ -97,7 +97,7 @@ CHAPTERS = [
                 "title": "4. Oral Candidiasis: Clinical Classification & Diagnostic Tests",
                 "content": """**Etiology**: *Candida albicans* (dimorphic fungus switching from harmless yeast blastospores to invasive pathogenic pseudohyphae/hyphae).
 
-### Comprehensive Clinical Classification
+### Clinical Classification
 ```
                          ORAL CANDIDIASIS SPECTRUM
   ┌─────────────────────────────────┬─────────────────────────────────┐
@@ -215,7 +215,7 @@ CHAPTERS = [
         "clinical_pearl": "Pemphigus Vulgaris vs. Mucous Membrane Pemphigoid: Remember the diagnostic mnemonic 'Pemphigus = P = Prickle layer split (Intraepithelial) = Fishnet DIF'. Pemphigus blisters are fragile, thin-roofed, and burst immediately, so the dentist almost never sees an intact bulla, only raw, painful erosions! In contrast, 'Pemphigoid = Subepithelial split = Linear BMZ DIF'. Pemphigoid blisters have a thick, full-thickness epithelial roof, so intact tense bullae may actually be seen in the mouth, and ocular involvement causes devastating scarring (Symblepharon). Always send a pemphigoid patient for an immediate ophthalmology consult!",
         "sections": [
             {
-                "title": "1. Pemphigus Vulgaris vs. Mucous Membrane Pemphigoid: Master Distinction",
+                "title": "1. Pemphigus Vulgaris vs. Mucous Membrane Pemphigoid",
                 "content": """### Pathological & Immunological Comparison
 ```
                     PEMPHIGUS VULGARIS            MUCOUS MEMBRANE PEMPHIGOID
@@ -398,7 +398,7 @@ CHAPTERS = [
 
 ### Osteosarcoma of the Jaws (Osteogenic Sarcoma)
 * **Definition**: A primary malignant neoplasm of bone characterized by the direct production of osteoid (immature bone matrix) by malignant mesenchymal tumor cells.
-* **Early Hallmark**: **Garrington's Sign**—symmetrical widening of the periodontal ligament (PDL) space around teeth.
+* **Early Hallmark**: **Garrington's Sign**, symmetrical widening of the periodontal ligament (PDL) space around teeth.
 * **Radiographic Triad**:
   1. **'Sun-Ray' / 'Sunburst' Pattern**: Delicate bony spicules radiating perpendicularly from the cortex.
   2. **Codman's Triangle**: Triangular elevation of periosteum at the peripheral margins of cortical destruction.

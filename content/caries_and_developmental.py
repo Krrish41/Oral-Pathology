@@ -244,7 +244,7 @@ ZONE 1: TRANSLUCENT   ZONE 2: DARK    ZONE 3: BODY OF    ZONE 4: SURFACE
         "viva_questions": [
             "Why do teeth in Dentinogenesis Imperfecta suffer from severe enamel chipping if the enamel itself is normal? (Answer: The Dentino-Enamel Junction (DEJ) is completely flat and smooth rather than scalloped, eliminating mechanical interlocking and causing normal enamel to shear off under masticatory forces).",
             "What is the classical radiographic sign of Radicular Dentin Dysplasia (DD Type I)? (Answer: Extremely short, blunted or absent roots ('rootless teeth') with obliterated pulp chambers showing a thin horizontal chevron-shaped pulpal remnant).",
-            "What is a 'Ghost Tooth'? (Answer: Regional Odontodysplasia—a localized non-hereditary anomaly where affected teeth have paper-thin shells of hypomineralized enamel and dentin surrounding huge pulp chambers, appearing as faint ghost-like outlines on radiographs).",
+            "What is a 'Ghost Tooth'? (Answer: Regional Odontodysplasia, a localized non-hereditary anomaly where affected teeth have paper-thin shells of hypomineralized enamel and dentin surrounding huge pulp chambers, appearing as faint ghost-like outlines on radiographs).",
             "What are 'Shell Teeth'? (Answer: Shields Type III Dentinogenesis Imperfecta, characterized by normal enamel thickness over paper-thin dentin with cavernous, enlarged pulp chambers).",
             "Which type of AI presents with 'snow-capped' enamel? (Answer: Hypomaturation Amelogenesis Imperfecta, exhibiting an opaque white, chalky appearance on the incisal and occlusal thirds of crowns)."
         ]
@@ -563,7 +563,7 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
 * **Pathognomonic Microscopic Sign**: Distinct **cuffs or rings of eosinophilic, amorphous collagenous material surrounding small thin-walled capillary blood vessels** throughout the giant cell clusters.
 * Extravasated erythrocytes and hemosiderin pigment granules are prominent.
 
-#### Management: Why Watchful Waiting is Crucial
+#### Management: Why to Watch and Wait
 * **The Post-Pubertal Miracle**: Following puberty (around age 14 to 18 years), bone remodeling halts spontaneously. Osteoclastic activity ceases, giant cells disappear, and the radiolucent fibrous lesions undergo **progressive remineralization and bone sclerosis**, restoring facial symmetry by the 3rd to 4th decade.
 * *Surgical Rule*: **Aggressive surgery during childhood is contraindicated** (curettage triggers rapid, aggressive rebound exacerbations). Management is strictly conservative observation; cosmetic re-contouring / ostectomy is deferred until adulthood after lesion stabilization.
 
@@ -601,7 +601,7 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
                 "title": '4. Bony Overgrowths: Torus Palatinus, Torus Mandibularis & Alveolar Exostoses',
                 "content": r"""**Definition**: Tori and exostoses are non-pathological, non-neoplastic, benign localized exophytic overgrowths (hyperostoses) of dense, mature lamellar compact bone arising from the cortical plates.
 
-### Comparative Clinicopathological Matrix
+### Clinical and Microscopic Comparison
 | Feature | Torus Palatinus | Torus Mandibularis | Buccal Exostoses |
 | :--- | :--- | :--- | :--- |
 | **Anatomical Location** | **Midline hard palate** (median palatine suture) | **Lingual cortex of mandible** above mylohyoid line, opposite canines/premolars | **Buccal alveolar plate** of maxilla (molar/premolar area) |
@@ -770,7 +770,7 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
         ],
         "comparisons": [
             {
-                "title": 'Cleft Lip vs Cleft Palate: Detailed Embryological & Clinical Matrix',
+                "title": 'Cleft Lip vs Cleft Palate: Embryology and Clinical Features',
                 "headers": ['Developmental Parameter', 'Cleft Lip (Cheiloschisis)', 'Cleft Palate (Palatoschisis)'],
                 "rows": [
                     ['Embryological Timing', '**6th Week of intrauterine life (IUL)**', '**8th to 10th Week of intrauterine life (IUL)**'],

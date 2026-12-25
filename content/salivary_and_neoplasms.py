@@ -20,7 +20,7 @@ CHAPTERS = [
         "key_points": [
             'Global Anatomical Rule of Proportions: Salivary neoplasms account for <3% of all head and neck tumors. General inverse relationship: The smaller the anatomical volume of the salivary gland, the greater the statistical likelihood of malignancy (Parotid: 80% benign, 20% malignant; Submandibular: 50% benign, 50% malignant; Sublingual: 20% benign, 80% malignant; Minor salivary glands: 50% benign, 50% malignant).',
             'The Anatomical Lip Rule: Upper lip salivary tumors are overwhelmingly BENIGN (>80-90%, predominantly Canalicular Adenoma and Pleomorphic Adenoma); Lower lip salivary neoplasms are exceptionally rare but predominantly MALIGNANT (Mucoepidermoid Carcinoma).',
-            "Pleomorphic Adenoma (Benign Mixed Tumor): Most common salivary gland neoplasm (60-70% of parotid tumors, 50% of minor gland tumors). Driven by chromosome 8q12 (PLAG1) or 12q14-15 (HMGA2) translocations. Landmark hallmark: 'Pleomorphic' architectural and cytological diversity—intermingling of ductal epithelial cells, varied myoepithelial cells (plasmacytoid, spindle, clear, epithelioid) in chondromyxoid, hyaline, or osseous stroma. The capsule is incomplete with satellite pseudopods; enucleation results in 20-45% multifocal recurrence, whereas superficial parotidectomy drops recurrence to <1-2%.",
+            "Pleomorphic Adenoma (Benign Mixed Tumor): Most common salivary gland neoplasm (60-70% of parotid tumors, 50% of minor gland tumors). Driven by chromosome 8q12 (PLAG1) or 12q14-15 (HMGA2) translocations. Landmark hallmark: 'Pleomorphic' architectural and cytological diversity, intermingling of ductal epithelial cells, varied myoepithelial cells (plasmacytoid, spindle, clear, epithelioid) in chondromyxoid, hyaline, or osseous stroma. The capsule is incomplete with satellite pseudopods; enucleation results in 20-45% multifocal recurrence, whereas superficial parotidectomy drops recurrence to <1-2%.",
             'Carcinoma Ex-Pleomorphic Adenoma: Malignant transformation of a long-standing or recurrent pleomorphic adenoma (1.5% risk at 5 years, rising to 9.5% at 15+ years). Clinical red flags: sudden accelerated growth, severe unprovoked pain, facial nerve palsy, skin fixation, and ulceration. Carries an aggressive clinical course with poor 5-year survival (30-50%).',
             "Warthin's Tumor (Papillary Cystadenoma Lymphomatosum / Adenolymphoma): Second most common benign parotid tumor; strong male predilection (M:F 5:1) and overwhelming association with heavy cigarette smoking (8-10x relative risk). Originates from heterotopic salivary ducts entrapped within intraparotid lymph nodes during embryogenesis. Microscopic hallmark: Bilayered oncocytic epithelium (tall columnar luminal oncocytes packed with abnormal swollen mitochondria + cuboidal basal cells) lining papillary cystic projections embedded in a mature lymphoid stroma with active germinal centers. 10-15% bilateral or multifocal; presents as a 'hot nodule' on Technetium-99m pertechnetate scintigraphy.",
             'Mucoepidermoid Carcinoma (MEC): Most common malignant salivary gland neoplasm in both adults and children. Hallmark molecular fusion: t(11;19)(q21;p13) generating CRTC1-MAML2 fusion oncogene. Composed of variable proportions of three distinct cell types: 1. Mucin-secreting cells (alcian blue / mucicarmine positive), 2. Squamous / Epidermoid cells, and 3. Intermediate / Basaloid progenitor cells. Histological grading via AFIP / Goode-Auclair quantitative point score determines biological behavior and survival (Low: >90% 5-year survival; High: <40%).',
@@ -33,7 +33,7 @@ CHAPTERS = [
                 "title": '1. WHO Classification (5th Edition 2022/2024), Anatomical Distribution & Diagnostic Biopsy Protocols',
                 "content": r"""Salivary neoplasms arise from the secretory acini, intercalated ducts, striated ducts, or excretory ducts of major (parotid, submandibular, sublingual) and minor salivary glands (distributed throughout the oral mucosa, palate, lips, and tongue).
 
-### Comprehensive WHO Classification of Salivary Epithelial Neoplasms (5th Edition)
+### WHO Classification of Salivary Epithelial Neoplasms (5th Edition)
 1. **Benign Epithelial Neoplasms**:
    * **Pleomorphic Adenoma** (Benign mixed tumor; accounts for ~70% of all salivary neoplasms).
    * **Warthin's Tumor** (Papillary cystadenoma lymphomatosum / Adenolymphoma).
@@ -83,7 +83,7 @@ CHAPTERS = [
             },
             {
                 "title": '2. Pleomorphic Adenoma (Benign Mixed Tumor): Molecular Genetics, Architectural Diversity & Recurrence',
-                "content": r"""**Definition**: A benign, encapsulated epithelial salivary gland neoplasm characterized by cytological and architectural pleomorphism—exhibiting an intimate, intermingling mixture of ductal epithelial cells, myoepithelial cells, and mesenchymal-like myxoid, chondroid, or hyaline stroma.
+                "content": r"""**Definition**: A benign, encapsulated epithelial salivary gland neoplasm characterized by cytological and architectural pleomorphism, exhibiting an intimate, intermingling mixture of ductal epithelial cells, myoepithelial cells, and mesenchymal-like myxoid, chondroid, or hyaline stroma.
 
 ### Molecular Genetics & Pathogenesis
 * **Chromosome 8q12 Translocation**: Overexpression and rearrangement of the **PLAG1** (Pleomorphic Adenoma Gene 1) oncogene in ~50-60% of cases (fusion with *CTNNB1* or *LIFR* promoters).
@@ -424,7 +424,7 @@ Histopathology consists of two distinct cell populations: **inner ductal epithel
         ],
         "comparisons": [
             {
-                "title": 'Major Salivary Gland Neoplasms: Comprehensive 10-Parameter Matrix',
+                "title": 'Major Salivary Gland Neoplasms Compared',
                 "headers": ['Diagnostic Parameter', 'Pleomorphic Adenoma', "Warthin's Tumor", 'Mucoepidermoid Carcinoma', 'Adenoid Cystic Carcinoma'],
                 "rows": [
                     ['Biological Behavior', 'Benign, locally recurrent if enucleated', 'Benign, very low recurrence (<2%)', 'Malignant (Low, Intermediate, High Grade)', 'Malignant, slow, relentlessly infiltrative'],
@@ -488,7 +488,7 @@ Histopathology consists of two distinct cell populations: **inner ductal epithel
                 "title": '1. Classification of Non-Neoplastic Salivary Disorders & Mucus Extravasation vs Retention Cysts',
                 "content": r"""Non-neoplastic salivary gland diseases encompass reactive, obstructive, autoimmune, infectious, and non-inflammatory parenchymal disorders that frequently present as oral swellings or facial asymmetry.
 
-### Comprehensive Classification of Non-Neoplastic Salivary Pathologies
+### Classification of Non-Neoplastic Salivary Pathologies
 1. **Cystic & Pseudocystic Lesions**:
    * **Extravasation Mucocele** (80-90% of mucoceles; traumatic duct rupture; pseudocyst).
    * **Retention Mucocele / Sialocyst** (10-20% of mucoceles; ductal obstruction; true cyst).
@@ -650,7 +650,7 @@ Histopathology consists of two distinct cell populations: **inner ductal epithel
 4. **Diagnostic Sialendoscopy**: Direct endoscopic camera visualization through ultra-thin semi-rigid scopes (0.8 to 1.6 mm diameter) inserted into the dilated ductal orifice; permits direct inspection of stone size, shape, mobility, and ductal mucosal inflammation.
 5. **CONTRAINDICATION**: Conventional Sialography is strictly contraindicated during acute infection due to the danger of forcing infected saliva and contrast agent retrogradely into parenchyma, triggering severe necrosis and fascial space cellulitis!
 
-### Comprehensive Management Algorithm
+### Management Step by Step
 1. **Conservative Measures (Stones < 2-3 mm)**:
    * Sialagogues (lemon drops, tart lozenges, sugar-free citrus gum).
    * Vigorous oral rehydration and warm moist heat compresses.
@@ -1237,7 +1237,7 @@ HABIT CESSATION                 MEDICAL THERAPY                 SURGICAL / SURGE
 * **N3b**: Metastasis in any lymph node with **Extranodal Extension (ENE⁺)**!"""
             },
             {
-                "title": "5. Comprehensive Multidisciplinary Management",
+                "title": "5. Team Management",
                 "content": """```
                           OSCC MANAGEMENT ALGORITHM
                                       │
@@ -1279,7 +1279,7 @@ HABIT CESSATION                 MEDICAL THERAPY                 SURGICAL / SURGE
         "clinical_pearl": "The 3 'P's of the Gingival Epulis: When faced with an exophytic red-purple lump on the gingiva, think of: 1. Pyogenic Granuloma (bleeds easily, vascular proliferation), 2. Peripheral Giant Cell Granuloma (dark red/purple, multinucleated giant cells, cupping resorption on X-ray), and 3. Peripheral Ossifying Fibroma (firm, pale pink, mineralized bony calcifications on X-ray, arises from PDL). All three are reactive lesions, not true malignancies, but require complete excision down to the periosteum/PDL to prevent recurrence!",
         "sections": [
             {
-                "title": "1. The Reactive Gingival Epulides: Comparative Matrix",
+                "title": "1. The Reactive Gingival Epulides Compared",
                 "content": """The term 'Epulis' is a non-specific clinical designation for any localized growth or lump on the gingiva or alveolar ridge.
 
 ### The Major Gingival Epulides
