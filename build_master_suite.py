@@ -37,6 +37,6 @@ SPOTTERS = [{"title": s["title"], "clue": " ".join(s["features"]), "diagnosis": 
 if __name__ == "__main__":
     Portal("pathology", BASE).build(
         load_topics(TOPIC_FILES), "Oral Pathology", EXAM_RUBRIC_CRITERIA,
-        name="Pathology Pro", store_key="oral_pathology", search="Search lesions, signs, stains",
+        store_key="oral_pathology",
         analogies=LAYMAN_ANALOGIES, flashcards=FLASHCARDS, diagram=generate_svg_schematic, spotters=SPOTTERS, speech=SPEECH.items(),
     )
