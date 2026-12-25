@@ -413,7 +413,7 @@ UNRESTRICTED BASAL EPITHELIAL PROLIFERATION & SATELLITE CYST FORMATION
         "category": "Odontogenic Cysts",
         "reading_time": "15 min read",
         "key_points": [
-            "Dentigerous Cyst (Follicular Cyst) is the most common developmental odontogenic cyst (20% of all jaw cysts), enclosing the crown of an unerupted or impacted tooth and attaching strictly at the Cementoenamel Junction (CEJ).",
+            "Dentigerous Cyst (Follicular Cyst): the most common developmental odontogenic cyst (20% of all jaw cysts), enclosing the crown of an unerupted or impacted tooth and attaching strictly at the Cementoenamel Junction (CEJ).",
             "Pathogenesis: Accumulation of fluid between the reduced enamel epithelium (REE) and the underlying crown of the tooth, or between the layers of the REE itself.",
             "Site & Demographics: 2nd and 3rd decades; Mandibular third molars (75%), followed by Maxillary permanent canines and mandibular premolars.",
             "Radiography: Unilocular, well-circumscribed, corticated radiolucency surrounding the crown of an impacted tooth; varieties: Central (surrounds crown symmetrically), Lateral (dilates along lateral root surface), and Circumferential (surrounds crown and part of root).",
@@ -519,7 +519,7 @@ The pluripotential epithelial lining of a dentigerous cyst can undergo neoplasti
         "category": "Oral Pathology",
         "reading_time": "14 min read",
         "key_points": [
-            "Non-odontogenic cysts are developmental cysts arising from non-odontogenic epithelial remnants trapped along embryological facial fusion lines or within anatomical ducts.",
+            "Non-odontogenic cysts: developmental cysts arising from non-odontogenic epithelial remnants trapped along embryological facial fusion lines or within anatomical ducts.",
             "Nasopalatine Duct (Incisive Canal) Cyst: Most common non-odontogenic cyst (10% of jaw cysts); arises from epithelial remnants of the nasopalatine duct within the incisive canal; classic 'Heart-Shaped' radiolucency between maxillary central incisors.",
             "Globulomaxillary 'Cyst': Historically described as a fissural cyst at the fusion of globular process of medial nasal process and maxillary process; currently recognized as an anatomical radiolucency containing odontogenic lesions (radicular cyst, OKC, or AOT) producing an 'inverted pear-shaped' radiolucency between maxillary lateral incisor and canine.",
             "Nasolabial (Klestadt's) Cyst: Pure soft tissue cyst of the upper lip/nasolabial fold; zero radiographic bone changes; obliterates the maxillary labial sulcus.",

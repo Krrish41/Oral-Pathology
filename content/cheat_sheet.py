@@ -17,8 +17,8 @@ CHAPTERS = [
             "Pathognomonic CEOT/Pindborg sign: Polyhedral epithelial cells with intercellular bridges, Congo red (+) amyloid with apple-green birefringence, and concentric calcified Liesegang rings.",
             "Vickers-Gorlin criteria for Ameloblastoma: 1) Basal cell palisading, 2) Reverse nuclear polarity, 3) Subnuclear vacuolation, and 4) Central stellate reticulum-like spindle cells.",
             "Gorlin-Goltz syndrome: PTCH1 mutation on chromosome 9q22 driving multiple OKCs, multiple cutaneous BCCs, bifid ribs, and calcified falx cerebri.",
-            "Radicular cyst has hyperplastic non-keratinized epithelium with cholesterol clefts/Rushton bodies; OKC has uniform 6-8 cell thick parakeratinized epithelium with corrugated surface and tombstone basal cells.",
-            "Enucleation is strictly contraindicated for Pleomorphic Adenoma due to microscopic capsular pseudopodia (superficial parotidectomy with facial nerve preservation mandatory).",
+            "Radicular cyst and OKC: the radicular cyst has hyperplastic non-keratinized epithelium with cholesterol clefts/Rushton bodies; OKC has uniform 6-8 cell thick parakeratinized epithelium with corrugated surface and tombstone basal cells.",
+            "Pleomorphic Adenoma: enucleation is strictly contraindicated due to microscopic capsular pseudopodia (superficial parotidectomy with facial nerve preservation mandatory).",
             "Gardner syndrome triad: Multiple osteomas of jaws, multiple impacted/supernumerary teeth, and FAP with 100% colorectal adenocarcinoma risk by age 40."
         ],
         "clinical_pearl": "For ameloblastoma, never perform enucleation alone; safe bone margins of 1.0-1.5 cm via segmental or marginal resection are mandatory to avoid the 50-80% recurrence rate from marrow space infiltration. In pleomorphic adenoma, superficial parotidectomy is required because simple enucleation ruptures the pseudopodia through the thin pseudocapsule.",

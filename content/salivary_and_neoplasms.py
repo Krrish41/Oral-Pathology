@@ -1268,7 +1268,7 @@ HABIT CESSATION                 MEDICAL THERAPY                 SURGICAL / SURGE
         "category": "Soft Tissue & Mesenchymal Pathology",
         "reading_time": "16 min read",
         "key_points": [
-            "Mesenchymal soft tissue tumors arise from connective tissue elements: fibrous tissue, vascular endothelium, neural tissue, adipose tissue, and smooth/striated muscle.",
+            "Mesenchymal soft tissue tumors: arise from connective tissue elements: fibrous tissue, vascular endothelium, neural tissue, adipose tissue, and smooth/striated muscle.",
             "Traumatic (Irritation) Fibroma: Most common benign soft tissue lesion of the oral cavity; not a true neoplasm, but a reactive fibrous hyperplasia secondary to chronic low-grade irritation (cheek-biting, rough restorations). Covered by stratified squamous epithelium over dense, hypovascular nodular collagen.",
             "Pyogenic Granuloma (Lobular Capillary Hemangioma): Reactive inflammatory vascular proliferation in response to calculus, trauma, or hormonal changes ('Pregnancy Tumor' / Granuloma gravidarum). Favors maxillary labial gingiva (75%). Histology: Lobular arrangement of capillary-sized vessels lined by plump endothelial cells embedded in an edematous, inflammatory myxoid stroma.",
             "Peripheral Giant Cell Granuloma (PGCG): Reactive exophytic gingival mass arising from the periosteum or periodontal ligament (PDL). Hallmark: Richly cellular stroma containing numerous multinucleated osteoclast-like giant cells separated by ovoid/spindle mesenchymal cells and heavy hemosiderin deposition. Produces superficial 'cupping' resorption of underlying alveolar bone.",

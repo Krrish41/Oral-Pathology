@@ -16,7 +16,7 @@ CHAPTERS = [
         "category": "Dental Caries",
         "reading_time": "16 min read",
         "key_points": [
-            "Dental caries is an infectious, transmissible microbiological disease of the calcified tissues of teeth, characterized by demineralization of the inorganic portion and destruction of the organic matrix of the tooth.",
+            "Dental caries: an infectious, transmissible microbiological disease of the calcified tissues of teeth, characterized by demineralization of the inorganic portion and destruction of the organic matrix of the tooth.",
             "Keyes & Jordan Triad (1969) / Newbrun's Tetrad: Etiology requires the simultaneous interplay of 4 primary factors: 1. Host (Susceptible tooth surface & saliva), 2. Microflora (Acidogenic plaque bacteria: Streptococcus mutans, Lactobacilli), 3. Substrate (Fermentable dietary carbohydrates, especially sucrose), and 4. Time.",
             "Miller's Chemico-Parasitic Theory (1890): Oral bacteria ferment dietary carbohydrates into lactic acid, which dissolves the calcium hydroxyapatite crystals (Ca₁₀(PO₄)₆(OH)₂) of enamel at the critical pH (pH < 5.5).",
             "Four Microscopic Zones of Enamel Caries (from deepest advancing front to superficial surface): 1. Translucent Zone (1% pore volume, earliest front), 2. Dark Zone (2-4% pore volume, positive demineralization-remineralization zone), 3. Body of the Lesion (5-25% pore volume, greatest demineralization), and 4. Surface Zone (relatively intact aprismatic surface, <1% pore volume maintained by fluoride/salivary remineralization).",
@@ -262,7 +262,7 @@ ZONE 1: TRANSLUCENT   ZONE 2: DARK    ZONE 3: BODY OF    ZONE 4: SURFACE
             "Concrescence: Union of the roots of two fully formed adjacent teeth by **Cementum alone**, without confluence of underlying dentin; commonest between maxillary 2nd and 3rd molars; poses severe extraction fracture risk.",
             "Dilaceration: Sharp, abrupt angulation or bend in the root or crown of a tooth resulting from acute mechanical trauma to the primary predecessor during odontogenesis.",
             "Dens in Dente (Dens Invaginatus): Deep invagination of the enamel organ into the dental papilla lined by enamel and dentin; classic 'tooth within a tooth' radiographically; highly vulnerable to early pulpal necrosis and periapical abscess without caries.",
-            "Taurodontism ('Bull Teeth'): Enlargement of the body and pulp chamber of a multirooted tooth with apical displacement of the pulpal floor and bifurcation; associated with Klinefelter syndrome (XXY) and Downs syndrome."
+            "Taurodontism ('Bull Teeth'): Enlargement of the body and pulp chamber of a multirooted tooth with apical displacement of the pulpal floor and bifurcation; associated with Klinefelter syndrome (XXY) and Down syndrome."
         ],
         "clinical_pearl": "How to definitively differentiate Gemination from Fusion in a clinical examination: **COUNT THE TEETH IN THE DENTAL ARCH!** If the anomalous enlarged tooth is counted as ONE tooth, and the total tooth count is **NORMAL**, it is **Gemination** (one tooth tried to split into two). If the total tooth count is **REDUCED BY ONE**, it is **Fusion** (two separate teeth joined together, leaving a missing tooth in the arch)!",
         "sections": [

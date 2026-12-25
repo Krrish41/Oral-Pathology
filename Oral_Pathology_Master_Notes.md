@@ -536,7 +536,7 @@ When a tooth fails to erupt (often a lower wisdom tooth), the protective sac tha
 
 ### Remember
 
-- Dentigerous Cyst (Follicular Cyst) is the most common developmental odontogenic cyst (20% of all jaw cysts), enclosing the crown of an unerupted or impacted tooth and attaching strictly at the Cementoenamel Junction (CEJ).
+- Dentigerous Cyst (Follicular Cyst): the most common developmental odontogenic cyst (20% of all jaw cysts), enclosing the crown of an unerupted or impacted tooth and attaching strictly at the Cementoenamel Junction (CEJ).
 - Pathogenesis: Accumulation of fluid between the reduced enamel epithelium (REE) and the underlying crown of the tooth, or between the layers of the REE itself.
 - Site & Demographics: 2nd and 3rd decades; Mandibular third molars (75%), followed by Maxillary permanent canines and mandibular premolars.
 - Radiography: Unilocular, well-circumscribed, corticated radiolucency surrounding the crown of an impacted tooth; varieties: Central (surrounds crown symmetrically), Lateral (dilates along lateral root surface), and Circumferential (surrounds crown and part of root).
@@ -637,7 +637,7 @@ During facial development in the womb, various facial shelves meet and fuse toge
 
 ### Remember
 
-- Non-odontogenic cysts are developmental cysts arising from non-odontogenic epithelial remnants trapped along embryological facial fusion lines or within anatomical ducts.
+- Non-odontogenic cysts: developmental cysts arising from non-odontogenic epithelial remnants trapped along embryological facial fusion lines or within anatomical ducts.
 - Nasopalatine Duct (Incisive Canal) Cyst: Most common non-odontogenic cyst (10% of jaw cysts); arises from epithelial remnants of the nasopalatine duct within the incisive canal; classic 'Heart-Shaped' radiolucency between maxillary central incisors.
 - Globulomaxillary 'Cyst': Historically described as a fissural cyst at the fusion of globular process of medial nasal process and maxillary process; currently recognized as an anatomical radiolucency containing odontogenic lesions (radicular cyst, OKC, or AOT) producing an 'inverted pear-shaped' radiolucency between maxillary lateral incisor and canine.
 - Nasolabial (Klestadt's) Cyst: Pure soft tissue cyst of the upper lip/nasolabial fold; zero radiographic bone changes; obliterates the maxillary labial sulcus.
@@ -2003,7 +2003,7 @@ Nerve fibers are coated with insulating Schwann cells. In a Schwannoma (Neurilem
 
 ### Remember
 
-- Mesenchymal soft tissue tumors arise from connective tissue elements: fibrous tissue, vascular endothelium, neural tissue, adipose tissue, and smooth/striated muscle.
+- Mesenchymal soft tissue tumors: arise from connective tissue elements: fibrous tissue, vascular endothelium, neural tissue, adipose tissue, and smooth/striated muscle.
 - Traumatic (Irritation) Fibroma: Most common benign soft tissue lesion of the oral cavity; not a true neoplasm, but a reactive fibrous hyperplasia secondary to chronic low-grade irritation (cheek-biting, rough restorations). Covered by stratified squamous epithelium over dense, hypovascular nodular collagen.
 - Pyogenic Granuloma (Lobular Capillary Hemangioma): Reactive inflammatory vascular proliferation in response to calculus, trauma, or hormonal changes ('Pregnancy Tumor' / Granuloma gravidarum). Favors maxillary labial gingiva (75%). Histology: Lobular arrangement of capillary-sized vessels lined by plump endothelial cells embedded in an edematous, inflammatory myxoid stroma.
 - Peripheral Giant Cell Granuloma (PGCG): Reactive exophytic gingival mass arising from the periosteum or periodontal ligament (PDL). Hallmark: Richly cellular stroma containing numerous multinucleated osteoclast-like giant cells separated by ovoid/spindle mesenchymal cells and heavy hemosiderin deposition. Produces superficial 'cupping' resorption of underlying alveolar bone.
@@ -2142,7 +2142,7 @@ Dental caries is not a single infection; it is a bio-chemical war. Streptococcus
 
 ### Remember
 
-- Dental caries is an infectious, transmissible microbiological disease of the calcified tissues of teeth, characterized by demineralization of the inorganic portion and destruction of the organic matrix of the tooth.
+- Dental caries: an infectious, transmissible microbiological disease of the calcified tissues of teeth, characterized by demineralization of the inorganic portion and destruction of the organic matrix of the tooth.
 - Keyes & Jordan Triad (1969) / Newbrun's Tetrad: Etiology requires the simultaneous interplay of 4 primary factors: 1. Host (Susceptible tooth surface & saliva), 2. Microflora (Acidogenic plaque bacteria: Streptococcus mutans, Lactobacilli), 3. Substrate (Fermentable dietary carbohydrates, especially sucrose), and 4. Time.
 - Miller's Chemico-Parasitic Theory (1890): Oral bacteria ferment dietary carbohydrates into lactic acid, which dissolves the calcium hydroxyapatite crystals (Ca₁₀(PO₄)₆(OH)₂) of enamel at the critical pH (pH < 5.5).
 - Four Microscopic Zones of Enamel Caries (from deepest advancing front to superficial surface): 1. Translucent Zone (1% pore volume, earliest front), 2. Dark Zone (2-4% pore volume, positive demineralization-remineralization zone), 3. Body of the Lesion (5-25% pore volume, greatest demineralization), and 4. Surface Zone (relatively intact aprismatic surface, <1% pore volume maintained by fluoride/salivary remineralization).
@@ -2361,7 +2361,7 @@ During tooth budding, strange developmental quirks occur. In Gemination, a singl
 - Concrescence: Union of the roots of two fully formed adjacent teeth by **Cementum alone**, without confluence of underlying dentin; commonest between maxillary 2nd and 3rd molars; poses severe extraction fracture risk.
 - Dilaceration: Sharp, abrupt angulation or bend in the root or crown of a tooth resulting from acute mechanical trauma to the primary predecessor during odontogenesis.
 - Dens in Dente (Dens Invaginatus): Deep invagination of the enamel organ into the dental papilla lined by enamel and dentin; classic 'tooth within a tooth' radiographically; highly vulnerable to early pulpal necrosis and periapical abscess without caries.
-- Taurodontism ('Bull Teeth'): Enlargement of the body and pulp chamber of a multirooted tooth with apical displacement of the pulpal floor and bifurcation; associated with Klinefelter syndrome (XXY) and Downs syndrome.
+- Taurodontism ('Bull Teeth'): Enlargement of the body and pulp chamber of a multirooted tooth with apical displacement of the pulpal floor and bifurcation; associated with Klinefelter syndrome (XXY) and Down syndrome.
 
 ### Draw this
 
@@ -3550,8 +3550,8 @@ Teeth are the human body's indestructible flight black box; they survive fire, p
 - Pathognomonic CEOT/Pindborg sign: Polyhedral epithelial cells with intercellular bridges, Congo red (+) amyloid with apple-green birefringence, and concentric calcified Liesegang rings.
 - Vickers-Gorlin criteria for Ameloblastoma: 1) Basal cell palisading, 2) Reverse nuclear polarity, 3) Subnuclear vacuolation, and 4) Central stellate reticulum-like spindle cells.
 - Gorlin-Goltz syndrome: PTCH1 mutation on chromosome 9q22 driving multiple OKCs, multiple cutaneous BCCs, bifid ribs, and calcified falx cerebri.
-- Radicular cyst has hyperplastic non-keratinized epithelium with cholesterol clefts/Rushton bodies; OKC has uniform 6-8 cell thick parakeratinized epithelium with corrugated surface and tombstone basal cells.
-- Enucleation is strictly contraindicated for Pleomorphic Adenoma due to microscopic capsular pseudopodia (superficial parotidectomy with facial nerve preservation mandatory).
+- Radicular cyst and OKC: the radicular cyst has hyperplastic non-keratinized epithelium with cholesterol clefts/Rushton bodies; OKC has uniform 6-8 cell thick parakeratinized epithelium with corrugated surface and tombstone basal cells.
+- Pleomorphic Adenoma: enucleation is strictly contraindicated due to microscopic capsular pseudopodia (superficial parotidectomy with facial nerve preservation mandatory).
 - Gardner syndrome triad: Multiple osteomas of jaws, multiple impacted/supernumerary teeth, and FAP with 100% colorectal adenocarcinoma risk by age 40.
 
 ### Viva questions
