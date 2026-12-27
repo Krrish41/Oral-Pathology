@@ -83,7 +83,7 @@ CHAPTERS = [
             },
             {
                 "title": '2. Pleomorphic Adenoma (Benign Mixed Tumor): Molecular Genetics, Architectural Diversity & Recurrence',
-                "content": r"""**Definition**: A benign, encapsulated epithelial salivary gland neoplasm characterized by cytological and architectural pleomorphism, exhibiting an intimate, intermingling mixture of ductal epithelial cells, myoepithelial cells, and mesenchymal-like myxoid, chondroid, or hyaline stroma.
+                "content": r"""> **Pleomorphic Adenoma:** A benign, encapsulated epithelial salivary gland neoplasm characterized by cytological and architectural pleomorphism, exhibiting an intimate, intermingling mixture of ductal epithelial cells, myoepithelial cells, and mesenchymal-like myxoid, chondroid, or hyaline stroma.
 
 ### Molecular Genetics & Pathogenesis
 * **Chromosome 8q12 Translocation**: Overexpression and rearrangement of the **PLAG1** (Pleomorphic Adenoma Gene 1) oncogene in ~50-60% of cases (fusion with *CTNNB1* or *LIFR* promoters).
@@ -147,7 +147,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Warthin's Tumor (Papillary Cystadenoma Lymphomatosum): Etiopathogenesis, Mitochondrial Oncocytosis & Scintigraphy",
-                "content": r"""**Definition**: A benign, cystic salivary gland neoplasm characterized by papillary cystic architecture lined by a pathognomonic bilayered oncocytic epithelium, supported by a dense, mature lymphoid stroma with lymphoid follicles.
+                "content": r"""> **Warthin's Tumor:** A benign, cystic salivary gland neoplasm characterized by papillary cystic architecture lined by a pathognomonic bilayered oncocytic epithelium, supported by a dense, mature lymphoid stroma with lymphoid follicles.
 
 ### Historical Context & Unique Demographics
 * Originally described by Aldred Scott Warthin in 1929; also termed *Adenolymphoma* (misnomer, as it is strictly epithelial, not a lymphoma).
@@ -203,7 +203,7 @@ CHAPTERS = [
             },
             {
                 "title": '4. Mucoepidermoid Carcinoma (MEC): Molecular Genetics (CRTC1-MAML2), Histopathological Triad & Quantitative Grading',
-                "content": r"""**Definition**: A malignant epithelial salivary gland neoplasm characterized by the proliferation of three distinct cellular lineages: mucin-producing cells, squamous (epidermoid) cells, and intermediate (basaloid) cells, forming cystic and solid patterns.
+                "content": r"""> **Mucoepidermoid Carcinoma (MEC):** A malignant epithelial salivary gland neoplasm characterized by the proliferation of three distinct cellular lineages: mucin-producing cells, squamous (epidermoid) cells, and intermediate (basaloid) cells, forming cystic and solid patterns.
 
 ### Epidemiology & Intraoral Distribution
 * **Prevalence**: The **most common primary malignant salivary gland neoplasm** in both adults and pediatric populations (accounting for >10-15% of all salivary neoplasms and >30% of all salivary malignancies).
@@ -276,7 +276,7 @@ In MEC, tumor biological behavior, metastatic potential, and clinical survival c
             },
             {
                 "title": '5. Adenoid Cystic Carcinoma (AdCC / Cylindroma): MYB-NFIB Fusion, Microscopic Patterns & Perineural Infiltration',
-                "content": r"""**Definition**: A highly infiltrative, relentless malignant salivary gland neoplasm composed of ductal and modified myoepithelial cells arranged in cribriform, tubular, and solid patterns, characterized by remarkable neurotropism, frequent positive margins, and high rates of late distant hematogenous metastasis.
+                "content": r"""> **Adenoid Cystic Carcinoma (AdCC):** A highly infiltrative, relentless malignant salivary gland neoplasm composed of ductal and modified myoepithelial cells arranged in cribriform, tubular, and solid patterns, characterized by remarkable neurotropism, frequent positive margins, and high rates of late distant hematogenous metastasis.
 
 ### Clinical Hallmarks & The "Indolent Deceiver"
 * **Sites**: Predilection for **Minor Salivary Glands of the Hard Palate** (50% of all AdCCs), followed by the **Submandibular Gland** (30%). Relatively rare in the parotid gland (10-15%).
@@ -334,7 +334,9 @@ Histopathology consists of two distinct cell populations: **inner ductal epithel
             {
                 "title": '6. Other Essential Salivary Neoplasms: Acinic Cell Carcinoma, Polymorphous Adenocarcinoma (PAC) & Canalicular Adenoma',
                 "content": r"""### A. Acinic Cell Carcinoma
-* **Definition**: A malignant epithelial salivary neoplasm characterized by serous acinar cell differentiation.
+
+> **Acinic Cell Carcinoma:** A malignant epithelial salivary neoplasm characterized by serous acinar cell differentiation.
+
 * **Epidemiology**: 2nd most common pediatric salivary malignancy (after MEC); 80-85% occur in the **Parotid Gland**.
 * **Histopathology**:
   * Composed of sheets, microcystic, or follicular spaces lined by polyhedral cells resembling normal serous acini.
@@ -343,7 +345,9 @@ Histopathology consists of two distinct cell populations: **inner ductal epithel
 * **Prognosis**: Generally low-grade malignancy (5-year survival >85-90%), but up to 10-15% exhibit high-grade transformation with dedifferentiation and distant spread.
 
 ### B. Polymorphous Adenocarcinoma (PAC / Formerly PLGA)
-* **Definition**: A malignant epithelial salivary gland neoplasm characterized by architectural diversity ('polymorphous') within an individual tumor, cytological uniformity, and an indolent clinical course.
+
+> **Polymorphous Adenocarcinoma (PAC):** A malignant epithelial salivary gland neoplasm characterized by architectural diversity ('polymorphous') within an individual tumor, cytological uniformity, and an indolent clinical course.
+
 * **Site Exclusivity**: Occurs **almost exclusively in Minor Salivary Glands of the Hard and Soft Palate** (>60%).
 * **Molecular Genetics**: Recurrent somatic point mutations in **PRKD1** (p.E710D) in >75% of cases.
 * **Histopathological Hallmarks**:
@@ -354,7 +358,9 @@ Histopathology consists of two distinct cell populations: **inner ductal epithel
 * **Clinical Differential**: Frequently misdiagnosed as Adenoid Cystic Carcinoma on small palatal incisional biopsies. Distinguishing PAC from AdCC is critical: PAC has a favorable cure rate (>80% 10-year survival with wide local resection), whereas AdCC requires radical surgery and radiotherapy.
 
 ### C. Canalicular Adenoma
-* **Definition**: A benign monomorphic adenoma composed of branching parallel cords of uniform columnar cells forming duct-like channels within an abundantly vascularized, loose stroma.
+
+> **Canalicular Adenoma:** A benign monomorphic adenoma composed of branching parallel cords of uniform columnar cells forming duct-like channels within an abundantly vascularized, loose stroma.
+
 * **Clinical Predilection**: **>70-80% occur in the Upper Lip** in elderly individuals (>60 years; F:M = 2:1).
 * **Histopathology**:
   * Long, double-rowed parallel cords and beaded ribbons of uniform cuboidal-to-columnar cells forming parallel channels ("canals").
@@ -545,7 +551,7 @@ Histopathology consists of two distinct cell populations: **inner ductal epithel
             },
             {
                 "title": '2. Ranula: Pathophysiology of Sublingual Gland Origin, Plunging Phenomenon & Surgical Protocols',
-                "content": r"""**Definition**: A clinical term designating a large, translucent, bluish extravasation mucocele located in the floor of the mouth, originating almost exclusively from the **Sublingual Salivary Gland**.
+                "content": r"""> **Ranula:** A clinical term designating a large, translucent, bluish extravasation mucocele located in the floor of the mouth, originating almost exclusively from the **Sublingual Salivary Gland**.
 
 ### Historical Etymology & Glandular Anatomy
 * Named from the Latin word *Rana* (frog), because the bluish, dome-shaped swelling on the floor of the mouth closely resembles the swollen, translucent vocal belly of an croaking frog.
@@ -607,7 +613,7 @@ Histopathology consists of two distinct cell populations: **inner ductal epithel
             },
             {
                 "title": '3. Sialolithiasis (Salivary Calculi): Anatomical Predilections, Mealtime Syndrome & Modern Interventional Sialendoscopy',
-                "content": r"""**Definition**: The formation of calcified organic-inorganic concretions (calculi or sialoliths) within the parenchyma or excretory ductal system of salivary glands.
+                "content": r"""> **Sialolithiasis:** The formation of calcified organic-inorganic concretions (calculi or sialoliths) within the parenchyma or excretory ductal system of salivary glands.
 
 ### Epidemiology & Anatomical Distribution
 * Sialolithiasis accounts for >50% of all major salivary gland diseases.
@@ -666,7 +672,7 @@ Histopathology consists of two distinct cell populations: **inner ductal epithel
             },
             {
                 "title": "4. Sjogren's Syndrome: Autoimmune Pathogenesis, ACR/EULAR Diagnostic Criteria & Lip Biopsy Focus Scoring",
-                "content": r"""**Definition**: A chronic, slowly progressive systemic autoimmune exocrinopathy characterized by lymphocytic infiltration and immunological destruction of salivary and lacrimal glands, resulting in the classic **Sicca Complex** (Xerostomia and Keratoconjunctivitis Sicca).
+                "content": r"""> **Sjogren's Syndrome:** A chronic, slowly progressive systemic autoimmune exocrinopathy characterized by lymphocytic infiltration and immunological destruction of salivary and lacrimal glands, resulting in the classic **Sicca Complex** (Xerostomia and Keratoconjunctivitis Sicca).
 
 ### Classification & Clinical Phenotypes
 * **Primary Sjogren's Syndrome (Sicca Syndrome)**:
@@ -715,7 +721,9 @@ Classification requires a total cumulative score of **≥ 4 points** across the 
 
 ### Labial Salivary Gland Biopsy & The Chisholm-Mason Focus Score
 * **Surgical Technique**: A 1.5 cm horizontal incision is made through clinically normal mucosa of the lower labial lip (halfway between midline and commissure), and **at least 4 to 6 separate minor salivary gland lobules** are harvested without damaging the branches of the mental nerve.
-* **Definition of a Focus**: An aggregate / cluster of **≥ 50 mononuclear inflammatory cells (predominantly CD4+ T lymphocytes and plasma cells)** immediately adjacent to or surrounding an intact, non-necrotic salivary acinus.
+
+> **Focus:** An aggregate / cluster of **≥ 50 mononuclear inflammatory cells (predominantly CD4+ T lymphocytes and plasma cells)** immediately adjacent to or surrounding an intact, non-necrotic salivary acinus.
+
 * **The Focus Score**: Calculated as the number of lymphocytic foci per **4 mm² of glandular tissue area**. A Focus Score of ≥ 1 is diagnostic of Sjogren's syndrome.
 
 #### Chisholm-Mason Histological Grading
@@ -743,7 +751,7 @@ Classification requires a total cumulative score of **≥ 4 points** across the 
             },
             {
                 "title": '5. Necrotizing Sialometaplasia: Ischemic Etiopathogenesis, Diagnostic Criteria & Avoiding Malignancy Traps',
-                "content": r"""**Definition**: A benign, self-limiting, ischemic inflammatory condition of salivary glands that clinically and histologically mimics Squamous Cell Carcinoma (SCC) or Mucoepidermoid Carcinoma (MEC).
+                "content": r"""> **Necrotizing Sialometaplasia:** A benign, self-limiting, ischemic inflammatory condition of salivary glands that clinically and histologically mimics Squamous Cell Carcinoma (SCC) or Mucoepidermoid Carcinoma (MEC).
 
 ### Etiopathogenesis: The Ischemic Infarction Trigger
 * The primary event is **localized ischemic infarction of salivary gland lobules** secondary to thrombosis or severance of terminal microvascular arterioles supplying the lobule.
@@ -837,7 +845,9 @@ Classification requires a total cumulative score of **≥ 4 points** across the 
 * **Management**: Supportive analgesics, hydration, rest, and soft diet. Prevention via two doses of the live-attenuated **MMR Vaccine** (at 12-15 months and 4-6 years).
 
 ### C. Sialadenosis (Sialosis): Metabolic & Neurogenic Acinar Hypertrophy
-* **Definition**: A non-inflammatory, non-neoplastic, painless, bilateral symmetrical, chronic recurrent swelling of the salivary glands (predominantly the parotid glands).
+
+> **Sialadenosis (Sialosis):** A non-inflammatory, non-neoplastic, painless, bilateral symmetrical, chronic recurrent swelling of the salivary glands (predominantly the parotid glands).
+
 * **Systemic Etiological Categories**:
   1. **Endocrine / Metabolic**: Type 1 and Type 2 Diabetes Mellitus, Hypothyroidism, Cushing's syndrome, Acromegaly.
   2. **Nutritional / Eating Disorders**: Severe protein-energy malnutrition (Kwashiorkor), chronic alcoholism, alcoholic cirrhosis, **Anorexia Nervosa and Bulimia Nervosa** (recurrent binging/purging and vomiting).
@@ -930,7 +940,7 @@ Classification requires a total cumulative score of **≥ 4 points** across the 
             },
             {
                 "title": "2. Oral Leukoplakia: Etiology & Clinical Subtypes",
-                "content": """**Definition**: A predominantly white patch or plaque of questionable risk that cannot be characterized clinically or pathologically as any other definable disease.
+                "content": """> **Oral Leukoplakia:** A predominantly white patch or plaque of questionable risk that cannot be characterized clinically or pathologically as any other definable disease.
 
 ### Etiological Factors
 1. **Tobacco Use**: Combustible (cigarettes, bidis, cigars, pipes) and Smokeless tobacco (gutkha, khaini, zarda, pan masala, betel quid).
@@ -959,7 +969,7 @@ Classification requires a total cumulative score of **≥ 4 points** across the 
             },
             {
                 "title": "3. Oral Erythroplakia",
-                "content": """**Definition**: A fiery red patch or plaque that cannot be characterized clinically or pathologically as any other definable lesion (such as erythematous candidiasis, denture stomatitis, vascular malformation, or erosive lichen planus).
+                "content": """> **Oral Erythroplakia:** A fiery red patch or plaque that cannot be characterized clinically or pathologically as any other definable lesion (such as erythematous candidiasis, denture stomatitis, vascular malformation, or erosive lichen planus).
 
 ### Clinical Characteristics
 * **Appearance**: Brilliant, velvety or granular fiery red plaque with sharply circumscribed margins; may have slightly depressed or level surface.
@@ -1047,7 +1057,7 @@ Classification requires a total cumulative score of **≥ 4 points** across the 
         "sections": [
             {
                 "title": "1. Oral Submucous Fibrosis: Etiopathogenesis & Copper Dynamics",
-                "content": """**Definition**: A chronic, insidious, debilitating disease of the oral cavity and oropharynx, characterized by fibroelastic change and inflammation of the lamina propria, leading to progressive mucosal stiffness, burning sensation, trismus, and a significantly increased risk of oral squamous cell carcinoma.
+                "content": """> **Oral Submucous Fibrosis (OSMF):** A chronic, insidious, debilitating disease of the oral cavity and oropharynx, characterized by fibroelastic change and inflammation of the lamina propria, leading to progressive mucosal stiffness, burning sensation, trismus, and a significantly increased risk of oral squamous cell carcinoma.
 
 ### The Areca Nut Molecular Cascade
 ```
@@ -1111,7 +1121,7 @@ HABIT CESSATION                 MEDICAL THERAPY                 SURGICAL / SURGE
             },
             {
                 "title": "4. Oral Lichen Planus: Immunopathogenesis",
-                "content": """**Definition**: A chronic, immune-mediated, mucocutaneous inflammatory disease of the stratified squamous epithelium that manifests in the oral mucosa as white reticular lace-like lines, papules, plaques, or painful atrophic and erosive lesions.
+                "content": """> **Oral Lichen Planus (OLP):** A chronic, immune-mediated, mucocutaneous inflammatory disease of the stratified squamous epithelium that manifests in the oral mucosa as white reticular lace-like lines, papules, plaques, or painful atrophic and erosive lesions.
 
 ### Pathogenesis (Cytotoxic T-Cell Mediated Basal Keratinocyte Apoptosis)
 ```
@@ -1171,7 +1181,7 @@ HABIT CESSATION                 MEDICAL THERAPY                 SURGICAL / SURGE
         "sections": [
             {
                 "title": "1. Epidemiology, Risk Factors & Molecular Pathogenesis",
-                "content": """**Definition**: An invasive malignant epithelial neoplasm with varying degrees of squamous differentiation, arising from the mucosal lining of the oral cavity and oropharynx.
+                "content": """> **Oral Squamous Cell Carcinoma (OSCC):** An invasive malignant epithelial neoplasm with varying degrees of squamous differentiation, arising from the mucosal lining of the oral cavity and oropharynx.
 
 ### Major Etiological Factors
 1. **Tobacco**: Combustible tobacco (pyrolysis generates polycyclic aromatic hydrocarbons [PAH], nitrosamines, aromatic amines) and Smokeless tobacco (tobacco-specific nitrosamines: NNN, NNK).

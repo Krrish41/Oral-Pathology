@@ -185,7 +185,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Epstein-Barr Virus & Oral Hairy Leukoplakia (OHL)",
-                "content": """**Definition**: A distinct, benign, non-removable white lesion characteristically occurring on the lateral margins of the tongue, induced by Epstein-Barr Virus (EBV) replication in patients with profound T-cell immunosuppression (HIV/AIDS, organ transplant recipients).
+                "content": """> **Oral Hairy Leukoplakia (OHL):** A distinct, benign, non-removable white lesion characteristically occurring on the lateral margins of the tongue, induced by Epstein-Barr Virus (EBV) replication in patients with profound T-cell immunosuppression (HIV/AIDS, organ transplant recipients).
 
 ### Clinical Characteristics
 * **Site**: Lateral borders of the tongue (almost always bilateral and symmetric).
@@ -246,7 +246,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Clinical Examination: The Nikolsky Sign",
-                "content": """**Definition**: A clinical test indicating loss of epithelial cohesion (acantholysis or basement membrane uncoupling).
+                "content": """> **Nikolsky Sign:** A clinical test indicating loss of epithelial cohesion (acantholysis or basement membrane uncoupling).
 
 ### Technique & Interpretation
 * **Method**: Apply gentle sliding lateral or tangential pressure with a gloved finger or mouth mirror to normal-appearing perilesional mucosa or skin.
@@ -257,7 +257,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Recurrent Aphthous Stomatitis (RAS): Subtypes & Clinical Triad",
-                "content": """**Definition**: A very common, non-contagious oral ulcerative disorder characterized by recurrent, painful, solitary or multiple necrotizing ulcerations restricted almost exclusively to **non-keratinized mobile mucosa**.
+                "content": """> **Recurrent Aphthous Stomatitis (RAS):** A very common, non-contagious oral ulcerative disorder characterized by recurrent, painful, solitary or multiple necrotizing ulcerations restricted almost exclusively to **non-keratinized mobile mucosa**.
 
 ### Comparison of the Three Clinical Variants
 | Feature | Minor Aphthae (Mikulicz) | Major Aphthae (Sutton's / PMNR) | Herpetiform Aphthae (Cooke) |
@@ -272,7 +272,7 @@ CHAPTERS = [
             },
             {
                 "title": "4. Erythema Multiforme, Stevens-Johnson Syndrome & TEN",
-                "content": """**Definition**: An acute, self-limiting, immune-complex-mediated mucocutaneous hypersensitivity reaction characterized by variable target skin lesions and extensive oral mucosal ulceration.
+                "content": """> **Erythema Multiforme:** An acute, self-limiting, immune-complex-mediated mucocutaneous hypersensitivity reaction characterized by variable target skin lesions and extensive oral mucosal ulceration.
 
 ### Classification Spectrum
 1. **Erythema Multiforme Minor**: Mucosal involvement absent or minimal; characteristic skin target lesions on extremities. Triggered by **Herpes Simplex Virus (HSV)** in >70% of cases.
@@ -309,7 +309,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Fibrous Dysplasia: Pathogenesis, Genetics & Histology",
-                "content": """**Definition**: A benign, self-limiting fibro-osseous developmental anomaly characterized by replacement of normal lamellar bone by fibro-cellular tissue containing immature, irregularly shaped woven bone trabeculae.
+                "content": """> **Fibrous Dysplasia:** A benign, self-limiting fibro-osseous developmental anomaly characterized by replacement of normal lamellar bone by fibro-cellular tissue containing immature, irregularly shaped woven bone trabeculae.
 
 ### Molecular Genetics: The GNAS Mutation
 * Arises from a postzygotic missense somatic mutation in the **GNAS1 gene** at chromosome **20q13.2–13.3**.
@@ -338,7 +338,7 @@ CHAPTERS = [
             },
             {
                 "title": "2. Paget's Disease of Bone (Osteitis Deformans)",
-                "content": """**Definition**: A chronic, progressive metabolic disorder of bone remodeling characterized by excessive bone resorption followed by disorganized, excessive bone formation, resulting in structurally weak, expanded, highly vascularized bones.
+                "content": """> **Paget's Disease of Bone:** A chronic, progressive metabolic disorder of bone remodeling characterized by excessive bone resorption followed by disorganized, excessive bone formation, resulting in structurally weak, expanded, highly vascularized bones.
 
 ### Clinical Features & Dental Manifestations
 * **Demographics**: Elderly patients (>60 years); predominantly males.
@@ -371,7 +371,7 @@ CHAPTERS = [
             },
             {
                 "title": "3. Central Giant Cell Granuloma (CGCG) & Hyperparathyroidism",
-                "content": """**Definition**: A benign, localized, non-neoplastic intraosseous osteolytic lesion composed of multinucleated osteoclast-like giant cells embedded in a cellular spindle-cell vascular stroma.
+                "content": """> **Central Giant Cell Granuloma (CGCG):** A benign, localized, non-neoplastic intraosseous osteolytic lesion composed of multinucleated osteoclast-like giant cells embedded in a cellular spindle-cell vascular stroma.
 
 ### Clinical & Radiographic Signs
 * **Age & Gender**: Peak in children and young adults (<30 years; 60% <20 years); female preponderance (2:1).
@@ -397,7 +397,9 @@ CHAPTERS = [
 * **Laboratory Markers**: Serum protein electrophoresis (SPEP) shows a sharp monoclonal **M-Spike** (IgG or IgA); Urine shows **Bence-Jones Proteins** (free kappa or lambda light chains).
 
 ### Osteosarcoma of the Jaws (Osteogenic Sarcoma)
-* **Definition**: A primary malignant neoplasm of bone characterized by the direct production of osteoid (immature bone matrix) by malignant mesenchymal tumor cells.
+
+> **Osteosarcoma:** A primary malignant neoplasm of bone characterized by the direct production of osteoid (immature bone matrix) by malignant mesenchymal tumor cells.
+
 * **Early Hallmark**: **Garrington's Sign**, symmetrical widening of the periodontal ligament (PDL) space around teeth.
 * **Radiographic Triad**:
   1. **'Sun-Ray' / 'Sunburst' Pattern**: Delicate bony spicules radiating perpendicularly from the cortex.
@@ -501,7 +503,7 @@ $$Estimated Age = 11.43 + (4.56 × X)$$
             },
             {
                 "title": "3. Cheiloscopy: The Suzuki & Tsuchihashi Classification",
-                "content": """**Definition**: The forensic study of lip prints (the anatomical pattern of sulci, grooves, and fissures on the labial vermilion border).
+                "content": """> **Cheiloscopy:** The forensic study of lip prints (the anatomical pattern of sulci, grooves, and fissures on the labial vermilion border).
 
 ### Characteristics of Lip Prints
 * **Unique**: No two individuals (even monozygotic twins) possess identical lip prints.

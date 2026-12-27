@@ -27,7 +27,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Definition, Classifications & Critical pH Dynamics",
-                "content": """**Definition**: Dental Caries is a post-eruptive, dynamic, multifactorial, biofilm-mediated infectious disease of the teeth resulting in localized dissolution and destruction of calcified tissues (enamel, dentin, cementum).
+                "content": """> **Dental Caries:** A post-eruptive, dynamic, multifactorial, biofilm-mediated infectious disease of the teeth resulting in localized dissolution and destruction of calcified tissues (enamel, dentin, cementum).
 
 ### The Stephan Curve & Critical pH
 * Resting plaque pH is normally neutral (**pH 6.8 to 7.0**).
@@ -165,7 +165,7 @@ ZONE 1: TRANSLUCENT   ZONE 2: DARK    ZONE 3: BODY OF    ZONE 4: SURFACE
         "sections": [
             {
                 "title": "1. Amelogenesis Imperfecta (AI): The Witkop Classification",
-                "content": """**Definition**: Amelogenesis Imperfecta (AI) is a complex group of hereditary, genetically diverse conditions that alter the structure and clinical appearance of dental enamel in both the primary and permanent dentitions, occurring in the absence of any generalized metabolic or systemic disorder.
+                "content": """> **Amelogenesis Imperfecta (AI):** A complex group of hereditary, genetically diverse conditions that alter the structure and clinical appearance of dental enamel in both the primary and permanent dentitions, occurring in the absence of any generalized metabolic or systemic disorder.
 
 ### Witkop Classification of Amelogenesis Imperfecta
 | Type | Name | Pathophysiological Mechanism | Clinical Appearance | Radiographic Appearance |
@@ -177,7 +177,7 @@ ZONE 1: TRANSLUCENT   ZONE 2: DARK    ZONE 3: BODY OF    ZONE 4: SURFACE
             },
             {
                 "title": "2. Dentinogenesis Imperfecta (DI / Hereditary Opalescent Dentin)",
-                "content": """**Definition**: Dentinogenesis Imperfecta is an autosomal dominant hereditary developmental disturbance of dentin synthesis resulting from mutations in the **DSPP (Dentin Sialophosphoprotein) gene** (on chromosome 4q21) or collagen genes.
+                "content": """> **Dentinogenesis Imperfecta:** An autosomal dominant hereditary developmental disturbance of dentin synthesis resulting from mutations in the **DSPP (Dentin Sialophosphoprotein) gene** (on chromosome 4q21) or collagen genes.
 
 ### Shields Classification of Dentinogenesis Imperfecta
 1. **Shields Type I (DI with Osteogenesis Imperfecta)**:
@@ -200,7 +200,7 @@ ZONE 1: TRANSLUCENT   ZONE 2: DARK    ZONE 3: BODY OF    ZONE 4: SURFACE
             },
             {
                 "title": "3. Dentin Dysplasia (DD): Rootless Teeth vs Thistle-Tube Pulps",
-                "content": """Dentin Dysplasia is an uncommon autosomal dominant disorder characterized by normal enamel but atypical, disorganized dentin formation with abnormal pulpal architecture.
+                "content": """> **Dentin Dysplasia (DD):** An uncommon autosomal dominant disorder characterized by normal enamel but atypical, disorganized dentin formation with abnormal pulpal architecture.
 
 ### Shields Classification of Dentin Dysplasia
 | Feature | Type I: Radicular Dentin Dysplasia ('Rootless Teeth') | Type II: Coronal Dentin Dysplasia |
@@ -214,7 +214,7 @@ ZONE 1: TRANSLUCENT   ZONE 2: DARK    ZONE 3: BODY OF    ZONE 4: SURFACE
             },
             {
                 "title": "4. Regional Odontodysplasia ('Ghost Teeth')",
-                "content": """**Definition**: Regional Odontodysplasia (RO) is an uncommon, non-hereditary, localized developmental anomaly affecting all dental tissues (enamel, dentin, cementum, pulp) in a localized group of adjacent teeth.
+                "content": """> **Regional Odontodysplasia (RO):** An uncommon, non-hereditary, localized developmental anomaly affecting all dental tissues (enamel, dentin, cementum, pulp) in a localized group of adjacent teeth.
 
 ### Clinical & Radiographic Hallmarks
 * **Distribution**: Strictly **unilateral and segmental**; typically restricted to a single quadrant (Maxilla > Mandible; anterior teeth favored). Both primary and permanent dentitions in the affected quadrant are involved.
@@ -303,19 +303,25 @@ Development of teeth in excess of the normal dental formula, arising from hypera
             {
                 "title": "3. Concrescence & Dilaceration",
                 "content": """### A. Concrescence
-* **Definition**: A form of fusion occurring **after root formation is complete**, in which two fully developed adjacent teeth are united along their root surfaces by **Cementum ALONE**, with no confluence of the underlying dentin.
+
+> **Concrescence:** A form of fusion occurring **after root formation is complete**, in which two fully developed adjacent teeth are united along their root surfaces by **Cementum ALONE**, with no confluence of the underlying dentin.
+
 * **Etiology**: Traumatic injury or crowding with bone resorption between roots, allowing interdental cementum deposition.
 * **Clinical Significance**: Most common between the **maxillary second and third molars**. If undiagnosed on radiographs, attempting to extract the third molar will catastrophically fracture and extract the second molar or the maxillary tuberosity!
 
 ### B. Dilaceration
-* **Definition**: An abnormal sharp bend, curve, or angulation in the root or crown of a tooth.
+
+> **Dilaceration:** An abnormal sharp bend, curve, or angulation in the root or crown of a tooth.
+
 * **Etiology**: Acute mechanical trauma to a deciduous predecessor (e.g., intrusion injury of primary incisor), which displaces the calcified portion of the developing permanent tooth germ relative to the uncalcified Hertwig's root sheath.
 * **Clinical Significance**: Complicates exodontia (high risk of root tip fracture) and endodontic canal instrumentation."""
             },
             {
                 "title": "4. Dens Invaginatus (Dens in Dente) & Taurodontism",
                 "content": """### A. Dens in Dente (Dens Invaginatus)
-* **Definition**: A developmental anomaly resulting from the **invagination of the enamel organ into the dental papilla** prior to calcification, producing the illusion of a small tooth inside a tooth.
+
+> **Dens in Dente (Dens Invaginatus):** A developmental anomaly resulting from the **invagination of the enamel organ into the dental papilla** prior to calcification, producing the illusion of a small tooth inside a tooth.
+
 * **Site**: **Maxillary Lateral Incisor (90%)** >>> Central incisors, premolars.
 * **Oehlers Classification**:
   * **Type I (Minor: 79%)**: Invagination is confined entirely within the dental crown, not extending beyond the CEJ.
@@ -324,7 +330,9 @@ Development of teeth in excess of the normal dental formula, arising from hypera
 * **Clinical Danger**: The invagination is lined by thin, defective enamel and communicates directly with the oral cavity. Oral bacteria colonize the deep pit, causing **rapid pulpal necrosis and periapical abscess** on clinically sound, non-carious teeth!
 
 ### B. Taurodontism ('Bull Teeth')
-* **Definition**: Enlargement of the body and pulp chamber of a multi-rooted tooth with apical displacement of the pulpal floor and root bifurcation.
+
+> **Taurodontism:** Enlargement of the body and pulp chamber of a multi-rooted tooth with apical displacement of the pulpal floor and root bifurcation.
+
 * **Etiology**: Failure of **Hertwig's Epithelial Root Sheath (HERS)** to invaginate horizontally at the proper level.
 * **Radiography**: Elongated, rectangular crown-body, enormous apically extended pulp chamber, and exceptionally short root canals.
 * **Syndromic Associations**: **Klinefelter Syndrome (47, XXY)**, Down Syndrome, Hypophosphatasia, Tricho-dento-osseous syndrome."""
@@ -372,7 +380,7 @@ Development of teeth in excess of the normal dental formula, arising from hypera
         "sections": [
             {
                 "title": '1. Cleft Lip & Cleft Palate: Detailed Embryology, Genetic Architecture, Classifications & Multidisciplinary Protocols',
-                "content": r"""**Definition**: Cleft Lip (Cheiloschisis) and Cleft Palate (Palatoschisis) are congenital structural discontinuities of the upper lip, alveolus, and secondary palate resulting from the failure of embryonic facial processes to proliferate, approximate, and fuse during early gestation.
+                "content": r"""> **Cleft Lip (Cheiloschisis) and Cleft Palate (Palatoschisis):** Congenital structural discontinuities of the upper lip, alveolus, and secondary palate resulting from the failure of embryonic facial processes to proliferate, approximate, and fuse during early gestation.
 
 ### Epidemiology & Etiological Triad
 * **Prevalence**: Approximately 1 in 700 live births worldwide (highest in Asian and Native American populations: 1 in 500; lowest in African populations: 1 in 1000).
@@ -459,7 +467,9 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
                 "content": r"""Developmental jaw deformities involve anomalies in size, shape, position, or symmetry of the maxilla and mandible resulting from disruptions in embryonic neural crest cell migration or condylar growth centers.
 
 ### A. Micrognathia (True vs. False / Congenital vs. Acquired)
-* **Definition**: A condition characterized by an abnormally small jaw (predominantly the mandible).
+
+> **Micrognathia:** A condition characterized by an abnormally small jaw (predominantly the mandible).
+
 * **True Micrognathia**: The basal bone of the jaw is objectively and anatomically undersized.
 * **False (Relative) Micrognathia**: The jaw is of normal physical size, but appears small due to an abnormal, retrognathic position relative to the skull base.
 * **Congenital Micrognathia**:
@@ -507,7 +517,9 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
 
 
 ### C. Macrognathia
-* **Definition**: An abnormally large, overdeveloped jaw (most commonly the mandible: Mandibular Prognathism).
+
+> **Macrognathia:** An abnormally large, overdeveloped jaw (most commonly the mandible: Mandibular Prognathism).
+
 * **Systemic & Syndromic Causes**:
   1. *Pituitary Gigantism*: Growth hormone hypersecretion prior to epiphyseal fusion; generalized skeletal and jaw overgrowth.
   2. *Acromegaly*: Growth hormone hypersecretion in adulthood (pituitary acidophil adenoma); stimulates secondary chondrogenesis in the mandibular condylar cartilage, causing progressive anterior mandibular growth, Class III malocclusion, teeth spacing (diastema), and macroglossia.
@@ -515,7 +527,9 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
 
 
 ### D. Hemifacial Microsomia (Goldenhar Syndrome / OAV Spectrum)
-* **Definition**: A complex congenital syndrome characterized by asymmetric hypoplasia of structures derived from the **First and Second Branchial (Pharyngeal) Arches**.
+
+> **Hemifacial Microsomia:** A complex congenital syndrome characterized by asymmetric hypoplasia of structures derived from the **First and Second Branchial (Pharyngeal) Arches**.
+
 * **Pathogenesis**: Disruption of the embryonic stapedial artery, causing focal hematoma and ischemic necrosis of first and second branchial arch tissues at 30 to 45 days gestation.
 * **The Clinical Tetrad (Goldenhar Syndrome)**:
   1. **Unilateral Mandibular Hypoplasia**: Underdevelopment of the mandibular ramus, condyle, and glenoid fossa (Pruzansky classification Types I to III).
@@ -526,7 +540,9 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
             {
                 "title": '3. Fibro-Osseous Developmental Syndromes: Cherubism & Cleidocranial Dysplasia (Dental & Skeletal Hallmarks)',
                 "content": r"""### A. Cherubism (Familial Fibrous Swelling of the Jaws)
-* **Definition**: A rare, benign, autosomal dominant hereditary fibro-osseous disorder of the jaws characterized by bilateral, symmetrical, painless expansion of the mandible and/or maxilla.
+
+> **Cherubism:** A rare, benign, autosomal dominant hereditary fibro-osseous disorder of the jaws characterized by bilateral, symmetrical, painless expansion of the mandible and/or maxilla.
+
 * **Molecular Genetics**:
   * Autosomal dominant with variable penetrance (100% in males, 50-70% in females).
   * Caused by gain-of-function point mutations in the **SH3BP2 gene** (SH3-Domain Binding Protein 2) located on chromosome **4p16.3**.
@@ -569,7 +585,9 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
 
 
 ### B. Cleidocranial Dysplasia (Cleidocranial Dysostosis)
-* **Definition**: A generalized autosomal dominant skeletal dysplasia characterized by defective intramembranous and endochondral ossification, predominantly affecting the clavicles, skull, and dentition.
+
+> **Cleidocranial Dysplasia:** A generalized autosomal dominant skeletal dysplasia characterized by defective intramembranous and endochondral ossification, predominantly affecting the clavicles, skull, and dentition.
+
 * **Molecular Genetics**:
   * Autosomal dominant inheritance (60%) or spontaneous de novo mutations (40%).
   * Caused by heterozygous loss-of-function mutations in the **RUNX2 (Runt-Related Transcription Factor 2 / CBFA1)** gene on chromosome **6p21.1**.
@@ -599,7 +617,7 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
             },
             {
                 "title": '4. Bony Overgrowths: Torus Palatinus, Torus Mandibularis & Alveolar Exostoses',
-                "content": r"""**Definition**: Tori and exostoses are non-pathological, non-neoplastic, benign localized exophytic overgrowths (hyperostoses) of dense, mature lamellar compact bone arising from the cortical plates.
+                "content": r"""> **Tori and exostoses:** Non-pathological, non-neoplastic, benign localized exophytic overgrowths (hyperostoses) of dense, mature lamellar compact bone arising from the cortical plates.
 
 ### Clinical and Microscopic Comparison
 | Feature | Torus Palatinus | Torus Mandibularis | Buccal Exostoses |
@@ -651,7 +669,9 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
 
 
 ### B. Geographic Tongue (Erythema Migrans / Benign Migratory Glossitis)
-* **Definition**: A benign, chronic inflammatory disorder of the tongue of unknown etiology characterized by dynamic, migrating areas of filiform papillae desquamation.
+
+> **Geographic Tongue:** A benign, chronic inflammatory disorder of the tongue of unknown etiology characterized by dynamic, migrating areas of filiform papillae desquamation.
+
 * **Epidemiology**: 1-3% of the population; peak in young adults; female predilection (2:1). Strong genetic association with **HLA-B15** and **Psoriasis** (regarded by many as an intraoral phenotypic manifestation of psoriasis).
 * **Clinical Appearance & The "Wandering Map"**:
   * Multiple, irregular, smooth, fiery-red depapillated patches representing **loss (atrophy) of filiform papillae** (the fungiform papillae remain visible as small red dots).
@@ -707,7 +727,9 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
             {
                 "title": '6. Developmental Anomalies of Lips, Mucosa & Gingiva: Double Lip (Ascher), Lip Pits (Van der Woude), Fordyce Granules & Hereditary Gingival Fibromatosis',
                 "content": r"""### A. Double Lip & The Ascher Syndrome Triad
-* **Definition**: A developmental anomaly of the lip characterized by a redundant, hypertrophic horizontal fold of submucosal tissue and hyperplastic mucous glands on the mucosal aspect of the lip.
+
+> **Double Lip:** A developmental anomaly of the lip characterized by a redundant, hypertrophic horizontal fold of submucosal tissue and hyperplastic mucous glands on the mucosal aspect of the lip.
+
 * **Clinical Features**:
   * Overwhelmingly affects the **Upper Lip** (rarely lower lip or both).
   * The double fold is completely hidden when the lip is at rest; upon smiling or tensioning the lip, the redundant mucosal fold drops down over the vermilion border, creating an unsightly double-lip deformity.
@@ -739,7 +761,9 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
 
 
 ### C. Fordyce Granules (Ectopic Sebaceous Glands)
-* **Definition**: A developmental choristoma representing heterotopic collections of mature **sebaceous glands in the oral mucosa** (which is normally completely devoid of pilosebaceous units).
+
+> **Fordyce Granules:** A developmental choristoma representing heterotopic collections of mature **sebaceous glands in the oral mucosa** (which is normally completely devoid of pilosebaceous units).
+
 * **Epidemiology**: Extremely common (present in **>80-85% of adults**). Although congenital, they are rarely visible in young children because sebaceous units remain dormant until activated by circulating androgens during **puberty**.
 * **Clinical Appearance**:
   * Multiple, discrete, pinpoint to 1-2 mm, asymptomatic, slightly elevated, **yellowish-white or creamy papules or clusters**.
@@ -751,7 +775,9 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
 
 
 ### D. Hereditary Gingival Fibromatosis (HGF)
-* **Definition**: A rare, benign, non-hemorrhagic, non-inflammatory, progressive fibrous overgrowth of the attached gingiva.
+
+> **Hereditary Gingival Fibromatosis (HGF):** A rare, benign, non-hemorrhagic, non-inflammatory, progressive fibrous overgrowth of the attached gingiva.
+
 * **Molecular Genetics**:
   * Autosomal dominant inheritance with variable penetrance.
   * Caused by mutations in the **SOS1 gene** (Son of Sevenless Homolog 1) on chromosome **2p21**, encoding a guanine nucleotide exchange factor that hyperactivates RAS-MAPK signaling in gingival fibroblasts.

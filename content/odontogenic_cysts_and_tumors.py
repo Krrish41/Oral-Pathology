@@ -29,7 +29,7 @@ CHAPTERS = [
         "sections": [
             {
                 "title": "1. Definition, WHO Classification & Epidemiology",
-                "content": """**Definition**: Ameloblastoma is a benign, locally aggressive, infiltrative epithelial odontogenic neoplasm arising from remnants of the dental lamina or enamel organ, characterized by slow continuous expansion, destruction of surrounding jaw bone, and a high propensity for recurrence if inadequately excised.
+                "content": """> **Ameloblastoma:** A benign, locally aggressive, infiltrative epithelial odontogenic neoplasm arising from remnants of the dental lamina or enamel organ, characterized by slow continuous expansion, destruction of surrounding jaw bone, and a high propensity for recurrence if inadequately excised.
 
 ### Latest WHO Classification of Odontogenic Tumors
 1. **Ameloblastoma (Conventional / Solid / Multicystic)**: Represents >80% of all ameloblastomas; biologically aggressive with bone marrow invasion.
@@ -158,7 +158,7 @@ Under high-power microscopy, diagnostic ameloblastic epithelium exhibits:
         "sections": [
             {
                 "title": "1. Calcifying Epithelial Odontogenic Tumor (CEOT / Pindborg Tumor)",
-                "content": """**Definition**: CEOT is a rare, benign, locally invasive epithelial odontogenic neoplasm first described by Jens Jørgen Pindborg in 1958, characterized by sheets of polyhedral epithelial cells, amyloid-like matrix deposition, and concentric mineralized rings.
+                "content": """> **Calcifying Epithelial Odontogenic Tumor (CEOT):** A rare, benign, locally invasive epithelial odontogenic neoplasm first described by Jens Jørgen Pindborg in 1958, characterized by sheets of polyhedral epithelial cells, amyloid-like matrix deposition, and concentric mineralized rings.
 
 ### Clinical & Radiographic Presentation
 * **Demographics**: Peak incidence 30–50 years; equal gender distribution; **Mandible (75%)** >>> Maxilla (25%); predominantly premolar-molar area; often associated with an impacted tooth (50%).
@@ -176,7 +176,7 @@ Under high-power microscopy, diagnostic ameloblastic epithelium exhibits:
             },
             {
                 "title": "2. Adenomatoid Odontogenic Tumor (AOT)",
-                "content": """**Definition**: AOT is an uncommon, benign, non-invasive, encapsulated epithelial odontogenic neoplasm characterized by the formation of duct-like gland-like structures and whorled cell masses.
+                "content": """> **Adenomatoid Odontogenic Tumor (AOT):** An uncommon, benign, non-invasive, encapsulated epithelial odontogenic neoplasm characterized by the formation of duct-like gland-like structures and whorled cell masses.
 
 ### The 'Rule of Two-Thirds' (Demographic Profile)
 * **2/3 occur in Females** (F:M ratio 2:1).
@@ -198,7 +198,7 @@ Under high-power microscopy, diagnostic ameloblastic epithelium exhibits:
             },
             {
                 "title": "3. Odontoma: Compound vs Complex",
-                "content": """**Definition**: Odontomas are the most common odontogenic lesions (representing >50% of all odontogenic tumors), considered developmental **hamartomas** (malformations) rather than true autonomous neoplasms, containing mature enamel, dentin, cementum, and pulpal tissue.
+                "content": """> **Odontomas:** The most common odontogenic lesions (representing >50% of all odontogenic tumors), considered developmental **hamartomas** (malformations) rather than true autonomous neoplasms, containing mature enamel, dentin, cementum, and pulpal tissue.
 
 ### Compound vs Complex Odontoma
 | Feature | Compound Odontoma | Complex Odontoma |
@@ -214,7 +214,7 @@ Under high-power microscopy, diagnostic ameloblastic epithelium exhibits:
             },
             {
                 "title": "4. Odontogenic Myxoma (Myxofibroma)",
-                "content": """**Definition**: An uncommon, benign, but locally aggressive, infiltrative, non-encapsulated odontogenic neoplasm of mesenchymal origin, derived from the dental papilla, follicle, or periodontal ligament.
+                "content": """> **Odontogenic Myxoma:** An uncommon, benign, but locally aggressive, infiltrative, non-encapsulated odontogenic neoplasm of mesenchymal origin, derived from the dental papilla, follicle, or periodontal ligament.
 
 ### Clinical & Radiographic Findings
 * **Clinical**: Young adults (peak age 25–30); Mandible > Maxilla; painless, slow, destructive cortical expansion; loose teeth.
@@ -269,7 +269,7 @@ Under high-power microscopy, diagnostic ameloblastic epithelium exhibits:
         "sections": [
             {
                 "title": "1. Definition, Classification & Historical Evolution",
-                "content": """**Definition**: The Odontogenic Keratocyst (OKC) is a distinctive developmental epithelial odontogenic cyst arising from the cell rests of the dental lamina, characterized by an exceptionally uniform parakeratinized epithelial lining, an aggressive clinical growth pattern within medullary bone, a propensity for multiplicity, and a high recurrence rate.
+                "content": """> **Odontogenic Keratocyst (OKC):** A distinctive developmental epithelial odontogenic cyst arising from the cell rests of the dental lamina, characterized by an exceptionally uniform parakeratinized epithelial lining, an aggressive clinical growth pattern within medullary bone, a propensity for multiplicity, and a high recurrence rate.
 
 ### The WHO Classification Dilemma (Cyst vs Neoplasm)
 * **Philipsen (1956)**: First coined the term *Odontogenic Keratocyst*.
@@ -425,7 +425,7 @@ UNRESTRICTED BASAL EPITHELIAL PROLIFERATION & SATELLITE CYST FORMATION
         "sections": [
             {
                 "title": "1. Dentigerous Cyst: Definition, Histogenesis & Pathophysiology",
-                "content": """**Definition**: A Dentigerous (Follicular) Cyst is an epithelial-lined developmental odontogenic cyst that encloses the crown of an unerupted, impacted, or developing tooth, adhering firmly to the tooth neck strictly at the **cementoenamel junction (CEJ)**.
+                "content": """> **Dentigerous (Follicular) Cyst:** An epithelial-lined developmental odontogenic cyst that encloses the crown of an unerupted, impacted, or developing tooth, adhering firmly to the tooth neck strictly at the **cementoenamel junction (CEJ)**.
 
 ### Histogenesis & Fluid Accumulation Cascade
 * Arises from the **Reduced Enamel Epithelium (REE)** (formed by the collapse of the ameloblast layer, stratum intermedium, and outer enamel epithelium after crown completion).
@@ -470,7 +470,7 @@ The pluripotential epithelial lining of a dentigerous cyst can undergo neoplasti
             },
             {
                 "title": "4. Radicular (Periapical) Cyst: The Inflammatory Archetype",
-                "content": """**Definition**: A Radicular Cyst is an inflammatory odontogenic cyst located at the apex of a non-vital, pulpless tooth, representing the most common odontogenic cyst of the jaws (**55% to 65% of all cysts**).
+                "content": """> **Radicular Cyst:** An inflammatory odontogenic cyst located at the apex of a non-vital, pulpless tooth, representing the most common odontogenic cyst of the jaws (**55% to 65% of all cysts**).
 
 ### Pathogenesis: The 3 Sequential Phases
 1. **Phase 1: Initiation**: Untreated deep dental caries causes pulp necrosis and periapical periodontitis. Inflammatory cytokines (**IL-1, TNF-alpha, Prostaglandin E2**) stimulate quiescent **Cell Rests of Malassez** (remnants of Hertwig's epithelial root sheath in the periodontal ligament) to proliferate into an epithelial ball or granuloma (*Periapical Granuloma*).
@@ -529,7 +529,7 @@ The pluripotential epithelial lining of a dentigerous cyst can undergo neoplasti
         "sections": [
             {
                 "title": "1. Nasopalatine Duct (Incisive Canal) Cyst",
-                "content": """**Definition**: The Nasopalatine Duct Cyst is the most common non-odontogenic developmental cyst of the oral cavity, arising from persistent embryonic epithelial remnants of the primitive nasopalatine ducts within the incisive canal.
+                "content": """> **Nasopalatine Duct Cyst:** The most common non-odontogenic developmental cyst of the oral cavity, arising from persistent embryonic epithelial remnants of the primitive nasopalatine ducts within the incisive canal.
 
 ### Clinical & Radiographic Findings
 * **Demographics**: Peak in 4th to 6th decades (ages 30–60); strong male predilection (3:1).
