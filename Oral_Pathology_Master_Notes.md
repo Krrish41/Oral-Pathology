@@ -45,7 +45,7 @@ All subjects and their PDFs: [BDS Clinical Vault](https://krrish41.github.io/bds
 
 ### Definition, WHO Classification & Epidemiology
 
-**Definition**: Ameloblastoma is a benign, locally aggressive, infiltrative epithelial odontogenic neoplasm arising from remnants of the dental lamina or enamel organ, characterized by slow continuous expansion, destruction of surrounding jaw bone, and a high propensity for recurrence if inadequately excised.
+> **Ameloblastoma:** A benign, locally aggressive, infiltrative epithelial odontogenic neoplasm arising from remnants of the dental lamina or enamel organ, characterized by slow continuous expansion, destruction of surrounding jaw bone, and a high propensity for recurrence if inadequately excised.
 
 ### Latest WHO Classification of Odontogenic Tumors
 1. **Ameloblastoma (Conventional / Solid / Multicystic)**: Represents >80% of all ameloblastomas; biologically aggressive with bone marrow invasion.
@@ -181,7 +181,7 @@ Detailed microscopic schematic of a Follicular Ameloblastoma island illustrating
 
 ### Calcifying Epithelial Odontogenic Tumor (CEOT / Pindborg Tumor)
 
-**Definition**: CEOT is a rare, benign, locally invasive epithelial odontogenic neoplasm first described by Jens Jørgen Pindborg in 1958, characterized by sheets of polyhedral epithelial cells, amyloid-like matrix deposition, and concentric mineralized rings.
+> **Calcifying Epithelial Odontogenic Tumor (CEOT):** A rare, benign, locally invasive epithelial odontogenic neoplasm first described by Jens Jørgen Pindborg in 1958, characterized by sheets of polyhedral epithelial cells, amyloid-like matrix deposition, and concentric mineralized rings.
 
 ### Clinical & Radiographic Presentation
 * **Demographics**: Peak incidence 30–50 years; equal gender distribution; **Mandible (75%)** >>> Maxilla (25%); predominantly premolar-molar area; often associated with an impacted tooth (50%).
@@ -199,7 +199,7 @@ Detailed microscopic schematic of a Follicular Ameloblastoma island illustrating
 
 ### Adenomatoid Odontogenic Tumor (AOT)
 
-**Definition**: AOT is an uncommon, benign, non-invasive, encapsulated epithelial odontogenic neoplasm characterized by the formation of duct-like gland-like structures and whorled cell masses.
+> **Adenomatoid Odontogenic Tumor (AOT):** An uncommon, benign, non-invasive, encapsulated epithelial odontogenic neoplasm characterized by the formation of duct-like gland-like structures and whorled cell masses.
 
 ### The 'Rule of Two-Thirds' (Demographic Profile)
 * **2/3 occur in Females** (F:M ratio 2:1).
@@ -221,7 +221,7 @@ Detailed microscopic schematic of a Follicular Ameloblastoma island illustrating
 
 ### Odontoma: Compound vs Complex
 
-**Definition**: Odontomas are the most common odontogenic lesions (representing >50% of all odontogenic tumors), considered developmental **hamartomas** (malformations) rather than true autonomous neoplasms, containing mature enamel, dentin, cementum, and pulpal tissue.
+> **Odontomas:** The most common odontogenic lesions (representing >50% of all odontogenic tumors), considered developmental **hamartomas** (malformations) rather than true autonomous neoplasms, containing mature enamel, dentin, cementum, and pulpal tissue.
 
 ### Compound vs Complex Odontoma
 | Feature | Compound Odontoma | Complex Odontoma |
@@ -237,7 +237,7 @@ Detailed microscopic schematic of a Follicular Ameloblastoma island illustrating
 
 ### Odontogenic Myxoma (Myxofibroma)
 
-**Definition**: An uncommon, benign, but locally aggressive, infiltrative, non-encapsulated odontogenic neoplasm of mesenchymal origin, derived from the dental papilla, follicle, or periodontal ligament.
+> **Odontogenic Myxoma:** An uncommon, benign, but locally aggressive, infiltrative, non-encapsulated odontogenic neoplasm of mesenchymal origin, derived from the dental papilla, follicle, or periodontal ligament.
 
 ### Clinical & Radiographic Findings
 * **Clinical**: Young adults (peak age 25–30); Mandible > Maxilla; painless, slow, destructive cortical expansion; loose teeth.
@@ -295,7 +295,7 @@ Histological schematic of CEOT illustrating: 1. Polyhedral epithelial cells with
 
 ### Definition, Classification & Historical Evolution
 
-**Definition**: The Odontogenic Keratocyst (OKC) is a distinctive developmental epithelial odontogenic cyst arising from the cell rests of the dental lamina, characterized by an exceptionally uniform parakeratinized epithelial lining, an aggressive clinical growth pattern within medullary bone, a propensity for multiplicity, and a high recurrence rate.
+> **Odontogenic Keratocyst (OKC):** A distinctive developmental epithelial odontogenic cyst arising from the cell rests of the dental lamina, characterized by an exceptionally uniform parakeratinized epithelial lining, an aggressive clinical growth pattern within medullary bone, a propensity for multiplicity, and a high recurrence rate.
 
 ### The WHO Classification Dilemma (Cyst vs Neoplasm)
 * **Philipsen (1956)**: First coined the term *Odontogenic Keratocyst*.
@@ -456,7 +456,7 @@ Detailed microscopic drawing of the Odontogenic Keratocyst lining: 1. Wavy/corru
 
 ### Dentigerous Cyst: Definition, Histogenesis & Pathophysiology
 
-**Definition**: A Dentigerous (Follicular) Cyst is an epithelial-lined developmental odontogenic cyst that encloses the crown of an unerupted, impacted, or developing tooth, adhering firmly to the tooth neck strictly at the **cementoenamel junction (CEJ)**.
+> **Dentigerous (Follicular) Cyst:** An epithelial-lined developmental odontogenic cyst that encloses the crown of an unerupted, impacted, or developing tooth, adhering firmly to the tooth neck strictly at the **cementoenamel junction (CEJ)**.
 
 ### Histogenesis & Fluid Accumulation Cascade
 * Arises from the **Reduced Enamel Epithelium (REE)** (formed by the collapse of the ameloblast layer, stratum intermedium, and outer enamel epithelium after crown completion).
@@ -501,7 +501,7 @@ The pluripotential epithelial lining of a dentigerous cyst can undergo neoplasti
 
 ### Radicular (Periapical) Cyst: The Inflammatory Archetype
 
-**Definition**: A Radicular Cyst is an inflammatory odontogenic cyst located at the apex of a non-vital, pulpless tooth, representing the most common odontogenic cyst of the jaws (**55% to 65% of all cysts**).
+> **Radicular Cyst:** An inflammatory odontogenic cyst located at the apex of a non-vital, pulpless tooth, representing the most common odontogenic cyst of the jaws (**55% to 65% of all cysts**).
 
 ### Pathogenesis: The 3 Sequential Phases
 1. **Phase 1: Initiation**: Untreated deep dental caries causes pulp necrosis and periapical periodontitis. Inflammatory cytokines (**IL-1, TNF-alpha, Prostaglandin E2**) stimulate quiescent **Cell Rests of Malassez** (remnants of Hertwig's epithelial root sheath in the periodontal ligament) to proliferate into an epithelial ball or granuloma (*Periapical Granuloma*).
@@ -567,7 +567,7 @@ Anatomical schematic comparing a Dentigerous Cyst attaching at the CEJ of an imp
 
 ### Nasopalatine Duct (Incisive Canal) Cyst
 
-**Definition**: The Nasopalatine Duct Cyst is the most common non-odontogenic developmental cyst of the oral cavity, arising from persistent embryonic epithelial remnants of the primitive nasopalatine ducts within the incisive canal.
+> **Nasopalatine Duct Cyst:** The most common non-odontogenic developmental cyst of the oral cavity, arising from persistent embryonic epithelial remnants of the primitive nasopalatine ducts within the incisive canal.
 
 ### Clinical & Radiographic Findings
 * **Demographics**: Peak in 4th to 6th decades (ages 30–60); strong male predilection (3:1).
@@ -718,7 +718,7 @@ Salivary neoplasms arise from the secretory acini, intercalated ducts, striated 
 
 ### Pleomorphic Adenoma (Benign Mixed Tumor): Molecular Genetics, Architectural Diversity & Recurrence
 
-**Definition**: A benign, encapsulated epithelial salivary gland neoplasm characterized by cytological and architectural pleomorphism, exhibiting an intimate, intermingling mixture of ductal epithelial cells, myoepithelial cells, and mesenchymal-like myxoid, chondroid, or hyaline stroma.
+> **Pleomorphic Adenoma:** A benign, encapsulated epithelial salivary gland neoplasm characterized by cytological and architectural pleomorphism, exhibiting an intimate, intermingling mixture of ductal epithelial cells, myoepithelial cells, and mesenchymal-like myxoid, chondroid, or hyaline stroma.
 
 ### Molecular Genetics & Pathogenesis
 * **Chromosome 8q12 Translocation**: Overexpression and rearrangement of the **PLAG1** (Pleomorphic Adenoma Gene 1) oncogene in ~50-60% of cases (fusion with *CTNNB1* or *LIFR* promoters).
@@ -782,7 +782,7 @@ Salivary neoplasms arise from the secretory acini, intercalated ducts, striated 
 
 ### Warthin's Tumor (Papillary Cystadenoma Lymphomatosum): Etiopathogenesis, Mitochondrial Oncocytosis & Scintigraphy
 
-**Definition**: A benign, cystic salivary gland neoplasm characterized by papillary cystic architecture lined by a pathognomonic bilayered oncocytic epithelium, supported by a dense, mature lymphoid stroma with lymphoid follicles.
+> **Warthin's Tumor:** A benign, cystic salivary gland neoplasm characterized by papillary cystic architecture lined by a pathognomonic bilayered oncocytic epithelium, supported by a dense, mature lymphoid stroma with lymphoid follicles.
 
 ### Historical Context & Unique Demographics
 * Originally described by Aldred Scott Warthin in 1929; also termed *Adenolymphoma* (misnomer, as it is strictly epithelial, not a lymphoma).
@@ -838,7 +838,7 @@ Salivary neoplasms arise from the secretory acini, intercalated ducts, striated 
 
 ### Mucoepidermoid Carcinoma (MEC): Molecular Genetics (CRTC1-MAML2), Histopathological Triad & Quantitative Grading
 
-**Definition**: A malignant epithelial salivary gland neoplasm characterized by the proliferation of three distinct cellular lineages: mucin-producing cells, squamous (epidermoid) cells, and intermediate (basaloid) cells, forming cystic and solid patterns.
+> **Mucoepidermoid Carcinoma (MEC):** A malignant epithelial salivary gland neoplasm characterized by the proliferation of three distinct cellular lineages: mucin-producing cells, squamous (epidermoid) cells, and intermediate (basaloid) cells, forming cystic and solid patterns.
 
 ### Epidemiology & Intraoral Distribution
 * **Prevalence**: The **most common primary malignant salivary gland neoplasm** in both adults and pediatric populations (accounting for >10-15% of all salivary neoplasms and >30% of all salivary malignancies).
@@ -911,7 +911,7 @@ In MEC, tumor biological behavior, metastatic potential, and clinical survival c
 
 ### Adenoid Cystic Carcinoma (AdCC / Cylindroma): MYB-NFIB Fusion, Microscopic Patterns & Perineural Infiltration
 
-**Definition**: A highly infiltrative, relentless malignant salivary gland neoplasm composed of ductal and modified myoepithelial cells arranged in cribriform, tubular, and solid patterns, characterized by remarkable neurotropism, frequent positive margins, and high rates of late distant hematogenous metastasis.
+> **Adenoid Cystic Carcinoma (AdCC):** A highly infiltrative, relentless malignant salivary gland neoplasm composed of ductal and modified myoepithelial cells arranged in cribriform, tubular, and solid patterns, characterized by remarkable neurotropism, frequent positive margins, and high rates of late distant hematogenous metastasis.
 
 ### Clinical Hallmarks & The "Indolent Deceiver"
 * **Sites**: Predilection for **Minor Salivary Glands of the Hard Palate** (50% of all AdCCs), followed by the **Submandibular Gland** (30%). Relatively rare in the parotid gland (10-15%).
@@ -969,7 +969,9 @@ Histopathology consists of two distinct cell populations: **inner ductal epithel
 ### Other Essential Salivary Neoplasms: Acinic Cell Carcinoma, Polymorphous Adenocarcinoma (PAC) & Canalicular Adenoma
 
 ### A. Acinic Cell Carcinoma
-* **Definition**: A malignant epithelial salivary neoplasm characterized by serous acinar cell differentiation.
+
+> **Acinic Cell Carcinoma:** A malignant epithelial salivary neoplasm characterized by serous acinar cell differentiation.
+
 * **Epidemiology**: 2nd most common pediatric salivary malignancy (after MEC); 80-85% occur in the **Parotid Gland**.
 * **Histopathology**:
   * Composed of sheets, microcystic, or follicular spaces lined by polyhedral cells resembling normal serous acini.
@@ -978,7 +980,9 @@ Histopathology consists of two distinct cell populations: **inner ductal epithel
 * **Prognosis**: Generally low-grade malignancy (5-year survival >85-90%), but up to 10-15% exhibit high-grade transformation with dedifferentiation and distant spread.
 
 ### B. Polymorphous Adenocarcinoma (PAC / Formerly PLGA)
-* **Definition**: A malignant epithelial salivary gland neoplasm characterized by architectural diversity ('polymorphous') within an individual tumor, cytological uniformity, and an indolent clinical course.
+
+> **Polymorphous Adenocarcinoma (PAC):** A malignant epithelial salivary gland neoplasm characterized by architectural diversity ('polymorphous') within an individual tumor, cytological uniformity, and an indolent clinical course.
+
 * **Site Exclusivity**: Occurs **almost exclusively in Minor Salivary Glands of the Hard and Soft Palate** (>60%).
 * **Molecular Genetics**: Recurrent somatic point mutations in **PRKD1** (p.E710D) in >75% of cases.
 * **Histopathological Hallmarks**:
@@ -989,7 +993,9 @@ Histopathology consists of two distinct cell populations: **inner ductal epithel
 * **Clinical Differential**: Frequently misdiagnosed as Adenoid Cystic Carcinoma on small palatal incisional biopsies. Distinguishing PAC from AdCC is critical: PAC has a favorable cure rate (>80% 10-year survival with wide local resection), whereas AdCC requires radical surgery and radiotherapy.
 
 ### C. Canalicular Adenoma
-* **Definition**: A benign monomorphic adenoma composed of branching parallel cords of uniform columnar cells forming duct-like channels within an abundantly vascularized, loose stroma.
+
+> **Canalicular Adenoma:** A benign monomorphic adenoma composed of branching parallel cords of uniform columnar cells forming duct-like channels within an abundantly vascularized, loose stroma.
+
 * **Clinical Predilection**: **>70-80% occur in the Upper Lip** in elderly individuals (>60 years; F:M = 2:1).
 * **Histopathology**:
   * Long, double-rowed parallel cords and beaded ribbons of uniform cuboidal-to-columnar cells forming parallel channels ("canals").
@@ -1183,7 +1189,7 @@ Non-neoplastic salivary gland diseases encompass reactive, obstructive, autoimmu
 
 ### Ranula: Pathophysiology of Sublingual Gland Origin, Plunging Phenomenon & Surgical Protocols
 
-**Definition**: A clinical term designating a large, translucent, bluish extravasation mucocele located in the floor of the mouth, originating almost exclusively from the **Sublingual Salivary Gland**.
+> **Ranula:** A clinical term designating a large, translucent, bluish extravasation mucocele located in the floor of the mouth, originating almost exclusively from the **Sublingual Salivary Gland**.
 
 ### Historical Etymology & Glandular Anatomy
 * Named from the Latin word *Rana* (frog), because the bluish, dome-shaped swelling on the floor of the mouth closely resembles the swollen, translucent vocal belly of an croaking frog.
@@ -1245,7 +1251,7 @@ Non-neoplastic salivary gland diseases encompass reactive, obstructive, autoimmu
 
 ### Sialolithiasis (Salivary Calculi): Anatomical Predilections, Mealtime Syndrome & Modern Interventional Sialendoscopy
 
-**Definition**: The formation of calcified organic-inorganic concretions (calculi or sialoliths) within the parenchyma or excretory ductal system of salivary glands.
+> **Sialolithiasis:** The formation of calcified organic-inorganic concretions (calculi or sialoliths) within the parenchyma or excretory ductal system of salivary glands.
 
 ### Epidemiology & Anatomical Distribution
 * Sialolithiasis accounts for >50% of all major salivary gland diseases.
@@ -1304,7 +1310,7 @@ Non-neoplastic salivary gland diseases encompass reactive, obstructive, autoimmu
 
 ### Sjogren's Syndrome: Autoimmune Pathogenesis, ACR/EULAR Diagnostic Criteria & Lip Biopsy Focus Scoring
 
-**Definition**: A chronic, slowly progressive systemic autoimmune exocrinopathy characterized by lymphocytic infiltration and immunological destruction of salivary and lacrimal glands, resulting in the classic **Sicca Complex** (Xerostomia and Keratoconjunctivitis Sicca).
+> **Sjogren's Syndrome:** A chronic, slowly progressive systemic autoimmune exocrinopathy characterized by lymphocytic infiltration and immunological destruction of salivary and lacrimal glands, resulting in the classic **Sicca Complex** (Xerostomia and Keratoconjunctivitis Sicca).
 
 ### Classification & Clinical Phenotypes
 * **Primary Sjogren's Syndrome (Sicca Syndrome)**:
@@ -1352,7 +1358,9 @@ Classification requires a total cumulative score of **≥ 4 points** across the 
 
 ### Labial Salivary Gland Biopsy & The Chisholm-Mason Focus Score
 * **Surgical Technique**: A 1.5 cm horizontal incision is made through clinically normal mucosa of the lower labial lip (halfway between midline and commissure), and **at least 4 to 6 separate minor salivary gland lobules** are harvested without damaging the branches of the mental nerve.
-* **Definition of a Focus**: An aggregate / cluster of **≥ 50 mononuclear inflammatory cells (predominantly CD4+ T lymphocytes and plasma cells)** immediately adjacent to or surrounding an intact, non-necrotic salivary acinus.
+
+> **Focus:** An aggregate / cluster of **≥ 50 mononuclear inflammatory cells (predominantly CD4+ T lymphocytes and plasma cells)** immediately adjacent to or surrounding an intact, non-necrotic salivary acinus.
+
 * **The Focus Score**: Calculated as the number of lymphocytic foci per **4 mm² of glandular tissue area**. A Focus Score of ≥ 1 is diagnostic of Sjogren's syndrome.
 
 #### Chisholm-Mason Histological Grading
@@ -1380,7 +1388,7 @@ Classification requires a total cumulative score of **≥ 4 points** across the 
 
 ### Necrotizing Sialometaplasia: Ischemic Etiopathogenesis, Diagnostic Criteria & Avoiding Malignancy Traps
 
-**Definition**: A benign, self-limiting, ischemic inflammatory condition of salivary glands that clinically and histologically mimics Squamous Cell Carcinoma (SCC) or Mucoepidermoid Carcinoma (MEC).
+> **Necrotizing Sialometaplasia:** A benign, self-limiting, ischemic inflammatory condition of salivary glands that clinically and histologically mimics Squamous Cell Carcinoma (SCC) or Mucoepidermoid Carcinoma (MEC).
 
 ### Etiopathogenesis: The Ischemic Infarction Trigger
 * The primary event is **localized ischemic infarction of salivary gland lobules** secondary to thrombosis or severance of terminal microvascular arterioles supplying the lobule.
@@ -1474,7 +1482,9 @@ Classification requires a total cumulative score of **≥ 4 points** across the 
 * **Management**: Supportive analgesics, hydration, rest, and soft diet. Prevention via two doses of the live-attenuated **MMR Vaccine** (at 12-15 months and 4-6 years).
 
 ### C. Sialadenosis (Sialosis): Metabolic & Neurogenic Acinar Hypertrophy
-* **Definition**: A non-inflammatory, non-neoplastic, painless, bilateral symmetrical, chronic recurrent swelling of the salivary glands (predominantly the parotid glands).
+
+> **Sialadenosis (Sialosis):** A non-inflammatory, non-neoplastic, painless, bilateral symmetrical, chronic recurrent swelling of the salivary glands (predominantly the parotid glands).
+
 * **Systemic Etiological Categories**:
   1. **Endocrine / Metabolic**: Type 1 and Type 2 Diabetes Mellitus, Hypothyroidism, Cushing's syndrome, Acromegaly.
   2. **Nutritional / Eating Disorders**: Severe protein-energy malnutrition (Kwashiorkor), chronic alcoholism, alcoholic cirrhosis, **Anorexia Nervosa and Bulimia Nervosa** (recurrent binging/purging and vomiting).
@@ -1573,7 +1583,7 @@ The World Health Organization (WHO Collaborating Centre for Oral Cancer) categor
 
 ### Oral Leukoplakia: Etiology & Clinical Subtypes
 
-**Definition**: A predominantly white patch or plaque of questionable risk that cannot be characterized clinically or pathologically as any other definable disease.
+> **Oral Leukoplakia:** A predominantly white patch or plaque of questionable risk that cannot be characterized clinically or pathologically as any other definable disease.
 
 ### Etiological Factors
 1. **Tobacco Use**: Combustible (cigarettes, bidis, cigars, pipes) and Smokeless tobacco (gutkha, khaini, zarda, pan masala, betel quid).
@@ -1602,7 +1612,7 @@ The World Health Organization (WHO Collaborating Centre for Oral Cancer) categor
 
 ### Oral Erythroplakia
 
-**Definition**: A fiery red patch or plaque that cannot be characterized clinically or pathologically as any other definable lesion (such as erythematous candidiasis, denture stomatitis, vascular malformation, or erosive lichen planus).
+> **Oral Erythroplakia:** A fiery red patch or plaque that cannot be characterized clinically or pathologically as any other definable lesion (such as erythematous candidiasis, denture stomatitis, vascular malformation, or erosive lichen planus).
 
 ### Clinical Characteristics
 * **Appearance**: Brilliant, velvety or granular fiery red plaque with sharply circumscribed margins; may have slightly depressed or level surface.
@@ -1701,7 +1711,7 @@ Leukoplakia is like hardened, chalky-white marine paint on a ship deck that cann
 
 ### Oral Submucous Fibrosis: Etiopathogenesis & Copper Dynamics
 
-**Definition**: A chronic, insidious, debilitating disease of the oral cavity and oropharynx, characterized by fibroelastic change and inflammation of the lamina propria, leading to progressive mucosal stiffness, burning sensation, trismus, and a significantly increased risk of oral squamous cell carcinoma.
+> **Oral Submucous Fibrosis (OSMF):** A chronic, insidious, debilitating disease of the oral cavity and oropharynx, characterized by fibroelastic change and inflammation of the lamina propria, leading to progressive mucosal stiffness, burning sensation, trismus, and a significantly increased risk of oral squamous cell carcinoma.
 
 ### The Areca Nut Molecular Cascade
 ```
@@ -1765,7 +1775,7 @@ HABIT CESSATION                 MEDICAL THERAPY                 SURGICAL / SURGE
 
 ### Oral Lichen Planus: Immunopathogenesis
 
-**Definition**: A chronic, immune-mediated, mucocutaneous inflammatory disease of the stratified squamous epithelium that manifests in the oral mucosa as white reticular lace-like lines, papules, plaques, or painful atrophic and erosive lesions.
+> **Oral Lichen Planus (OLP):** A chronic, immune-mediated, mucocutaneous inflammatory disease of the stratified squamous epithelium that manifests in the oral mucosa as white reticular lace-like lines, papules, plaques, or painful atrophic and erosive lesions.
 
 ### Pathogenesis (Cytotoxic T-Cell Mediated Basal Keratinocyte Apoptosis)
 ```
@@ -1834,7 +1844,7 @@ In Oral Submucous Fibrosis (OSMF), arecoline from betel nut supercharges collage
 
 ### Epidemiology, Risk Factors & Molecular Pathogenesis
 
-**Definition**: An invasive malignant epithelial neoplasm with varying degrees of squamous differentiation, arising from the mucosal lining of the oral cavity and oropharynx.
+> **Oral Squamous Cell Carcinoma (OSCC):** An invasive malignant epithelial neoplasm with varying degrees of squamous differentiation, arising from the mucosal lining of the oral cavity and oropharynx.
 
 ### Major Etiological Factors
 1. **Tobacco**: Combustible tobacco (pyrolysis generates polycyclic aromatic hydrocarbons [PAH], nitrosamines, aromatic amines) and Smokeless tobacco (tobacco-specific nitrosamines: NNN, NNK).
@@ -2028,7 +2038,7 @@ Nerve fibers are coated with insulating Schwann cells. In a Schwannoma (Neurilem
 
 ### Definition, Classifications & Critical pH Dynamics
 
-**Definition**: Dental Caries is a post-eruptive, dynamic, multifactorial, biofilm-mediated infectious disease of the teeth resulting in localized dissolution and destruction of calcified tissues (enamel, dentin, cementum).
+> **Dental Caries:** A post-eruptive, dynamic, multifactorial, biofilm-mediated infectious disease of the teeth resulting in localized dissolution and destruction of calcified tissues (enamel, dentin, cementum).
 
 ### The Stephan Curve & Critical pH
 * Resting plaque pH is normally neutral (**pH 6.8 to 7.0**).
@@ -2172,7 +2182,7 @@ Schematic of the cross-section of enamel caries showing the 4 zones (Translucent
 
 ### Amelogenesis Imperfecta (AI): The Witkop Classification
 
-**Definition**: Amelogenesis Imperfecta (AI) is a complex group of hereditary, genetically diverse conditions that alter the structure and clinical appearance of dental enamel in both the primary and permanent dentitions, occurring in the absence of any generalized metabolic or systemic disorder.
+> **Amelogenesis Imperfecta (AI):** A complex group of hereditary, genetically diverse conditions that alter the structure and clinical appearance of dental enamel in both the primary and permanent dentitions, occurring in the absence of any generalized metabolic or systemic disorder.
 
 ### Witkop Classification of Amelogenesis Imperfecta
 | Type | Name | Pathophysiological Mechanism | Clinical Appearance | Radiographic Appearance |
@@ -2184,7 +2194,7 @@ Schematic of the cross-section of enamel caries showing the 4 zones (Translucent
 
 ### Dentinogenesis Imperfecta (DI / Hereditary Opalescent Dentin)
 
-**Definition**: Dentinogenesis Imperfecta is an autosomal dominant hereditary developmental disturbance of dentin synthesis resulting from mutations in the **DSPP (Dentin Sialophosphoprotein) gene** (on chromosome 4q21) or collagen genes.
+> **Dentinogenesis Imperfecta:** An autosomal dominant hereditary developmental disturbance of dentin synthesis resulting from mutations in the **DSPP (Dentin Sialophosphoprotein) gene** (on chromosome 4q21) or collagen genes.
 
 ### Shields Classification of Dentinogenesis Imperfecta
 1. **Shields Type I (DI with Osteogenesis Imperfecta)**:
@@ -2207,7 +2217,7 @@ Schematic of the cross-section of enamel caries showing the 4 zones (Translucent
 
 ### Dentin Dysplasia (DD): Rootless Teeth vs Thistle-Tube Pulps
 
-Dentin Dysplasia is an uncommon autosomal dominant disorder characterized by normal enamel but atypical, disorganized dentin formation with abnormal pulpal architecture.
+> **Dentin Dysplasia (DD):** An uncommon autosomal dominant disorder characterized by normal enamel but atypical, disorganized dentin formation with abnormal pulpal architecture.
 
 ### Shields Classification of Dentin Dysplasia
 | Feature | Type I: Radicular Dentin Dysplasia ('Rootless Teeth') | Type II: Coronal Dentin Dysplasia |
@@ -2221,7 +2231,7 @@ Dentin Dysplasia is an uncommon autosomal dominant disorder characterized by nor
 
 ### Regional Odontodysplasia ('Ghost Teeth')
 
-**Definition**: Regional Odontodysplasia (RO) is an uncommon, non-hereditary, localized developmental anomaly affecting all dental tissues (enamel, dentin, cementum, pulp) in a localized group of adjacent teeth.
+> **Regional Odontodysplasia (RO):** An uncommon, non-hereditary, localized developmental anomaly affecting all dental tissues (enamel, dentin, cementum, pulp) in a localized group of adjacent teeth.
 
 ### Clinical & Radiographic Hallmarks
 * **Distribution**: Strictly **unilateral and segmental**; typically restricted to a single quadrant (Maxilla > Mandible; anterior teeth favored). Both primary and permanent dentitions in the affected quadrant are involved.
@@ -2313,19 +2323,25 @@ Development of teeth in excess of the normal dental formula, arising from hypera
 ### Concrescence & Dilaceration
 
 ### A. Concrescence
-* **Definition**: A form of fusion occurring **after root formation is complete**, in which two fully developed adjacent teeth are united along their root surfaces by **Cementum ALONE**, with no confluence of the underlying dentin.
+
+> **Concrescence:** A form of fusion occurring **after root formation is complete**, in which two fully developed adjacent teeth are united along their root surfaces by **Cementum ALONE**, with no confluence of the underlying dentin.
+
 * **Etiology**: Traumatic injury or crowding with bone resorption between roots, allowing interdental cementum deposition.
 * **Clinical Significance**: Most common between the **maxillary second and third molars**. If undiagnosed on radiographs, attempting to extract the third molar will catastrophically fracture and extract the second molar or the maxillary tuberosity!
 
 ### B. Dilaceration
-* **Definition**: An abnormal sharp bend, curve, or angulation in the root or crown of a tooth.
+
+> **Dilaceration:** An abnormal sharp bend, curve, or angulation in the root or crown of a tooth.
+
 * **Etiology**: Acute mechanical trauma to a deciduous predecessor (e.g., intrusion injury of primary incisor), which displaces the calcified portion of the developing permanent tooth germ relative to the uncalcified Hertwig's root sheath.
 * **Clinical Significance**: Complicates exodontia (high risk of root tip fracture) and endodontic canal instrumentation.
 
 ### Dens Invaginatus (Dens in Dente) & Taurodontism
 
 ### A. Dens in Dente (Dens Invaginatus)
-* **Definition**: A developmental anomaly resulting from the **invagination of the enamel organ into the dental papilla** prior to calcification, producing the illusion of a small tooth inside a tooth.
+
+> **Dens in Dente (Dens Invaginatus):** A developmental anomaly resulting from the **invagination of the enamel organ into the dental papilla** prior to calcification, producing the illusion of a small tooth inside a tooth.
+
 * **Site**: **Maxillary Lateral Incisor (90%)** >>> Central incisors, premolars.
 * **Oehlers Classification**:
   * **Type I (Minor: 79%)**: Invagination is confined entirely within the dental crown, not extending beyond the CEJ.
@@ -2334,7 +2350,9 @@ Development of teeth in excess of the normal dental formula, arising from hypera
 * **Clinical Danger**: The invagination is lined by thin, defective enamel and communicates directly with the oral cavity. Oral bacteria colonize the deep pit, causing **rapid pulpal necrosis and periapical abscess** on clinically sound, non-carious teeth!
 
 ### B. Taurodontism ('Bull Teeth')
-* **Definition**: Enlargement of the body and pulp chamber of a multi-rooted tooth with apical displacement of the pulpal floor and root bifurcation.
+
+> **Taurodontism:** Enlargement of the body and pulp chamber of a multi-rooted tooth with apical displacement of the pulpal floor and root bifurcation.
+
 * **Etiology**: Failure of **Hertwig's Epithelial Root Sheath (HERS)** to invaginate horizontally at the proper level.
 * **Radiography**: Elongated, rectangular crown-body, enormous apically extended pulp chamber, and exceptionally short root canals.
 * **Syndromic Associations**: **Klinefelter Syndrome (47, XXY)**, Down Syndrome, Hypophosphatasia, Tricho-dento-osseous syndrome.
@@ -2386,7 +2404,7 @@ Comparison drawing of: 1. Gemination (single root, bifid crown), 2. Fusion (conf
 
 ### Cleft Lip & Cleft Palate: Detailed Embryology, Genetic Architecture, Classifications & Multidisciplinary Protocols
 
-**Definition**: Cleft Lip (Cheiloschisis) and Cleft Palate (Palatoschisis) are congenital structural discontinuities of the upper lip, alveolus, and secondary palate resulting from the failure of embryonic facial processes to proliferate, approximate, and fuse during early gestation.
+> **Cleft Lip (Cheiloschisis) and Cleft Palate (Palatoschisis):** Congenital structural discontinuities of the upper lip, alveolus, and secondary palate resulting from the failure of embryonic facial processes to proliferate, approximate, and fuse during early gestation.
 
 ### Epidemiology & Etiological Triad
 * **Prevalence**: Approximately 1 in 700 live births worldwide (highest in Asian and Native American populations: 1 in 500; lowest in African populations: 1 in 1000).
@@ -2470,7 +2488,9 @@ CLEFT LIP & ALVEOLAR CLEFT                                          ▼
 Developmental jaw deformities involve anomalies in size, shape, position, or symmetry of the maxilla and mandible resulting from disruptions in embryonic neural crest cell migration or condylar growth centers.
 
 ### A. Micrognathia (True vs. False / Congenital vs. Acquired)
-* **Definition**: A condition characterized by an abnormally small jaw (predominantly the mandible).
+
+> **Micrognathia:** A condition characterized by an abnormally small jaw (predominantly the mandible).
+
 * **True Micrognathia**: The basal bone of the jaw is objectively and anatomically undersized.
 * **False (Relative) Micrognathia**: The jaw is of normal physical size, but appears small due to an abnormal, retrognathic position relative to the skull base.
 * **Congenital Micrognathia**:
@@ -2516,14 +2536,18 @@ Developmental jaw deformities involve anomalies in size, shape, position, or sym
   * *Surgical Interventions*: **Tongue-Lip Adhesion (Glossopexy)** (anchoring the tongue to the lower lip to keep the airway patent) or modern **Mandibular Distraction Osteogenesis (MDO)** (bilateral mandibular osteotomies with distraction devices that lengthen the mandible by 1 mm/day, pulling the tongue base forward permanently and avoiding tracheostomy).
 
 ### C. Macrognathia
-* **Definition**: An abnormally large, overdeveloped jaw (most commonly the mandible: Mandibular Prognathism).
+
+> **Macrognathia:** An abnormally large, overdeveloped jaw (most commonly the mandible: Mandibular Prognathism).
+
 * **Systemic & Syndromic Causes**:
   1. *Pituitary Gigantism*: Growth hormone hypersecretion prior to epiphyseal fusion; generalized skeletal and jaw overgrowth.
   2. *Acromegaly*: Growth hormone hypersecretion in adulthood (pituitary acidophil adenoma); stimulates secondary chondrogenesis in the mandibular condylar cartilage, causing progressive anterior mandibular growth, Class III malocclusion, teeth spacing (diastema), and macroglossia.
   3. *Paget's Disease of Bone (Osteitis Deformans)*: Massive expansile remodeling of the maxilla ('lion-like face' / leontiasis ossea).
 
 ### D. Hemifacial Microsomia (Goldenhar Syndrome / OAV Spectrum)
-* **Definition**: A complex congenital syndrome characterized by asymmetric hypoplasia of structures derived from the **First and Second Branchial (Pharyngeal) Arches**.
+
+> **Hemifacial Microsomia:** A complex congenital syndrome characterized by asymmetric hypoplasia of structures derived from the **First and Second Branchial (Pharyngeal) Arches**.
+
 * **Pathogenesis**: Disruption of the embryonic stapedial artery, causing focal hematoma and ischemic necrosis of first and second branchial arch tissues at 30 to 45 days gestation.
 * **The Clinical Tetrad (Goldenhar Syndrome)**:
   1. **Unilateral Mandibular Hypoplasia**: Underdevelopment of the mandibular ramus, condyle, and glenoid fossa (Pruzansky classification Types I to III).
@@ -2534,7 +2558,9 @@ Developmental jaw deformities involve anomalies in size, shape, position, or sym
 ### Fibro-Osseous Developmental Syndromes: Cherubism & Cleidocranial Dysplasia (Dental & Skeletal Hallmarks)
 
 ### A. Cherubism (Familial Fibrous Swelling of the Jaws)
-* **Definition**: A rare, benign, autosomal dominant hereditary fibro-osseous disorder of the jaws characterized by bilateral, symmetrical, painless expansion of the mandible and/or maxilla.
+
+> **Cherubism:** A rare, benign, autosomal dominant hereditary fibro-osseous disorder of the jaws characterized by bilateral, symmetrical, painless expansion of the mandible and/or maxilla.
+
 * **Molecular Genetics**:
   * Autosomal dominant with variable penetrance (100% in males, 50-70% in females).
   * Caused by gain-of-function point mutations in the **SH3BP2 gene** (SH3-Domain Binding Protein 2) located on chromosome **4p16.3**.
@@ -2576,7 +2602,9 @@ Developmental jaw deformities involve anomalies in size, shape, position, or sym
 * *Surgical Rule*: **Aggressive surgery during childhood is contraindicated** (curettage triggers rapid, aggressive rebound exacerbations). Management is strictly conservative observation; cosmetic re-contouring / ostectomy is deferred until adulthood after lesion stabilization.
 
 ### B. Cleidocranial Dysplasia (Cleidocranial Dysostosis)
-* **Definition**: A generalized autosomal dominant skeletal dysplasia characterized by defective intramembranous and endochondral ossification, predominantly affecting the clavicles, skull, and dentition.
+
+> **Cleidocranial Dysplasia:** A generalized autosomal dominant skeletal dysplasia characterized by defective intramembranous and endochondral ossification, predominantly affecting the clavicles, skull, and dentition.
+
 * **Molecular Genetics**:
   * Autosomal dominant inheritance (60%) or spontaneous de novo mutations (40%).
   * Caused by heterozygous loss-of-function mutations in the **RUNX2 (Runt-Related Transcription Factor 2 / CBFA1)** gene on chromosome **6p21.1**.
@@ -2606,7 +2634,7 @@ Developmental jaw deformities involve anomalies in size, shape, position, or sym
 
 ### Bony Overgrowths: Torus Palatinus, Torus Mandibularis & Alveolar Exostoses
 
-**Definition**: Tori and exostoses are non-pathological, non-neoplastic, benign localized exophytic overgrowths (hyperostoses) of dense, mature lamellar compact bone arising from the cortical plates.
+> **Tori and exostoses:** Non-pathological, non-neoplastic, benign localized exophytic overgrowths (hyperostoses) of dense, mature lamellar compact bone arising from the cortical plates.
 
 ### Clinical and Microscopic Comparison
 | Feature | Torus Palatinus | Torus Mandibularis | Buccal Exostoses |
@@ -2656,7 +2684,9 @@ The tongue develops during the 4th to 8th weeks from five embryological swelling
   * **Frenuloplasty**: Complete transverse incision through the fibrous band followed by longitudinal diamond closure or **Z-plasty** under local anesthesia in older children.
 
 ### B. Geographic Tongue (Erythema Migrans / Benign Migratory Glossitis)
-* **Definition**: A benign, chronic inflammatory disorder of the tongue of unknown etiology characterized by dynamic, migrating areas of filiform papillae desquamation.
+
+> **Geographic Tongue:** A benign, chronic inflammatory disorder of the tongue of unknown etiology characterized by dynamic, migrating areas of filiform papillae desquamation.
+
 * **Epidemiology**: 1-3% of the population; peak in young adults; female predilection (2:1). Strong genetic association with **HLA-B15** and **Psoriasis** (regarded by many as an intraoral phenotypic manifestation of psoriasis).
 * **Clinical Appearance & The "Wandering Map"**:
   * Multiple, irregular, smooth, fiery-red depapillated patches representing **loss (atrophy) of filiform papillae** (the fungiform papillae remain visible as small red dots).
@@ -2710,7 +2740,9 @@ The tongue develops during the 4th to 8th weeks from five embryological swelling
 ### Developmental Anomalies of Lips, Mucosa & Gingiva: Double Lip (Ascher), Lip Pits (Van der Woude), Fordyce Granules & Hereditary Gingival Fibromatosis
 
 ### A. Double Lip & The Ascher Syndrome Triad
-* **Definition**: A developmental anomaly of the lip characterized by a redundant, hypertrophic horizontal fold of submucosal tissue and hyperplastic mucous glands on the mucosal aspect of the lip.
+
+> **Double Lip:** A developmental anomaly of the lip characterized by a redundant, hypertrophic horizontal fold of submucosal tissue and hyperplastic mucous glands on the mucosal aspect of the lip.
+
 * **Clinical Features**:
   * Overwhelmingly affects the **Upper Lip** (rarely lower lip or both).
   * The double fold is completely hidden when the lip is at rest; upon smiling or tensioning the lip, the redundant mucosal fold drops down over the vermilion border, creating an unsightly double-lip deformity.
@@ -2740,7 +2772,9 @@ The tongue develops during the 4th to 8th weeks from five embryological swelling
          3. **Hypodontia** (Congenitally missing second premolars or incisors).
 
 ### C. Fordyce Granules (Ectopic Sebaceous Glands)
-* **Definition**: A developmental choristoma representing heterotopic collections of mature **sebaceous glands in the oral mucosa** (which is normally completely devoid of pilosebaceous units).
+
+> **Fordyce Granules:** A developmental choristoma representing heterotopic collections of mature **sebaceous glands in the oral mucosa** (which is normally completely devoid of pilosebaceous units).
+
 * **Epidemiology**: Extremely common (present in **>80-85% of adults**). Although congenital, they are rarely visible in young children because sebaceous units remain dormant until activated by circulating androgens during **puberty**.
 * **Clinical Appearance**:
   * Multiple, discrete, pinpoint to 1-2 mm, asymptomatic, slightly elevated, **yellowish-white or creamy papules or clusters**.
@@ -2751,7 +2785,9 @@ The tongue develops during the 4th to 8th weeks from five embryological swelling
 * **Management**: Considered a normal anatomical variant rather than a disease; requires patient reassurance only. Biopsy is performed only if misdiagnosed as candidiasis, condyloma, or leukoplakia.
 
 ### D. Hereditary Gingival Fibromatosis (HGF)
-* **Definition**: A rare, benign, non-hemorrhagic, non-inflammatory, progressive fibrous overgrowth of the attached gingiva.
+
+> **Hereditary Gingival Fibromatosis (HGF):** A rare, benign, non-hemorrhagic, non-inflammatory, progressive fibrous overgrowth of the attached gingiva.
+
 * **Molecular Genetics**:
   * Autosomal dominant inheritance with variable penetrance.
   * Caused by mutations in the **SOS1 gene** (Son of Sevenless Homolog 1) on chromosome **2p21**, encoding a guanine nucleotide exchange factor that hyperactivates RAS-MAPK signaling in gingival fibroblasts.
@@ -3014,7 +3050,7 @@ In oral tuberculosis, hardy Mycobacterium bacilli resist ordinary destruction. T
 
 ### Epstein-Barr Virus & Oral Hairy Leukoplakia (OHL)
 
-**Definition**: A distinct, benign, non-removable white lesion characteristically occurring on the lateral margins of the tongue, induced by Epstein-Barr Virus (EBV) replication in patients with profound T-cell immunosuppression (HIV/AIDS, organ transplant recipients).
+> **Oral Hairy Leukoplakia (OHL):** A distinct, benign, non-removable white lesion characteristically occurring on the lateral margins of the tongue, induced by Epstein-Barr Virus (EBV) replication in patients with profound T-cell immunosuppression (HIV/AIDS, organ transplant recipients).
 
 ### Clinical Characteristics
 * **Site**: Lateral borders of the tongue (almost always bilateral and symmetric).
@@ -3085,7 +3121,7 @@ Herpes Simplex Virus infects the mouth once, then retreats up the sensory nerve 
 
 ### Clinical Examination: The Nikolsky Sign
 
-**Definition**: A clinical test indicating loss of epithelial cohesion (acantholysis or basement membrane uncoupling).
+> **Nikolsky Sign:** A clinical test indicating loss of epithelial cohesion (acantholysis or basement membrane uncoupling).
 
 ### Technique & Interpretation
 * **Method**: Apply gentle sliding lateral or tangential pressure with a gloved finger or mouth mirror to normal-appearing perilesional mucosa or skin.
@@ -3096,7 +3132,7 @@ Herpes Simplex Virus infects the mouth once, then retreats up the sensory nerve 
 
 ### Recurrent Aphthous Stomatitis (RAS): Subtypes & Clinical Triad
 
-**Definition**: A very common, non-contagious oral ulcerative disorder characterized by recurrent, painful, solitary or multiple necrotizing ulcerations restricted almost exclusively to **non-keratinized mobile mucosa**.
+> **Recurrent Aphthous Stomatitis (RAS):** A very common, non-contagious oral ulcerative disorder characterized by recurrent, painful, solitary or multiple necrotizing ulcerations restricted almost exclusively to **non-keratinized mobile mucosa**.
 
 ### Comparison of the Three Clinical Variants
 | Feature | Minor Aphthae (Mikulicz) | Major Aphthae (Sutton's / PMNR) | Herpetiform Aphthae (Cooke) |
@@ -3111,7 +3147,7 @@ Herpes Simplex Virus infects the mouth once, then retreats up the sensory nerve 
 
 ### Erythema Multiforme, Stevens-Johnson Syndrome & TEN
 
-**Definition**: An acute, self-limiting, immune-complex-mediated mucocutaneous hypersensitivity reaction characterized by variable target skin lesions and extensive oral mucosal ulceration.
+> **Erythema Multiforme:** An acute, self-limiting, immune-complex-mediated mucocutaneous hypersensitivity reaction characterized by variable target skin lesions and extensive oral mucosal ulceration.
 
 ### Classification Spectrum
 1. **Erythema Multiforme Minor**: Mucosal involvement absent or minimal; characteristic skin target lesions on extremities. Triggered by **Herpes Simplex Virus (HSV)** in >70% of cases.
@@ -3156,7 +3192,7 @@ Epithelial cells stay stuck together through tiny molecular snaps called desmoso
 
 ### Fibrous Dysplasia: Pathogenesis, Genetics & Histology
 
-**Definition**: A benign, self-limiting fibro-osseous developmental anomaly characterized by replacement of normal lamellar bone by fibro-cellular tissue containing immature, irregularly shaped woven bone trabeculae.
+> **Fibrous Dysplasia:** A benign, self-limiting fibro-osseous developmental anomaly characterized by replacement of normal lamellar bone by fibro-cellular tissue containing immature, irregularly shaped woven bone trabeculae.
 
 ### Molecular Genetics: The GNAS Mutation
 * Arises from a postzygotic missense somatic mutation in the **GNAS1 gene** at chromosome **20q13.2–13.3**.
@@ -3185,7 +3221,7 @@ Epithelial cells stay stuck together through tiny molecular snaps called desmoso
 
 ### Paget's Disease of Bone (Osteitis Deformans)
 
-**Definition**: A chronic, progressive metabolic disorder of bone remodeling characterized by excessive bone resorption followed by disorganized, excessive bone formation, resulting in structurally weak, expanded, highly vascularized bones.
+> **Paget's Disease of Bone:** A chronic, progressive metabolic disorder of bone remodeling characterized by excessive bone resorption followed by disorganized, excessive bone formation, resulting in structurally weak, expanded, highly vascularized bones.
 
 ### Clinical Features & Dental Manifestations
 * **Demographics**: Elderly patients (>60 years); predominantly males.
@@ -3218,7 +3254,7 @@ Epithelial cells stay stuck together through tiny molecular snaps called desmoso
 
 ### Central Giant Cell Granuloma (CGCG) & Hyperparathyroidism
 
-**Definition**: A benign, localized, non-neoplastic intraosseous osteolytic lesion composed of multinucleated osteoclast-like giant cells embedded in a cellular spindle-cell vascular stroma.
+> **Central Giant Cell Granuloma (CGCG):** A benign, localized, non-neoplastic intraosseous osteolytic lesion composed of multinucleated osteoclast-like giant cells embedded in a cellular spindle-cell vascular stroma.
 
 ### Clinical & Radiographic Signs
 * **Age & Gender**: Peak in children and young adults (<30 years; 60% <20 years); female preponderance (2:1).
@@ -3244,7 +3280,9 @@ Epithelial cells stay stuck together through tiny molecular snaps called desmoso
 * **Laboratory Markers**: Serum protein electrophoresis (SPEP) shows a sharp monoclonal **M-Spike** (IgG or IgA); Urine shows **Bence-Jones Proteins** (free kappa or lambda light chains).
 
 ### Osteosarcoma of the Jaws (Osteogenic Sarcoma)
-* **Definition**: A primary malignant neoplasm of bone characterized by the direct production of osteoid (immature bone matrix) by malignant mesenchymal tumor cells.
+
+> **Osteosarcoma:** A primary malignant neoplasm of bone characterized by the direct production of osteoid (immature bone matrix) by malignant mesenchymal tumor cells.
+
 * **Early Hallmark**: **Garrington's Sign**, symmetrical widening of the periodontal ligament (PDL) space around teeth.
 * **Radiographic Triad**:
   1. **'Sun-Ray' / 'Sunburst' Pattern**: Delicate bony spicules radiating perpendicularly from the cortex.
@@ -3359,7 +3397,7 @@ $$Estimated Age = 11.43 + (4.56 × X)$$
 
 ### Cheiloscopy: The Suzuki & Tsuchihashi Classification
 
-**Definition**: The forensic study of lip prints (the anatomical pattern of sulci, grooves, and fissures on the labial vermilion border).
+> **Cheiloscopy:** The forensic study of lip prints (the anatomical pattern of sulci, grooves, and fissures on the labial vermilion border).
 
 ### Characteristics of Lip Prints
 * **Unique**: No two individuals (even monozygotic twins) possess identical lip prints.
