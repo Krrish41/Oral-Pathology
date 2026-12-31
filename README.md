@@ -10,11 +10,10 @@ If these notes help you, please [star the BDS Clinical Vault repository](https:/
 
 ## What is inside
 
-- **21 topics**, each written as a 15-mark university answer.
+- **21 topics**: 20 written as 15-mark university answers, and a cheat sheet with the definitions, classifications and numbers that examiners ask for.
 - Simple words, types, labelled diagrams, viva questions and flashcards, wherever the topic has them.
-- A cheat sheet with the definitions, classifications and numbers that examiners ask for.
-- **Voice Walk** reads the notes aloud. **Exam** gives you 25 minutes and marks part by part. **Spotters** hides the labels of a drawing.
-- **Search and filters** on every page: by word, by section, or only what is new or was missed. British and American spelling both work.
+- **Voice Walk** reads the notes aloud. **Exam** gives you 25 minutes, then you mark your answer part by part. **Spotters** hides the labels of a drawing.
+- **Search** in the topics, exam questions, spotters, flashcards, drawings and the cheat sheet, with filters such as new or missed where they fit. British and American spelling both work.
 - Your progress and your own notes are saved in your browser only. There is no account.
 - Works on a phone, tablet or laptop, in dark or light mode. Every drawing has a version for both.
 
@@ -37,9 +36,10 @@ If these notes help you, please [star the BDS Clinical Vault repository](https:/
 | Cheat sheet | 1 |
 
 <!-- keep -->
-## 15-Mark University Examination Structure
+## What a full answer can cover
 
-Every pathological condition in this monograph strictly adheres to the university 15-mark essay blueprint:
+Not every topic has all of these parts.
+
 1. **Definition, WHO Classification & Epidemiology** (Age, Sex, Site predilection, Frequency)
 2. **Histogenesis & Pathogenesis** (Dental lamina, cell rests of Serres/Malassez, mutations: PTCH1, BRAF V600E, TP53)
 3. **Clinical Presentation** (Symptoms, Jaw expansion, cortical thinning, egg-shell crackling, paresthesia, root resorption)
@@ -51,7 +51,7 @@ Every pathological condition in this monograph strictly adheres to the universit
 9. **Syndromic Associations** (Gorlin-Goltz, Gardner, McCune-Albright, Maffucci, Sturge-Weber)
 10. **Must-Draw Histological & Radiographic Schematics**
 
-## Complete Syllabus Coverage (21 Chapters)
+## Chapters
 
 ### Part I: Odontogenic Neoplasms & Cysts
 - **Chapter 1**: Ameloblastoma & Histological Variants *(Conventional, Unicystic, Vickers-Gorlin criteria, follicular/plexiform/acanthomatous, resection margins)*
@@ -134,7 +134,7 @@ topics.json              the topic list, also used by the hub
 ```
 
 ```bash
-python build_master_suite.py                     # website, Markdown and PDF (needs Chrome or Edge)
+python build_master_suite.py                     # website, Markdown and PDF (needs Chrome or Edge, and pymupdf)
 VAULT_SKIP_PDF=1 python build_master_suite.py    # quick build without the PDF
 python -m http.server                            # then open http://localhost:8000
 ```
